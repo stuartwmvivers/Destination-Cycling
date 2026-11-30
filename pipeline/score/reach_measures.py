@@ -25,7 +25,7 @@ than road distances across whole countries, and close enough for these secondary
               extracts, so roadless here) don't count as empty land. score_export.py divides by it (25 Oct 2026).
   built5/land5  km2 of built-up land (WorldCover class 50) and of usable land within 5 km: how built-up the base's
               own surroundings are, for the page's built-up penalty (owner, 25 Oct 2026).
-Output: WORK/reach.npz (one grid per area: mainland + Balearics, Canaries, Madeira).
+Output: WORK/reach.npz (one grid per area: mainland + Balearics, Canaries, Madeira, France with Corsica).
 Usage (score venv): python pipeline/score/reach_measures.py [--check]
 """
 import glob, os, sys, time
@@ -34,7 +34,8 @@ from rasterio.enums import Resampling
 from scipy.signal import fftconvolve
 from common import WORK, LANDCOVER
 
-AREAS = {'mainland': (35.8, 44.0, -9.6, 4.6),'canaries': (27.5, 29.5, -18.3, -13.3), 'madeira': (32.4, 33.3, -17.5, -16.1)}
+AREAS = {'mainland': (35.8, 44.0, -9.6, 4.6),'canaries': (27.5, 29.5, -18.3, -13.3), 'madeira': (32.4, 33.3, -17.5, -16.1),
+         'france': (41.2, 51.2, -5.3, 9.7)}   # with Corsica; overlaps the mainland grid from 41.2 to 44.0 N (see area_index)
 RADIUS = {'quiet_km': 20, 'loops': 20, 'flat_km': 20, 'gravel_km': 15, 'walk_km': 15, 'waymarked_km': 15, 'peaks': 15, 'peak_n': 15}
 URBAN_QUIET = 0.1      # quiet roads and junctions in built-up land
 LAND_NEAR_KM = 3
@@ -59,6 +60,22 @@ def landcover_sampler():
             out[m] = g[row, col]
         return out
     return sample
+
+MARGIN_KM = 25   # more than the largest radius, so a point this far inside a grid has its whole disc on that grid
+
+def margin_km(box, lat, lon):
+    s, n, w, e = box; c = np.cos(np.radians(lat))
+    return np.minimum.reduce([(lat - s) * 111.2, (n - lat) * 111.2, (lon - w) * 111.2 * c, (e - lon) * 111.2 * c])
+
+def area_index(lat, lon):
+    """Which area's grid each point reads (index into AREAS, or -1 if none): the first area with the point at least
+    MARGIN_KM inside, else the one it is deepest inside. Grids overlap since France was added (30 Nov 2026), and a
+    point near a grid's edge would miss what lies beyond it; Spain's and Portugal's bases keep the mainland grid."""
+    lat, lon = np.asarray(lat, float), np.asarray(lon, float)
+    m = np.stack([margin_km(b, lat, lon) for b in AREAS.values()])
+    deep = m >= MARGIN_KM
+    out = np.where(deep.any(0), np.argmax(deep, 0), np.argmax(m, 0))
+    return np.where(m.max(0) >= 0, out, -1)
 
 class Grid:
     def __init__(self, s, n, w, e):
@@ -152,18 +169,18 @@ def main(check):
 
 def at(out, lat, lon):
     """All measures at a point."""
-    for area, box in AREAS.items():
-        s, n, w, e = box
-        if s <= lat <= n and w <= lon <= e:
-            G = Grid(*box); r, c, ok = G.cells(np.array([lat]), np.array([lon]))
-            return {k: float(out[f'{area}_{k}'][r[0], c[0]]) for k in RADIUS}
-    return None
+    a = int(area_index([lat], [lon])[0])
+    if a < 0: return None
+    area, box = list(AREAS.items())[a]
+    G = Grid(*box); r, c, ok = G.cells(np.array([lat]), np.array([lon]))
+    return {k: float(out[f'{area}_{k}'][r[0], c[0]]) for k in RADIUS}
 
 def report(out):
     PLACES = [('Port de Pollença', 39.905, 3.087), ('Sóller', 39.767, 2.715), ('Girona', 41.980, 2.820), ('Olot', 42.180, 2.490),
               ('Calpe', 38.645, 0.044), ('Torrox Costa', 36.728, -3.955), ('Cómpeta', 36.834, -3.973), ('Ronda', 36.742, -5.166),
               ('Granada', 37.177, -3.599), ('Jaca', 42.570, -0.549), ('Puerto de la Cruz', 28.414, -16.548),
-              ('Benidorm', 38.541, -0.131), ('Valencia', 39.470, -0.376), ('Tomelloso', 39.157, -3.025)]
+              ('Benidorm', 38.541, -0.131), ('Valencia', 39.470, -0.376), ('Tomelloso', 39.157, -3.025),
+              ('Annecy', 45.899, 6.129), ('Bédoin', 44.124, 5.178), ('Vence', 43.722, 7.112), ('Morcenx', 44.035, -0.913)]
     print(f"\n{'place':18} " + ' '.join(f'{k:>10}' for k in RADIUS))
     for name, la, lo in PLACES:
         m = at(out, la, lo)

@@ -14,7 +14,7 @@ Output: WORK/eating.json.  Usage (score venv, DC_CACHE set): python pipeline/sco
 import glob, json, math, os, time
 import numpy as np, osmium
 from scipy.spatial import cKDTree
-from common import OSM, WORK
+from common import OSM, WORK, node_index
 
 KINDS = {'restaurant': 'r', 'cafe': 'c', 'bar': 'b', 'pub': 'b', 'biergarten': 'b'}
 WALK_M, MIN_N, SEP_M = 600, 3, 1000
@@ -27,7 +27,7 @@ def xy(lat, lon):
     return np.column_stack([lon * M * np.cos(np.radians(lat)), lat * M])
 
 def read(f, pois, places, seen):
-    fp = osmium.FileProcessor(f).with_locations().with_filter(osmium.filter.KeyFilter('amenity', 'place'))
+    fp = osmium.FileProcessor(f).with_locations(node_index(f)).with_filter(osmium.filter.KeyFilter('amenity', 'place'))
     for o in fp:
         tg = o.tags; k = KINDS.get(tg.get('amenity'))
         if (o.is_node(), o.id) in seen: continue

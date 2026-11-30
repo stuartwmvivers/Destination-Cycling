@@ -60,7 +60,8 @@ def main(check):
     if check:
         PLACES = [('Port de Pollença', 39.905, 3.087), ('Sóller', 39.767, 2.715), ('Girona', 41.980, 2.820), ('Calpe', 38.645, 0.044),
                   ('Torrox Costa', 36.728, -3.955), ('Nerja', 36.746, -3.876), ('Ronda', 36.742, -5.166), ('Granada', 37.177, -3.599),
-                  ('Jaca', 42.570, -0.549), ('Olot', 42.180, 2.490), ('Puerto de la Cruz', 28.414, -16.548), ('Benidorm', 38.541, -0.131)]
+                  ('Jaca', 42.570, -0.549), ('Olot', 42.180, 2.490), ('Puerto de la Cruz', 28.414, -16.548), ('Benidorm', 38.541, -0.131),
+                  ('Annecy', 45.899, 6.129), ('Céret', 42.486, 2.748), ('Bédoin', 44.124, 5.178), ('Vence', 43.722, 7.112), ('Corte', 42.306, 9.150)]
         for name, la, lo in PLACES:
             j = snap(la, lo)
             yr, yc, an, ac = out['year_round'][0][j], out['year_round'][1][j], out['any'][0][j], out['any'][1][j]

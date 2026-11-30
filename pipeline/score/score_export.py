@@ -38,7 +38,7 @@ import numpy as np
 from scipy.spatial import cKDTree
 from common import ROOT, SCORE_JSON, WORK
 from gate import GATE_N, REACH_KM, PLACES
-from reach_measures import AREAS, Grid, RADIUS
+from reach_measures import AREAS, Grid, RADIUS, area_index
 
 GAIN_CAP = 1500
 CLIMB_SAT = 5.0
@@ -106,8 +106,9 @@ def main():
 
     # ---- reach measures, sampled at the bases
     R = np.load(os.path.join(WORK, 'reach.npz')); raw = {k: np.full(n, np.nan) for k in RADIUS}
-    for area, box in AREAS.items():
-        G = Grid(*box); r, c, ok = G.cells(lat, lon)
+    A = area_index(lat, lon)
+    for a, (area, box) in enumerate(AREAS.items()):
+        G = Grid(*box); r, c, ok = G.cells(lat, lon); ok &= A == a
         for k in RADIUS: raw[k][ok] = R[f'{area}_{k}'][r[ok], c[ok]]
         for km in (5, 15, 20): raw[f'land{km}'] = raw.get(f'land{km}', np.full(n, np.nan)); raw[f'land{km}'][ok] = R[f'{area}_land{km}'][r[ok], c[ok]]
         raw['built5'] = raw.get('built5', np.full(n, np.nan)); raw['built5'][ok] = R[f'{area}_built5'][r[ok], c[ok]]

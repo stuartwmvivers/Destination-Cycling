@@ -17,7 +17,7 @@ import glob, os, re, time
 from array import array
 import numpy as np
 import osmium
-from common import OSM, WORK
+from common import OSM, WORK, node_index
 
 GOOD_UNPAVED = {'gravel', 'fine_gravel', 'compacted', 'dirt', 'earth', 'ground', 'unpaved'}
 BAD_SURFACE = {'mud', 'sand', 'grass', 'rock', 'stone', 'pebblestone', 'scree'}
@@ -63,7 +63,7 @@ def main():
         t = time.time(); routes = route_ways(f)
         print(f'{os.path.basename(f)}: {len(routes):,} ways in hiking routes ({time.time() - t:.0f} s)', flush=True)
         n0 = len(ln)
-        fp = osmium.FileProcessor(f).with_locations().with_filter(osmium.filter.KeyFilter('highway', 'natural'))
+        fp = osmium.FileProcessor(f).with_locations(node_index(f)).with_filter(osmium.filter.KeyFilter('highway', 'natural'))
         for o in fp:
             if o.is_node():
                 if o.tags.get('natural') == 'peak' and o.tags.get('name') and o.id not in seen_peak:

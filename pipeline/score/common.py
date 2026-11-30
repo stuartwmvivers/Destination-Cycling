@@ -3,7 +3,7 @@
 Large inputs and intermediates live in the cache folder named by DC_CACHE (outside OneDrive and git);
 only small results are written into the repo.
 """
-import math, os, sys
+import math, os, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CACHE = os.environ.get('DC_CACHE')
 if not CACHE or not os.path.isdir(CACHE):
@@ -62,3 +62,14 @@ LANDCOVER_TILES = [f"N{la:02d}{'E' if lo >= 0 else 'W'}{abs(lo):03d}" for la in 
                   [f"N27W{lo:03d}" for lo in (21, 18, 15)] + ['N30W018', 'N33W018'] + \
                   [f"N{la:02d}{'E' if lo >= 0 else 'W'}{abs(lo):03d}" for la in (45, 48) for lo in range(-6, 9, 3)] + \
                   ['N51E000', 'N42E006', 'N39E006', 'N39E009', 'N42E009']   # France: Dunkirk, Provence, Corsica
+
+# Node locations for osmium: kept in memory for the smaller extracts, on disk for France, whose ~600 million nodes would
+# need about 10 GB of memory (30 Nov 2026: only ~10 GB was free). Windows won't delete the file while osmium has it open,
+# so files left by earlier runs are removed the next time one is needed.
+def node_index(pbf):
+    if os.path.getsize(pbf) < 2e9: return 'flex_mem'
+    import glob
+    for old in glob.glob(os.path.join(WORK, 'nodes-*.idx')):
+        try: os.remove(old)
+        except OSError: pass
+    return f"sparse_file_array,{os.path.join(WORK, f'nodes-{os.getpid()}-{time.time_ns()}.idx')}"

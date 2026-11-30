@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Candidate bases for the score: a 5 km grid over the land of Spain and Portugal, each snapped onto the cycling network, with its
+"""Candidate bases for the score: a 5 km grid over the land of Spain, Portugal and France, each snapped onto the cycling network, with its
 near climbs (foot within 26 km by road) and onward climbs (foot within 26 km of a near climb's top; spec section 8).
 
 Grid points more than SNAP_KM from a usable road junction are dropped (sea, empty mountainsides); points that snap
@@ -15,8 +15,14 @@ from gate import adjacency, within, REACH_KM, GATE_N
 
 STEP_KM, SNAP_KM = 5.0, 2.5
 # mainland + Balearics, Canaries, the coast west of Lisbon, Madeira and Porto Santo. New areas go on the end, leaving
-# the older grids where they are, so a base in Spain stays where it was
-AREAS = [(35.9, 43.9, -9.4, 4.4), (27.6, 29.4, -18.2, -13.4), (38.4, 39.4, -9.6, -9.4), (32.6, 33.15, -17.3, -16.25)]
+# the older grids where they are, so a base in Spain stays where it was.
+# France (30 Nov 2026, docs/france-plan.md): the first box already reaches 43.9 N, so it covers southern France west of
+# 4.4 E (the Pyrenees' north side, Roussillon, Languedoc); the new boxes are France north of it, Provence and the
+# Riviera east of 4.4 E, and Corsica. They don't overlap, so no point is counted twice. Points over Switzerland,
+# Italy, Germany and the Benelux mostly drop out (no roads in the extracts beyond the border); those within SNAP_KM
+# of a road crossing the border stay, on the French side's network.
+AREAS = [(35.9, 43.9, -9.4, 4.4), (27.6, 29.4, -18.2, -13.4), (38.4, 39.4, -9.6, -9.4), (32.6, 33.15, -17.3, -16.25),
+         (43.9, 51.1, -5.2, 8.3), (42.95, 43.9, 4.4, 7.8), (41.33, 43.03, 8.5, 9.6)]
 
 def grid_points():
     pts = []

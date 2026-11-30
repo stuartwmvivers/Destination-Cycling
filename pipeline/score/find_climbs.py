@@ -8,6 +8,8 @@ under 20 m below the highest point so far doesn't break it. Practical rules adde
   - foot trimming: afterwards, the foot moves up past any opening stretch that gains less than TRIM_RISE
     over the next TRIM_DIST (a gentle approach, e.g. Pollença towards the Coll de Femenia, isn't climbing);
   - average gradient >= MIN_GRADE over the (trimmed) climb.
+Before the search, dips in a road's height profile whose sides are steeper than FILL_GRADE (20%) are filled: they are
+terrain-model errors at tight hairpins, not real descents (owner 30 Nov 2026, docs/france-plan.md section 5; see fill_pits).
 One-way streets are respected (a climb is ridden in a legal direction).
 
 Search: states (foot, highest point so far, ...) spread from every junction along legal directions, in
@@ -20,6 +22,7 @@ same climb) or that share more than half their road length with a bigger climb e
 Output: cache WORK/climbs.json, plus a summary. Usage (score venv):
   python pipeline/score/find_climbs.py                       all of Spain
   python pipeline/score/find_climbs.py --bbox S W N E        a test area, e.g. Mallorca 39.2 2.3 40.0 3.5
+  python pipeline/score/find_climbs.py --fill G              another fill limit (0 = none), written to climbs_fillG.json
 """
 import heapq, json, math, os, sys, time
 from array import array
@@ -29,8 +32,35 @@ from common import WORK
 MIN_GAIN, DIP, PROG_RISE, PROG_DIST, MIN_GRADE = 300.0, 20.0, 5.0, 1000.0, 0.03
 TRIM_RISE, TRIM_DIST = 15.0, 500.0
 K, FOOT_SEP = 3, 1500.0
+FILL_GRADE = 0.2
 
-def load(bbox):
+def fill_pits(off, pd, pz, grade, u, v, rounds=4):
+    """Method since 30 Nov 2026 (docs/france-plan.md section 5): raise every profile point to the lower envelope of cones of slope
+    `grade` from the other points of its edge, i.e. fill dips whose sides are steeper than `grade`. On steep slopes the
+    terrain model gives false dips of 20-40 m at tight hairpins (Col de Turini: 38 m at about 30%), which a paved road
+    can't have. Junctions may rise too (tracks often join at a hairpin's apex): each junction takes the highest value
+    any of its edges gives it, edges are pinned to that, and the fill repeats, so edges still agree at junctions.
+    Only raises heights. Tested at 15% and 20%; 20% recovers most famous climbs while rarely touching real descents."""
+    d = pd.astype(np.float64); z = pz.astype(np.float64)
+    edge = np.repeat(np.arange(len(off) - 1), np.diff(off)).astype(np.float64)
+    big = 1e6                                              # > any z + grade * d within an edge, so the running max restarts per edge
+    r = slice(None, None, -1)                              # backwards: cones from later points
+    dist_end = np.repeat(d[off[1:] - 1], np.diff(off)) - d
+    der, er = dist_end[r], (len(off) - 2 - edge)[r]
+    first, last = off[:-1], off[1:] - 1
+    for _ in range(rounds):
+        fwd = np.maximum.accumulate(z + grade * d + edge * big) - edge * big - grade * d
+        bwd = (np.maximum.accumulate(z[r] + grade * der + er * big) - er * big - grade * der)[r]
+        z = np.maximum(np.maximum(fwd, bwd), z)
+        node = np.full(int(max(u.max(), v.max())) + 1, -np.inf)
+        np.maximum.at(node, u, z[first]); np.maximum.at(node, v, z[last])
+        moved = (node[u] > z[first] + 0.01).sum() + (node[v] > z[last] + 0.01).sum()
+        z[first] = node[u]; z[last] = node[v]
+        print(f'  fill {grade:g}: {moved:,} edge ends raised to agree at junctions', flush=True)
+        if not moved: break
+    return z.astype(pz.dtype)
+
+def load(bbox, fill=FILL_GRADE):
     n = np.load(os.path.join(WORK, 'network.npz')); p = np.load(os.path.join(WORK, 'profiles.npz'))
     lat, lon = n['node_lat'], n['node_lon']
     u, v, one = n['edge_u'], n['edge_v'], n['edge_oneway']
@@ -43,6 +73,7 @@ def load(bbox):
     t_from, t_to, t_edge, t_rev = t_from[order], t_to[order], t_edge[order], t_rev[order]
     start = np.searchsorted(t_from, np.arange(len(lat) + 1))
     off, pd, pz = p['prof_off'], p['prof_d'], p['prof_z']
+    if fill: pz = fill_pits(off, pd, pz, fill, u, v)
     node_z = np.full(len(lat), np.nan, np.float32)
     node_z[u] = pz[off[:-1]]; node_z[v] = pz[off[1:] - 1]
     return dict(lat=lat, lon=lon, node_z=node_z, keep=keep_node, edge_u_=u, edge_v_=v, start=start, t_to=t_to, t_edge=t_edge, t_rev=t_rev,
@@ -52,8 +83,9 @@ def search(G):
     lat, lon, nz = G['lat'], G['lon'], G['node_z'].tolist()
     start, t_to, t_edge, t_rev = G['start'], G['t_to'].tolist(), G['t_edge'].tolist(), G['t_rev'].tolist()
     off, pd, pz = G['off'], G['pd'], G['pz']
-    coslat = math.cos(math.radians(float(np.mean(lat[G['keep']]))))
-    LAT, LON = (lat * 111195.0).tolist(), (lon * 111195.0 * coslat).tolist()
+    # local scale per junction (30 Nov 2026; was one cos(mean latitude) for the whole run, which with France in the
+    # network spans 28-51 N and would be 12-20% off at the ends). Only used for the separation of climb feet.
+    LAT, LON = (lat * 111195.0).tolist(), (lon * 111195.0 * np.cos(np.radians(lat))).tolist()
     # accepted states, columnar
     S_node, S_foot, S_pred = array('q'), array('q'), array('q')
     S_F, S_R, S_cz, S_cd, S_L, S_LR = (array('d') for _ in range(6))
@@ -216,14 +248,15 @@ def climbs_from(G, S, best, tops):
 def main():
     a = sys.argv[1:]
     bbox = [float(x) for x in a[a.index('--bbox') + 1:a.index('--bbox') + 5]] if '--bbox' in a else None
-    t = time.time(); G = load(bbox)
+    fill = float(a[a.index('--fill') + 1]) if '--fill' in a else FILL_GRADE   # see fill_pits
+    t = time.time(); G = load(bbox, fill)
     print(f'loaded: {int(G["keep"].sum()):,} junctions, {len(G["t_to"]):,} directed edges ({time.time() - t:.0f} s)', flush=True)
     S, best, tops, popped = search(G)
     print(f'search: {len(S["node"]):,} accepted states, {popped:,} heap pops ({time.time() - t:.0f} s)', flush=True)
     climbs = climbs_from(G, S, best, tops)
-    name = 'climbs.json' if bbox is None else 'climbs_test.json'
+    name = ('climbs.json' if bbox is None else 'climbs_test.json') if fill == FILL_GRADE else f'climbs_fill{fill:g}.json'
     json.dump({'rules': dict(min_gain=MIN_GAIN, dip=DIP, prog_rise=PROG_RISE, prog_dist=PROG_DIST, trim_rise=TRIM_RISE, trim_dist=TRIM_DIST,
-                             min_grade=MIN_GRADE, k=K, foot_sep=FOOT_SEP),
+                             min_grade=MIN_GRADE, k=K, foot_sep=FOOT_SEP, fill=fill),
                'bbox': bbox, 'climbs': climbs}, open(os.path.join(WORK, name), 'w'))
     print(f'{len(climbs):,} climbs >= {MIN_GAIN:.0f} m -> {name} ({time.time() - t:.0f} s)')
 

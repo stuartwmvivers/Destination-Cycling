@@ -22,7 +22,7 @@ import glob, math, os, time
 from array import array
 import numpy as np
 import osmium
-from common import OSM, WORK
+from common import OSM, WORK, node_index
 
 CLASSES = ['primary', 'primary_link', 'secondary', 'secondary_link', 'tertiary', 'tertiary_link', 'unclassified',
            'residential', 'living_street', 'road', 'cycleway', 'trunk', 'trunk_link']
@@ -77,7 +77,7 @@ def structure(tags):
 def read_ways(path, seen, keep=keep, oneway=oneway, cls_of=CLS):
     """Way node ids and coordinates for kept ways not in seen, as flat arrays plus per-way offsets and attributes."""
     ids, lat, lon, off, cls, ow, st = array('q'), array('d'), array('d'), array('q', [0]), array('b'), array('b'), array('b')
-    fp = osmium.FileProcessor(path).with_locations().with_filter(osmium.filter.KeyFilter('highway'))
+    fp = osmium.FileProcessor(path).with_locations(node_index(path)).with_filter(osmium.filter.KeyFilter('highway'))
     for o in fp:
         if not o.is_way() or o.id in seen or not keep(o.tags): continue
         refs = [(n.ref, n.lat, n.lon) for n in o.nodes if n.location.valid()]

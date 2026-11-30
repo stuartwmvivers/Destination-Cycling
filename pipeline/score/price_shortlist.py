@@ -34,7 +34,7 @@ def main(n_top):
     mu = json.load(open(os.path.join(WORK, 'municipalities.json'), encoding='utf-8'))
     total = [sum(W[k] * ((B['c_' + k][i] or 0) if k != 'airport' else airport_curve(B['yr_min'][i])) for k in W) / sum(W.values()) * 100
              * (1 - d['built']['strength'] * (B['c_built'][i] or 0)) for i in range(N)]
-    spanish = lambda i: mu['base_muni'][i] >= 0 and not mu['munis'][mu['base_muni'][i]]['ine'].startswith('PT')
+    spanish = lambda i: mu['base_muni'][i] >= 0 and not mu['munis'][mu['base_muni'][i]]['ine'].startswith(('PT', 'FR', 'AD', 'MC'))
     order = sorted((i for i in range(N) if len(B['near'][i]) >= d['gate_n']), key=lambda i: -total[i])
     rank = {i: r + 1 for r, i in enumerate(order)}
     km = lambda i, j: math.hypot(B['lat'][i] - B['lat'][j], (B['lon'][i] - B['lon'][j]) * math.cos(math.radians(B['lat'][i]))) * 111.2

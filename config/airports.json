@@ -1,5 +1,5 @@
 {
-  "status": "Checked 27 Oct 2026 (owner asked Claude to do it): Wikipedia's Edinburgh and Glasgow airlines-and-destinations tables, then Google Flights direct-only searches for Wed 13 Jan and Wed 10 Feb 2027 (which also show the nearest days with direct flights). Winter frequencies are estimates from those searches, not timetables. Re-check each autumn. Portugal's four airports were checked the same way on 29 Oct 2026.",
+  "status": "Checked 27 Oct 2026 (owner asked Claude to do it): Wikipedia's Edinburgh and Glasgow airlines-and-destinations tables, then Google Flights direct-only searches for Wed 13 Jan and Wed 10 Feb 2027 (which also show the nearest days with direct flights). Winter frequencies are estimates from those searches, not timetables. Re-check each autumn. Portugal's four airports were checked the same way on 29 Oct 2026. France's airports were checked the same way on 30 Nov 2026 (docs/france-plan.md section 2); the 'seasonal per Wikipedia' ones were not searched.",
   "rule": "Spec: drive time to the nearest airport with YEAR-ROUND direct flights from Edinburgh (EDI) or Glasgow (GLA). 'year_round' counts in full; 'seasonal' counts much less in winter; 'none' or 'unknown' don't count until confirmed. The score page lets the user choose: year-round direct only, seasonal direct counted at reduced credit, or flights ignored (owner, 25 Oct 2026). Owner, 27 Oct 2026: both EDI and GLA count (routes are similar; the choice is by flight times). Year-round means direct flights every month November-March, at least about twice a week, because trips range from a few days at short notice to a couple of months.",
   "sources": [
     "Wikipedia: Edinburgh Airport and Glasgow Airport, 'Airlines and destinations' (read 27 Oct 2026)",
@@ -228,6 +228,166 @@
       "gla": "seasonal",
       "confidence": "high",
       "note": "Jet2 from EDI 2 a week (Mon, Thu). GLA: Jet2 weekly all winter (Mon), below the twice-a-week rule"
+    },
+    {
+      "code": "CDG",
+      "name": "Paris Charles de Gaulle",
+      "lat": 49.01,
+      "lon": 2.548,
+      "edi": "year_round",
+      "gla": "year_round",
+      "confidence": "high",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). easyJet and Air France from EDI, 3+ a day in Jan and Feb 2027; easyJet daily from GLA"
+    },
+    {
+      "code": "GVA",
+      "name": "Geneva",
+      "lat": 46.238,
+      "lon": 6.109,
+      "edi": "year_round",
+      "gla": "seasonal",
+      "confidence": "high",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). easyJet from EDI about twice a day all winter. GLA: weekend ski flights only. In Switzerland, but the natural airport for Haute-Savoie and the Jura"
+    },
+    {
+      "code": "BSL",
+      "name": "Basel-Mulhouse",
+      "lat": 47.59,
+      "lon": 7.53,
+      "edi": "year_round",
+      "gla": "none",
+      "confidence": "medium",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). easyJet from EDI on Mondays and Fridays in Jan and Feb 2027: just meets the twice-a-week rule. None from GLA"
+    },
+    {
+      "code": "LYS",
+      "name": "Lyon",
+      "lat": 45.726,
+      "lon": 5.081,
+      "edi": "seasonal",
+      "gla": "none",
+      "confidence": "high",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). EDI: Saturdays only in winter (ski weeks), below the twice-a-week rule. None from GLA"
+    },
+    {
+      "code": "NTE",
+      "name": "Nantes",
+      "lat": 47.153,
+      "lon": -1.611,
+      "edi": "seasonal",
+      "gla": "none",
+      "confidence": "medium",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). Wikipedia lists EDI as year-round, but no direct flights found in Jan or Feb 2027"
+    },
+    {
+      "code": "NCE",
+      "name": "Nice",
+      "lat": 43.658,
+      "lon": 7.216,
+      "edi": "seasonal",
+      "gla": "seasonal",
+      "confidence": "medium",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). None from EDI in Jan or Feb 2027. GLA: British Airways from May 2027"
+    },
+    {
+      "code": "MRS",
+      "name": "Marseille",
+      "lat": 43.439,
+      "lon": 5.221,
+      "edi": "seasonal",
+      "gla": "none",
+      "confidence": "medium",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). No direct flights from EDI found in Jan or Feb 2027 (summer only)"
+    },
+    {
+      "code": "TLS",
+      "name": "Toulouse",
+      "lat": 43.629,
+      "lon": 1.364,
+      "edi": "seasonal",
+      "gla": "none",
+      "confidence": "medium",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). No direct flights from EDI found in Jan or Feb 2027 (summer only)"
+    },
+    {
+      "code": "BOD",
+      "name": "Bordeaux",
+      "lat": 44.828,
+      "lon": -0.716,
+      "edi": "seasonal",
+      "gla": "seasonal",
+      "confidence": "medium",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). No direct flights found in Jan or Feb 2027 (summer only)"
+    },
+    {
+      "code": "BIQ",
+      "name": "Biarritz",
+      "lat": 43.468,
+      "lon": -1.523,
+      "edi": "seasonal",
+      "gla": "none",
+      "confidence": "low",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). Seasonal per Wikipedia (not searched)"
+    },
+    {
+      "code": "EGC",
+      "name": "Bergerac",
+      "lat": 44.825,
+      "lon": 0.519,
+      "edi": "seasonal",
+      "gla": "none",
+      "confidence": "low",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). Seasonal per Wikipedia (not searched)"
+    },
+    {
+      "code": "BZR",
+      "name": "Beziers",
+      "lat": 43.324,
+      "lon": 3.354,
+      "edi": "seasonal",
+      "gla": "none",
+      "confidence": "low",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). Seasonal per Wikipedia (not searched)"
+    },
+    {
+      "code": "PIS",
+      "name": "Poitiers",
+      "lat": 46.588,
+      "lon": 0.307,
+      "edi": "seasonal",
+      "gla": "none",
+      "confidence": "low",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). Seasonal per Wikipedia (not searched)"
+    },
+    {
+      "code": "GNB",
+      "name": "Grenoble",
+      "lat": 45.363,
+      "lon": 5.329,
+      "edi": "seasonal",
+      "gla": "none",
+      "confidence": "low",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). Ski-season flights per Wikipedia (not searched)"
+    },
+    {
+      "code": "CMF",
+      "name": "Chambery",
+      "lat": 45.638,
+      "lon": 5.88,
+      "edi": "seasonal",
+      "gla": "seasonal",
+      "confidence": "low",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). Ski-season flights per Wikipedia (not searched)"
+    },
+    {
+      "code": "ORY",
+      "name": "Paris Orly",
+      "lat": 48.726,
+      "lon": 2.365,
+      "edi": "seasonal",
+      "gla": "none",
+      "confidence": "low",
+      "note": "Checked 30 Nov 2026 (docs/france-plan.md section 2). Seasonal per Wikipedia (not searched); Paris has CDG year-round"
     }
   ]
 }

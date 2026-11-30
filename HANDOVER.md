@@ -382,6 +382,8 @@ Order agreed in principle: all of Spain (including the Canaries) → Portugal �
 
 **Walking method change, 31 October 2026:** waymarked unpaved tracks now count 1.0 km per km towards walking, after a check of Portugal's low walking scores (`docs/portugal-plan.md`, section 7). 2 bases moved by more than a point. This doesn't touch the climate method or the reference values in 4.4.
 
+**Climbing method change, 30 November 2026 (owner's decision):** before climbs are found, dips in a road's height profile whose sides are steeper than 20% are filled in (`find_climbs.py`, `FILL_GRADE`). The terrain model gives false dips of 20–40 m at tight hairpins on steep slopes, which broke real climbs such as the Col de Turini under the 20 m dip rule. In a test on 33 famous French climbs, 22 came out within 25% of their known height gain, against 19 without the fill. In Spain and Portugal, 36 of about 4,200 climbs changed by more than 50 m, and the reference climbs were unchanged or closer (Sa Calobra 625 → 690 m, known about 670). Details are in `docs/france-plan.md`, section 5. This doesn't touch the climate method or the reference values in 4.4.
+
 **Walking method change, 1 November 2026 (owner's decision):** walking now counts named peaks only, because unnamed peaks in the regions where they're numerous are mostly not hills (`docs/portugal-plan.md`, section 8). 654 bases moved by more than a point, and 43 of the top 50 stayed. This doesn't touch the climate method or the reference values in 4.4.
 
 ### 9.5 Later ideas

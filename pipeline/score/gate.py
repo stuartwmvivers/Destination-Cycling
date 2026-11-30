@@ -33,6 +33,13 @@ PLACES = [
     ('Monchique', 37.317, -8.556, 'pass'), ('Covilhã (Serra da Estrela)', 40.281, -7.504, 'pass'), ('Sintra', 38.797, -9.388, '?'),
     ('Azeitão (Arrábida)', 38.518, -9.013, '?'), ('Vila do Gerês', 41.727, -8.163, 'pass'), ('Funchal (Madeira)', 32.650, -16.908, 'pass'),
     ('Aveiro', 40.640, -8.654, 'fail'), ('Beja', 38.015, -7.865, 'fail'),
+    # France (docs/france-plan.md section 5)
+    ('Bédoin (Mont Ventoux)', 44.124, 5.178, 'pass'), ("Le Bourg-d'Oisans (Alpe d'Huez)", 45.055, 6.030, 'pass'),
+    ('Luz-Saint-Sauveur (Tourmalet)', 42.872, -0.003, 'pass'), ('Annecy', 45.899, 6.129, 'pass'), ('Céret (Roussillon)', 42.486, 2.748, 'pass'),
+    ('Vence', 43.722, 7.112, 'pass'), ('Millau', 44.098, 3.078, 'pass'), ('Corte (Corsica)', 42.306, 9.150, 'pass'),
+    ('Bagnères-de-Luchon', 42.790, 0.594, 'pass'), ('Briançon', 44.899, 6.643, 'pass'),
+    ('Nice', 43.700, 7.268, '?'), ('Aix-en-Provence', 43.529, 5.447, '?'),
+    ('Voves (Beauce)', 48.271, 1.627, 'fail'), ('Morcenx (Landes)', 44.035, -0.913, 'fail'),
 ]
 
 def adjacency(d, g, reverse=False):

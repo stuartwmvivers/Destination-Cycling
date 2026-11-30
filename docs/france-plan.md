@@ -80,12 +80,47 @@ Much as for Portugal (`docs/portugal-plan.md` section 3), since the pipeline alr
 
 Adding France shifts every existing score slightly, because components are scaled by percentiles of all gate-passing bases. A before/after comparison of Spain and Portugal will show by how much, as it did for Portugal.
 
+**Done on 30 Nov 2026** (items 1–6, plus three things found on the way):
+
+- The scripts that read the map extracts already de-duplicated objects across files (written for Portugal), so item 2 needed no change.
+- Grid (`bases.py`): three new boxes that don't overlap Spain's: France north of 43.9° N, Provence and the Riviera east of 4.4° E, and Corsica. Spain's box already covers southern France west of 4.4° E.
+- Communes (`municipalities.py`): French communes by INSEE code (`FR` + code), Andorra's parishes (`AD`) and Monaco (`MC`). Communes from Switzerland, Italy, Germany and Belgium that come with the French extract are left out.
+- Airports: the 16 French (and Swiss-run) airports from section 2.
+- Known places: the ten from item 6 plus Bagnères-de-Luchon and Briançon to pass, Nice and Aix-en-Provence as open questions, and Voves (Beauce) and Morcenx (Landes) to fail.
+- **Memory:** France has roughly 600 million map nodes. Only about 10 GB of memory was free, so the scripts now keep the node positions for France in a file in the cache instead of in memory. The smaller extracts are unchanged.
+- **Climb search** (`find_climbs.py`): the check that keeps two climb feet apart used one east–west scale for the whole run, which was 12–20% off at the ends once the network spans 28° to 51° N. It now uses each junction's own latitude. This can move a few climbs in Spain slightly.
+- **Walking, gravel and quiet-road measures** (`reach_measures.py`): a new 1 km grid for France and Corsica, overlapping Spain's mainland grid between 41.2° and 44° N. A point reads the first grid it's at least 25 km inside (more than the largest radius, 20 km), so French bases near 44° N aren't cut short. Every existing base in Spain and Portugal still reads the grid it read before.
+- The pipeline's previous outputs are backed up in the cache (`work/pre-france`) for the before/after comparison.
+
+**First results (30 Nov 2026):**
+
+- **Network:** 1.79 million km of rideable road (about 2.7 times the October network), 9.0 million junctions, built in 7 minutes. `check_network.py` gained five French and cross-border distances (Bédoin–Malaucène, Annecy–Talloires, Bourg-d'Oisans–Alpe d'Huez, Perpignan–Figueres, Ajaccio–Corte); all 12 are within 25% of the usual road distance.
+- **Climbs:** 7,170 (4,126 before). **Bases:** 42,007, of which 16,115 pass the gate (9,216 before).
+- **Known places (`gate.py --places`):** all 14 French ones as expected: the ten climbing bases pass with 9–37 near climbs, and Voves and Morcenx fail with none. Nice passes and Aix-en-Provence just passes. The only unexpected result is Deltebre, as in October. Spain's reference climbs (`validate_climbs.py`) match as before.
+- **Famous French climbs:** most are found with about the right gain: Ventoux from Bédoin (1,697 m), the Tourmalet both sides, Galibier, Bonette, Aubisque, Croix de Fer, Grand Colombier, Pailhères, Joux Plane, Jau, Envalira (Andorra). **Several are short or missing.** Some have real dips that end a climb under the agreed rule (a dip of 20 m or more): the Madeleine's north side, the Iseran through Val d'Isère. Others are broken by **false dips at tight hairpins**. On the Col de Turini from La Bollène, the sampled heights drop 38 m in under 100 m on a road that climbs steadily, so the 950 m climb splits into pieces under 300 m and isn't found at all. These come from the terrain model on steep slopes (30 m cells, smoothed over about 150 m), not from the road. Also short: Couillole, Colombière, Mont Cenis, Soulor. Spain has fewer tight hairpin climbs, which is probably why its checks didn't show this.
+- **Weather points:** 377 new 25 km cells (1,060 in all), about 2.7 days of fetching at the free tier.
+
+**Prototype fix for false hairpin dips (30 Nov 2026, owner asked for a prototype):** `find_climbs.py --fill G` (off by default; writes `climbs_fillG.json`) treats any stretch of a road's height profile that falls more steeply than G as a terrain-model error and fills it in. Mathematically, each point is raised to the highest of the slope-G cones from the other points of its edge. Heights only ever go up. Junctions can rise too, because tracks often join at a hairpin's apex: each junction takes the highest value any of its roads gives it, and the fill repeats so roads still agree at junctions. Results against no fill:
+
+| | No fill | Fill at 20% | Fill at 15% |
+|---|---|---|---|
+| 33 famous French climbs within 25% of their usual gain | 19 | 22 | 23 |
+| Col de Turini (both main sides run on past the col to 1,887 m) | neither side | Moulinet side, 1,112 m | both sides, 1,112 and 969 m |
+| Madeleine, Soulor, Couillole, Cayolle | short | recovered or nearer | recovered or nearer |
+| Spain's reference climbs (`validate_climbs.py`) | as before | same; Sa Calobra 625 → 690 m (usual ~670) | same as 20% |
+| Climbs in Spain and Portugal whose gain moves by more than 50 m (of about 4,200) | 10 (newer map only) | 36 | 56 |
+| ... whose foot or top moves by more than 1 km | about 220 | about 470 | about 770 |
+
+Still short under both: the Izoard, Iseran, Mont Cenis, Loze and Vars, which mostly have real dips (ski resorts, Val d'Isère) or continue past the col. These follow the agreed rule.
+
+The 20% limit is the conservative choice: paved roads very rarely fall more than 20% for long, so real descents are almost never touched. 15% recovers a little more, but it would also flatten genuine short steep ramps, for example in the Basque Country and Asturias. **The owner adopted the 20% fill as the method on 30 Nov 2026** (HANDOVER 9.4; `FILL_GRADE` in `find_climbs.py`; `--fill 0` reproduces the old climbs). Rerun the same evening: 7,167 climbs; 16,124 of 42,007 bases pass the gate (16,115 without the fill; 55 bases gained the gate and 46 lost it, all near the threshold). Every test place in `gate.py --places` comes out as before (Deltebre is still the known exception), and `validate_climbs.py` is unchanged apart from Sa Calobra (625 → 690 m). Three new 25 km weather cells were added (1,063 points); the running download picks them up. Its effect on the score can only be measured once the weather download has finished; the before/after comparison of Spain and Portugal would include it.
+
 ## 6. Decisions for the owner
 
 1. **Corsica:** include it? There are no direct flights from Edinburgh or Glasgow at all, but it's superb riding and walking country, and the site is now for research as well as homes. *Recommended: include it.*
 2. **How many areas on the Places pages:** today there are 100 (80 by the default ranking, plus extra summer-flight areas, island groups and Portugal). *Recommended: about 130, keeping at least 25 for France*, so France is well covered even where airport access drags the score down. Each new area also needs photos and descriptions (as DC-43).
 3. **French prices:** keep them private like Spain's and Portugal's (*recommended*), or publish them, which DVF's licence allows.
-4. **Weather download:** the PC needs to stay on for 3–5 days, as in October (DC-7). Is there a good time for that?
+4. **Weather download:** the PC needs to be on, with the owner logged in, for about 2 hours a day on 3–5 days, as in October (DC-7). The scheduled task fetches each day's allowance whenever the PC is on and resumes the next day, so it doesn't need to stay on continuously. *Answered 30 Nov: as soon as it's ready; the PC is on 2–3 hours a day this week.*
 
 ## 7. Order
 
