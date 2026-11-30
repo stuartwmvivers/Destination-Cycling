@@ -103,6 +103,15 @@ def main():
         if not out:   # nothing within EAT_KM: say where the nearest is
             dd, j = etree.query(q); res['nearest'] = {'name': EC[j]['name'], 'km': round(float(dd)), 'n': EC[j]['n']}
         return res
+    # the named town's own OSM point (its centre), for the Google Maps pin: the base itself is a grid point that can be
+    # a few km out of town (owner, 30 November 2026). None for "near X" areas, which aren't in a town.
+    by_name = {}
+    for p in PL: by_name.setdefault(p['name'], []).append(p)
+    def town(i):
+        q = exy(B['lat'][i], B['lon'][i])
+        c = [(math.dist(q, exy(p['lat'], p['lon'])), p) for p in by_name.get(B['name'][i], [])]
+        k, p = min(c, key=lambda x: x[0], default=(None, None))
+        return [p['lat'], p['lon']] if p and k <= SPREAD_KM else None
     areas = []
     for rank, i in enumerate(top, 1):
         z = elevation(B['lat'][i], B['lon'][i])
@@ -120,7 +129,7 @@ def main():
         m = mu['base_muni'][i]; mm = mu['munis'][m] if m >= 0 else None
         ap = lambda code: {'code': code, 'name': airports[code]['name'], 'edi': airports[code].get('edi'), 'gla': airports[code].get('gla')} if code else None
         areas.append({
-            'id': f'a{i}', 'base': i, 'default_rank': rank, 'name': B['name'][i], 'lat': B['lat'][i], 'lon': B['lon'][i],
+            'id': f'a{i}', 'base': i, 'default_rank': rank, 'name': B['name'][i], 'lat': B['lat'][i], 'lon': B['lon'][i], 'town': town(i),
             'muni': mm['name'] if mm else None, 'province': province(mm['ine']) if mm else '', 'country': 'PT' if portuguese(i) else 'ES',
             'elev': None if z is None else round(z), 'built5': B['built5'][i], 'setting': setting(B['built5'][i] or 0),
             'c': {k: B['c_' + k][i] for k in ['climbing', 'weather', 'quiet', 'walking', 'flat', 'gravel', 'built']},
