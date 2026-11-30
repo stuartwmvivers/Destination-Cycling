@@ -35,13 +35,21 @@ OSM_EXTRACTS = {
     'spain': 'https://download.geofabrik.de/europe/spain-latest.osm.pbf',
     'canary-islands': 'https://download.geofabrik.de/africa/canary-islands-latest.osm.pbf',
     'portugal': 'https://download.geofabrik.de/europe/portugal-latest.osm.pbf',
+    # France (with Corsica; docs/france-plan.md), plus Andorra and Monaco so climbs over those borders count
+    'france': 'https://download.geofabrik.de/europe/france-latest.osm.pbf',
+    'andorra': 'https://download.geofabrik.de/europe/andorra-latest.osm.pbf',
+    'monaco': 'https://download.geofabrik.de/europe/monaco-latest.osm.pbf',
 }
 # Copernicus DEM GLO-30 one-degree tiles covering mainland Spain and Portugal + Balearics, the Canaries, and Madeira.
 # Tiles named by their south-west corner; all-sea tiles don't exist (404) and are skipped.
 DEM_URL = 'https://copernicus-dem-30m.s3.amazonaws.com/{n}/{n}.tif'
 DEM_AREAS = [(range(35, 44), range(-10, 5)),     # lat 35-43 N, lon 10 W - 4 E
              (range(27, 30), range(-19, -13)),    # Canaries: lat 27-29 N, lon 19-14 W
-             (range(32, 34), range(-18, -16))]    # Madeira and Porto Santo: lat 32-33 N, lon 18-17 W
+             (range(32, 34), range(-18, -16)),    # Madeira and Porto Santo: lat 32-33 N, lon 18-17 W
+             # France, row by row, only the squares with French land (not southern England, Germany or Switzerland)
+             (range(51, 52), range(1, 3)), (range(50, 51), range(1, 5)), (range(49, 50), range(-2, 9)),
+             (range(47, 49), range(-5, 9)), (range(44, 47), range(-3, 8)), (range(43, 44), range(-2, 8)),
+             (range(41, 43), range(8, 10))]       # Corsica
 
 def dem_name(lat, lon):
     return f"Copernicus_DSM_COG_10_{'N' if lat >= 0 else 'S'}{abs(lat):02d}_00_{'E' if lon >= 0 else 'W'}{abs(lon):03d}_00_DEM"
@@ -51,4 +59,6 @@ def dem_name(lat, lon):
 # plan: CORINE needs an EU login to download; WorldCover doesn't, and is newer and finer.
 LANDCOVER_URL = 'https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_{t}_Map.tif'
 LANDCOVER_TILES = [f"N{la:02d}{'E' if lo >= 0 else 'W'}{abs(lo):03d}" for la in (36, 39, 42) for lo in range(-12, 4, 3)] + \
-                  [f"N27W{lo:03d}" for lo in (21, 18, 15)] + ['N30W018', 'N33W018']
+                  [f"N27W{lo:03d}" for lo in (21, 18, 15)] + ['N30W018', 'N33W018'] + \
+                  [f"N{la:02d}{'E' if lo >= 0 else 'W'}{abs(lo):03d}" for la in (45, 48) for lo in range(-6, 9, 3)] + \
+                  ['N51E000', 'N42E006', 'N39E006', 'N39E009', 'N42E009']   # France: Dunkirk, Provence, Corsica
