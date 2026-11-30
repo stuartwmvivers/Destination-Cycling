@@ -104,6 +104,9 @@
   };
   const tColour = (t) => `var(--t${t < 8 ? 0 : t < 12 ? 1 : t < 16 ? 2 : t < 20 ? 3 : t < 25 ? 4 : 5})`;
   const where = (a) => [a.muni && a.muni !== a.name ? a.muni : null, a.province].filter(Boolean).join(', ');
+  // Google Maps with a pin on the exact point, at town zoom. A search by name was tried (30 Nov 2026) and landed on a
+  // namesake for 3 of 45 hamlets (Gémeos ~20 km away, O Mosteiro, O Arrabal), so the pin is the reliable choice.
+  const gmaps = (lat, lon, z = 14) => `https://www.google.com/maps/place/${lat},${lon}/@${lat},${lon},${z}z`;
   const strengths = (a) => FACTORS.filter((f) => f.id !== 'airport' && comp(a, f.id) >= 0.6).sort((x, y) => comp(a, y.id) - comp(a, x.id)).slice(0, 3)
     .map((f) => ({ climbing: 'Great climbing', weather: 'Sunny riding winters', quiet: 'Quiet roads', walking: 'Good walking', flat: 'Easy rides', gravel: 'Gravel tracks' }[f.id]));
   const winterHigh = (a) => Math.round(a.high[0]);
@@ -500,7 +503,7 @@
             <div class="amap" id="amap" role="region" aria-label="Map of ${esc(a.name)} and its climbs"></div>
             <p class="muted" style="font-size:.85rem">The orange lines join the foot and top of each big climb (straight lines, not the road). The green circles are about a 10-minute walk around each cluster of restaurants, cafés and bars.</p>
             <div class="links">
-              <a class="btn" href="https://www.google.com/maps/@${a.lat},${a.lon},14z" target="_blank" rel="noopener">Open in Google Maps</a>
+              <a class="btn" href="${gmaps(a.lat, a.lon)}" target="_blank" rel="noopener">Open in Google Maps</a>
               <a class="btn" href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${a.lat},${a.lon}" target="_blank" rel="noopener">Street View</a>
             </div>
           </section>
@@ -774,7 +777,7 @@
         ${tags.length ? `<div class="tags">${tags.map((t) => `<span class="tag">${t}</span>`).join('')}</div>` : ''}
         <div class="xlinks">
           ${near && nd < 25 ? `<a class="btn primary" href="#/area/${near.id}">${nd < 2 ? `Open ${esc(near.name)}` : `Nearest listed place: ${esc(near.name)}, ${num(nd)} km`} →</a>` : '<span class="muted" style="font-size:.9rem">Not near any of the listed places yet.</span>'}
-          <a class="btn" href="https://www.google.com/maps/@${G.lat[i]},${G.lon[i]},13z" target="_blank" rel="noopener">Google Maps</a>
+          <a class="btn" href="${gmaps(G.lat[i], G.lon[i], 13)}" target="_blank" rel="noopener">Google Maps</a>
         </div>`;
       $('#xinfo').hidden = false;
       $('.xclose').onclick = close;
