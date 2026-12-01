@@ -118,6 +118,7 @@ These needs are assumptions until the family is asked (section 6).
   - the list and map re-order as you move a control;
   - places that move up or down are briefly marked.
 - **Reset:** "Back to the agreed ranking" in one tap.
+- **Holiday factors (1 December 2026):** two extra sliders, "Leisure appeal" and "Away from the crowds" (busyness turned round: holiday-let beds per 100 residents, 1 at none, 0.8 at 2, 0.6 at 5, 0.4 at 12, 0.2 at 30, 0 at 60 or more). Both default to 0, so the agreed ranking is unchanged; "Quietest" gives Away from the crowds 10 (Quiet roads 20, Walking 10). An area with no figure is judged on its other factors. They come from `appeal.json`, so they rank the Places list only: the Explore map hides them and ignores their weights.
 - **Placement and memory:**
   - on an iPad in landscape or a PC, the panel sits beside the list, open or closed as you like;
   - each person's settings are remembered on their device.

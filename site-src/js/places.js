@@ -24,15 +24,20 @@
     { id: 'walking', label: 'Walking and running', what: 'Paths and trails, and hills to walk up.' },
     { id: 'flat', label: 'Easy rides', what: 'Flat or rolling roads for a gentle day.' },
     { id: 'gravel', label: 'Gravel', what: 'Unpaved tracks through the countryside.' },
+    // area-only: from appeal.json, so they rank the Places list but can't colour the Explore map (grid.json has no such figures)
+    { id: 'appeal', label: 'Leisure appeal', what: 'Popular, well-known holiday places: Wikipedia views and photos shared nearby.', areaOnly: true },
+    { id: 'calm', label: 'Away from the crowds', what: 'Few holiday lets for the number of people who live there.', areaOnly: true },
   ];
-  const AGREED = { climbing: 35, weather: 20, airport: 13, quiet: 12, walking: 10, flat: 5, gravel: 5 };
+  const AGREED = { climbing: 35, weather: 20, airport: 13, quiet: 12, walking: 10, flat: 5, gravel: 5, appeal: 0, calm: 0 };
   const PRESETS = [
     { id: 'agreed', label: 'Our agreed balance', w: AGREED },
-    { id: 'warm', label: 'Warmest winters', w: { climbing: 20, weather: 40, airport: 13, quiet: 10, walking: 10, flat: 4, gravel: 3 } },
-    { id: 'cycling', label: 'Best cycling', w: { climbing: 40, weather: 15, airport: 5, quiet: 20, walking: 0, flat: 10, gravel: 10 } },
-    { id: 'flights', label: 'Easiest to get to', w: { climbing: 25, weather: 15, airport: 35, quiet: 10, walking: 8, flat: 4, gravel: 3 } },
-    { id: 'quiet', label: 'Quietest', w: { climbing: 25, weather: 15, airport: 10, quiet: 25, walking: 15, flat: 5, gravel: 5 } },
+    { id: 'warm', label: 'Warmest winters', w: { climbing: 20, weather: 40, airport: 13, quiet: 10, walking: 10, flat: 4, gravel: 3, appeal: 0, calm: 0 } },
+    { id: 'cycling', label: 'Best cycling', w: { climbing: 40, weather: 15, airport: 5, quiet: 20, walking: 0, flat: 10, gravel: 10, appeal: 0, calm: 0 } },
+    { id: 'flights', label: 'Easiest to get to', w: { climbing: 25, weather: 15, airport: 35, quiet: 10, walking: 8, flat: 4, gravel: 3, appeal: 0, calm: 0 } },
+    { id: 'quiet', label: 'Quietest', w: { climbing: 25, weather: 15, airport: 10, quiet: 20, walking: 10, flat: 5, gravel: 5, appeal: 0, calm: 10 } },
   ];
+  const isPreset = (p) => FACTORS.every((f) => (+S.w[f.id] || 0) === (p.w[f.id] || 0));
+  const MAP_FACTORS = FACTORS.filter((f) => !f.areaOnly);   // what the Explore map can score
   const WHERE = [
     { id: 'all', label: 'Spain & Portugal', f: () => true },
     { id: 'main', label: 'Mainland Spain', f: (a) => a.country === 'ES' && a.lat > 30 && !isBalearic(a) },
@@ -61,12 +66,14 @@
     const yr = a.yr ? airportCurve(a.yr.min) : 0.15;
     return S.flights === 'seasonal' ? Math.max(yr, D.meta.seasonal_credit * (a.any ? airportCurve(a.any.min) : 0.15)) : yr;
   };
-  const comp = (a, k) => (k === 'airport' ? airportVal(a) : a.c[k] || 0);
+  // area-only factors (a.x, set at load) are null where an area has no figure: it is then judged on the other factors
+  const comp = (a, k) => (k === 'airport' ? airportVal(a) : k in a.x ? a.x[k] : a.c[k] || 0);
   function score(a) {
     let s = 0, t = 0;
     for (const f of FACTORS) {
       if (f.id === 'airport' && S.flights === 'ignore') continue;
-      const w = +S.w[f.id] || 0; s += w * comp(a, f.id); t += w;
+      const w = +S.w[f.id] || 0, v = comp(a, f.id);
+      if (w && v != null) { s += w * v; t += w; }
     }
     const base = t ? (s / t) * 100 : 0;
     return S.quieter ? base * (1 - D.meta.built.strength * (a.c.built || 0)) : base;
@@ -108,7 +115,7 @@
   // the base. A search by name was tried (30 Nov 2026) and landed on a namesake for 3 of 45 hamlets (Gémeos ~20 km
   // away, O Mosteiro, O Arrabal), so a pin is the reliable choice.
   const gmaps = (lat, lon, z = 14) => `https://www.google.com/maps/place/${lat},${lon}/@${lat},${lon},${z}z`;
-  const strengths = (a) => FACTORS.filter((f) => f.id !== 'airport' && comp(a, f.id) >= 0.6).sort((x, y) => comp(a, y.id) - comp(a, x.id)).slice(0, 3)
+  const strengths = (a) => FACTORS.filter((f) => f.id !== 'airport' && !f.areaOnly && comp(a, f.id) >= 0.6).sort((x, y) => comp(a, y.id) - comp(a, x.id)).slice(0, 3)
     .map((f) => ({ climbing: 'Great climbing', weather: 'Sunny riding winters', quiet: 'Quiet roads', walking: 'Good walking', flat: 'Easy rides', gravel: 'Gravel tracks' }[f.id]));
   const winterHigh = (a) => Math.round(a.high[0]);
   // eating out: clusters of restaurants, cafés and bars (OpenStreetMap), each counted within about a 10-minute walk
@@ -132,9 +139,16 @@
   const firstSentence = (s) => (s.match(/^.*?[.!?](\s|$)/) || [s])[0].trim();
   const photoCredit = (ph) => `Photo: <a href="${esc(ph.credit.page)}" target="_blank" rel="noopener">${esc(ph.credit.artist)}</a>, ${ph.credit.licence_url ? `<a href="${esc(ph.credit.licence_url)}" target="_blank" rel="noopener">${esc(ph.credit.licence)}</a>` : esc(ph.credit.licence)}, via Wikimedia Commons`;
   // Leisure appeal: percentiles among the listed areas of Wikipedia views, Commons photographers and (private copy) price.
-  // Busyness: holiday-let beds per 100 residents, on a fixed scale. Shown, not scored.
+  // Busyness: holiday-let beds per 100 residents, on a fixed scale. Both score only if the owner weights them in Adjust
+  // (default 0): 'appeal' as it is, 'calm' (Away from the crowds) from busyness, 1 = no lets, falling through the word steps.
   const BUSY = [[2, 'Very quiet'], [5, 'Quiet'], [12, 'Some holiday lets'], [30, 'Busy in season'], [Infinity, 'Very busy in season']];
   const busyVal = (r) => (r.beds_per_100 != null ? r.beds_per_100 : r.lets_unit === 'none within 3 km' ? 0 : null);
+  const CALM = [[0, 1], [2, 0.8], [5, 0.6], [12, 0.4], [30, 0.2], [60, 0]];
+  const calmOf = (b) => {
+    if (b >= 60) return 0;
+    const i = CALM.findIndex(([x]) => x > b), [x0, y0] = CALM[i - 1], [x1, y1] = CALM[i];
+    return y0 + (y1 - y0) * (b - x0) / (x1 - x0);
+  };
   function appealOf(a) {
     const r = APPEAL && APPEAL.areas[a.id];
     if (!r) return null;
@@ -168,7 +182,7 @@
       ${row('Leisure appeal', ap.appeal == null ? null : dots(ap.appeal), ap.appeal == null ? 'Not enough data' : appealWord(ap.appeal))}
       ${row('Busyness', ap.busyStep == null ? null : ap.busyStep + 1, ap.busyStep == null ? 'No data' : BUSY[ap.busyStep][1], 'neutral')}
       <ul class="hol-facts">${facts.map((t) => `<li>${t}</li>`).join('')}</ul>
-      <p class="muted note">Shown, not used in the ranking. Leisure appeal compares this place with the other ${A.length - 1} areas on the list, from Wikipedia views and photographers${Object.keys(PRICE).length ? ' and home prices' : ''}: busy holiday places score high. Busyness is holiday-let beds per resident: under 2 for every 100 residents is very quiet, 30 or more is resort level.</p>
+      <p class="muted note">Not used in the ranking unless you turn them up in Adjust. Leisure appeal compares this place with the other ${A.length - 1} areas on the list, from Wikipedia views and photographers${Object.keys(PRICE).length ? ' and home prices' : ''}: busy holiday places score high. Busyness is holiday-let beds per resident: under 2 for every 100 residents is very quiet, 30 or more is resort level.</p>
     </section>`;
   }
   function facilities(a) {
@@ -250,7 +264,7 @@
   let pins = {};
   function homePage() {
     rank();
-    const pre = PRESETS.find((p) => FACTORS.every((f) => (+S.w[f.id] || 0) === p.w[f.id]));
+    const pre = PRESETS.find(isPreset);
     app.innerHTML = `
       <section class="intro">
         <h1>Places worth a look</h1>
@@ -284,7 +298,7 @@
     const before = ORDER.map((a) => a.id);
     rank();
     prevOrder = before;
-    app.querySelectorAll('[data-preset]').forEach((b) => b.setAttribute('aria-pressed', FACTORS.every((f) => (+S.w[f.id] || 0) === PRESETS.find((p) => p.id === b.dataset.preset).w[f.id])));
+    app.querySelectorAll('[data-preset]').forEach((b) => b.setAttribute('aria-pressed', isPreset(PRESETS.find((p) => p.id === b.dataset.preset))));
     app.querySelectorAll('[data-where]').forEach((b) => b.setAttribute('aria-pressed', S.where === b.dataset.where));
     if (adjustOpen) syncAdjust();
     if (redraw) redraw(fit);
@@ -371,17 +385,18 @@
   }
 
   // ---------- adjust ----------
-  function adjustHtml() {
+  function adjustHtml(onMap) {
     const priced = Object.keys(PRICE).length;
     return `
       <button type="button" class="btn primary adjust-close" id="adjust-done">Done</button>
       <div><h2>Adjust</h2><p class="hint">Move a slider and the list re-orders straight away. Your settings are kept on this device.</p></div>
       <div class="group" style="border-top:0;padding-top:0">
         <h3>How much does each matter?</h3>
-        ${FACTORS.map((f) => `<div class="w" data-w="${f.id}">
+        ${(onMap ? MAP_FACTORS : FACTORS).map((f) => `<div class="w" data-w="${f.id}">
           <label class="w-top" for="w-${f.id}"><span>${f.label}</span><span class="w-word"></span></label>
           <input type="range" id="w-${f.id}" min="0" max="40" step="1" value="${S.w[f.id]}">
           <p>${f.what}</p></div>`).join('')}
+        ${onMap ? `<p class="hint">${FACTORS.filter((f) => f.areaOnly).map((f) => f.label).join(' and ')} are known only for the listed places, so they change the Places list but not the map.</p>` : ''}
       </div>
       <div class="group">
         <h3>Flights</h3>
@@ -418,7 +433,7 @@
   }
   function wireAdjust() {
     syncAdjust();
-    FACTORS.forEach((f) => { $(`#w-${f.id}`).oninput = (e) => { S.w = { ...S.w, [f.id]: +e.target.value }; save(); refresh(); }; });
+    FACTORS.forEach((f) => { const el = $(`#w-${f.id}`); if (el) el.oninput = (e) => { S.w = { ...S.w, [f.id]: +e.target.value }; save(); refresh(); }; });
     app.querySelectorAll('input[name="flights"]').forEach((r) => r.onchange = () => { S.flights = r.value; save(); refresh(); });
     $('#mc-minus').onclick = () => { S.minClimbs = Math.max(1, S.minClimbs - 1); save(); refresh(); };
     $('#mc-plus').onclick = () => { S.minClimbs = Math.min(10, S.minClimbs + 1); save(); refresh(); };
@@ -629,10 +644,10 @@
   };
   function gScore() {
     const tot = new Float32Array(G.N), fail = new Array(G.N);
-    let wsum = 0; FACTORS.forEach((f) => { if (!(f.id === 'airport' && S.flights === 'ignore')) wsum += +S.w[f.id] || 0; });
+    let wsum = 0; MAP_FACTORS.forEach((f) => { if (!(f.id === 'airport' && S.flights === 'ignore')) wsum += +S.w[f.id] || 0; });
     for (let i = 0; i < G.N; i++) {
       let s = 0;
-      for (const f of FACTORS) { if (f.id === 'airport' && S.flights === 'ignore') continue; s += (+S.w[f.id] || 0) * gComp(i, f.id); }
+      for (const f of MAP_FACTORS) { if (f.id === 'airport' && S.flights === 'ignore') continue; s += (+S.w[f.id] || 0) * gComp(i, f.id); }
       tot[i] = (wsum ? s / wsum * 100 : 0) * (S.quieter ? 1 - D.meta.built.strength * (G.built[i] || 0) : 1);
       fail[i] = gPasses(i);
     }
@@ -647,7 +662,7 @@
 
   function explorePage() {
     document.body.classList.add('exploring');
-    const pre = PRESETS.find((p) => FACTORS.every((f) => (+S.w[f.id] || 0) === p.w[f.id]));
+    const pre = PRESETS.find(isPreset);
     app.innerHTML = `
       <section class="xhead">
         <div><h1>Explore the map</h1><p class="muted">Every spot in Spain and Portugal, coloured by how well it suits your choices. Wander, zoom in, tap anywhere.</p></div>
@@ -660,7 +675,7 @@
         </div>
         <div class="chips" role="group" aria-label="Go to">${FRAMES.map((f) => `<button type="button" class="chip small" data-frame="${f.id}">${esc(f.label)}</button>`).join('')}</div>
       </section>
-      ${adjustOpen ? `<aside class="adjust drawer" aria-label="Adjust the colours">${adjustHtml()}</aside>` : ''}
+      ${adjustOpen ? `<aside class="adjust drawer" aria-label="Adjust the colours">${adjustHtml(true)}</aside>` : ''}
       <div class="xwrap">
         <div id="xmap" role="region" aria-label="Map of Spain and Portugal coloured by suitability"></div>
         <div class="legend" id="legend"></div>
@@ -758,7 +773,7 @@
       const yr = apc(G.yc[i]), any = apc(G.ac[i]);
       const ap = yr ? { ...D.meta.airports[yr], min: G.ym[i] } : any ? { ...D.meta.airports[any], min: G.am[i] } : null;
       const p = gPrice(i);
-      const tags = FACTORS.filter((f) => f.id !== 'airport' && (G[f.id][i] || 0) >= 0.6).sort((x, y) => G[y.id][i] - G[x.id][i]).slice(0, 3)
+      const tags = MAP_FACTORS.filter((f) => f.id !== 'airport' && (G[f.id][i] || 0) >= 0.6).sort((x, y) => G[y.id][i] - G[x.id][i]).slice(0, 3)
         .map((f) => ({ climbing: 'Great climbing', weather: 'Sunny riding winters', quiet: 'Quiet roads', walking: 'Good walking', flat: 'Easy rides', gravel: 'Gravel tracks' }[f.id]));
       let near = null, nd = 1e9;
       A.forEach((a) => { const d = Math.hypot(a.lat - G.lat[i], (a.lon - G.lon[i]) * Math.cos(G.lat[i] * Math.PI / 180)) * 111.2; if (d < nd) { nd = d; near = a; } });
@@ -831,6 +846,8 @@
     if (pl && pl.places) PLACE = pl.places;
     if (pr && pr.prices) PRICE = pr.prices;
     if (pr && pr.grid_eur) GRID_EUR = pr.grid_eur;
+    // area-only factors, worked out once (appealOf ranks each area against all the others)
+    A.forEach((a) => { const ap = appealOf(a); a.x = { appeal: ap ? ap.appeal : null, calm: ap && ap.busy != null ? calmOf(ap.busy) : null }; });
     favs = favs.filter((id) => byId[id]); cmp = cmp.filter((id) => byId[id]);
     window.addEventListener('hashchange', route);
     route();
