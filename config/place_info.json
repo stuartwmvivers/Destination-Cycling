@@ -1,5 +1,5 @@
 {
-  "about": "Photos and short descriptions for the first 10 areas (4 Nov 2026). Keys are area name|municipality as in data/processed/site/areas.json. 'photos' are up to five Wikimedia Commons files, the first shown largest, chosen by eye from the place's Wikidata image and Commons category. 'place' and 'living' were written with AI help from the English, Spanish, Catalan and Portuguese Wikipedia articles (linked by 'qid'; 'wiki' is the one shown), keeping only facts found there or widely known; 'checked' is the date. 'Why cycle here' is not stored: app.js writes it from the area's own figures. Run mockup/make_places.py to fetch the photos and credits.",
+  "about": "Photos and short descriptions for every area: the first 10 on 4 Nov 2026, the other 90 on 30 Nov 2026. Keys are area name|municipality as in data/processed/site/areas.json. 'photos' are up to five Wikimedia Commons files, the first shown largest, chosen by eye from the place's Wikidata image, Commons category and geotagged photos nearby. For hamlets and 'near X' areas the text and photos describe the nearest town, or the natural park, where that honestly describes the area. 'place' and 'living' were written with AI help from the English, Spanish, Catalan and Portuguese Wikipedia articles (linked by 'qid'; 'wiki' is the one shown), keeping only facts found there or widely known; 'checked' is the date. 'Why cycle here' is not stored: app.js writes it from the area's own figures. Run pipeline/site/make_places.py to fetch the photos and credits.",
   "places": {
     "Callosa d'en Sarrià|Callosa d'en Sarrià": {
       "qid": "Q1770160",
@@ -138,6 +138,1250 @@
       "living": "A real town that lives all year, and a member of the Cittaslow network of slow towns, with the busy coast close but not on the doorstep.",
       "checked": "2026-11-04",
       "wiki": "https://en.wikipedia.org/wiki/Silves%2C_Portugal"
+    },
+    "Agost|Agost": {
+      "qid": "Q1228383",
+      "photos": [
+        "File:Agost atardecer apaisado.jpg",
+        "File:Imágenes de Agost en marzo del 2025 01.jpg",
+        "File:Imágenes de Agost en marzo del 2025 28.jpg",
+        "File:Imágenes de Agost en marzo del 2025 27.jpg",
+        "File:Imágenes de Agost en marzo del 2025 30.jpg"
+      ],
+      "place": "A town of about 5,200 people 18 km west of Alicante, under the Serra del Ventós (905 m). Far enough from the sea to have missed the Costa Blanca's mass tourism, it has kept its own character and its pottery: around a dozen potteries still work, a few of them making traditional ware. The hills around it have plenty of walking routes.",
+      "living": "A working town rather than a resort, lived in all year. Alicante and the beaches are about 20 minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Agost"
+    },
+    "Arucas|Firgas": {
+      "qid": "Q716384",
+      "photos": [
+        "File:Iglesia de Arucas desde el mirador.JPG",
+        "File:An einem Sonntag Vormittag in Arucas. 11.jpg",
+        "File:An einem Sonntag Vormittag in Arucas. 05.jpg",
+        "File:At Arucas 2022 026.jpg",
+        "File:An einem Sonntag Vormittag in Arucas. 04.jpg"
+      ],
+      "place": "A town of about 39,000 people in the green north of Gran Canaria, next to Las Palmas and part of its urban area. Its landmark is the church of San Juan Bautista, a neo-Gothic 'cathedral' of dark volcanic stone raised in the early 20th century, and the town sits at the foot of the Montaña de Arucas, an extinct volcano with a lookout over the north coast. Banana plantations and a rum distillery are part of the local economy.",
+      "living": "A busy, lived-in town that is close to being a suburb of Las Palmas, with the GC-2 motorway to the capital and the airport. The north of the island is greener and cloudier than the resort south.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Arucas%2C_Las_Palmas"
+    },
+    "Beniarbeig|Beniarbeig": {
+      "qid": "Q1649859",
+      "photos": [
+        "File:Riu Girona a Beniarbeig.jpg",
+        "File:Cauce del río Girona o río Ebo a su paso por Beniarbeig.jpg",
+        "File:Camp de llimeres ala partida dels Rafalets, Beniarbeig.jpg",
+        "File:Biblioteca Pública Municipal d'Ondara 1.jpg"
+      ],
+      "place": "A small town of about 2,500 people in the Marina Alta, in the north-east of Alicante province, on the river Girona among orange groves a few kilometres inland from Dénia. Limestone hills rise behind it, and the mountains and valleys of the Marina Alta are close by.",
+      "living": "Quiet and lived in all year rather than a resort, with the beaches and the bigger towns of the coast, Dénia and Xàbia, a short drive away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Beniarbeig"
+    },
+    "Valsequillo|Valsequillo de Gran Canaria": {
+      "qid": "Q914195",
+      "photos": [
+        "File:Valsequillo de Gran Canaria, en Las Palmas (España).jpg",
+        "File:Santa Brigida, Gran Canaria - panoramio.jpg",
+        "File:Caldera de Tenteniguada (Roque Grande) - panoramio.jpg",
+        "File:Valsequillo de Gran Canaria D81 8119 (33085207625).jpg",
+        "File:Valsequillo - Gran Canaria.jpg"
+      ],
+      "place": "A town of about 9,900 people at about 570 m in the hills of eastern Gran Canaria, 5 km west of Telde and 16 km south-west of Las Palmas. Most of the municipality lies on the island's green middle slopes, between 300 and 1,800 m, with small farms, the palm grove of San Roque and the village of Tenteniguada under the rocks of the summit. It's known for its almond-blossom festival, the Almendro en Flor.",
+      "living": "A rural, lived-in town rather than a resort, with Telde, Las Palmas and the airport all close by. At this height it's cooler and cloudier than the coast.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Valsequillo_de_Gran_Canaria"
+    },
+    "La Vega|Icod de los Vinos": {
+      "qid": "Q572542",
+      "photos": [
+        "File:Icod de los Vinos, en Santa Cruz de Tenerife (España).jpg",
+        "File:ESP Tenerife, Icod de los Vinos, Plaza de Andrés de Lorenzo Cáceres, View 0001.jpg",
+        "File:Icod de los Vinos R01.jpg",
+        "File:Icod de los Vinos, Santa Cruz de Tenerife, Spain - panoramio (30).jpg",
+        "File:Bananenplantage Ruine - panoramio.jpg"
+      ],
+      "place": "La Vega is a hamlet at nearly 1,000 m in the hills above Icod de los Vinos, a town of about 24,600 people in the north-west of Tenerife. Icod is known as the city of the Drago for its ancient dragon tree, one of the island's emblems, and its old quarter is a protected historic centre. Vineyards climb the slopes behind it towards Teide, with the rocky Atlantic coast below.",
+      "living": "Icod is a real town that lives all year, with shops and services down the hill; up at La Vega it's rural and noticeably cooler. The north of Tenerife is greener and cloudier than the south.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Icod_de_los_Vinos"
+    },
+    "Totana|Totana": {
+      "qid": "Q338174",
+      "photos": [
+        "File:Barrio San José Totana.jpg",
+        "File:Yacimiento Cabezuelas .jpg",
+        "File:Arco de las Ollerías o San Pedro.jpg",
+        "File:Plaza-de-la-balsa-vieja fotografia4.jpg"
+      ],
+      "place": "A town of about 33,000 people in the Guadalentín valley of Murcia, at the foot of Sierra Espuña, whose regional park is the area's mountain for walking and riding. It's a traditional pottery town that still lives largely from farming, and the Bronze Age settlement of La Bastida is in the municipality. Trains on the Murcia–Alicante commuter line stop here.",
+      "living": "A working agricultural town rather than a holiday place, lived in all year. Summers in the valley are very hot; the coast at Mazarrón is about half an hour away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Totana"
+    },
+    "near Villa de Arico|Arico": {
+      "qid": "Q657738",
+      "photos": [
+        "File:San Miguel de Tajao coast.jpg",
+        "File:38588 San Miguel de Tajao, Santa Cruz de Tenerife, Spain - panoramio.jpg",
+        "File:Arico, en Santa Cruz de Tenerife (España).jpg",
+        "File:Arco de Tajao.jpg",
+        "File:Camino Real Arico.JPG"
+      ],
+      "place": "The coast of Arico, in the dry south-east of Tenerife. The municipality, about 9,500 people in all, runs from the mountains of the interior down to a rocky shore with small villages and coves such as Poris de Abona, Abades and Tajao; its centre, Villa de Arico, is up the hill at 556 m. The TF-1 motorway runs along the coast to the airport and the resorts of the south.",
+      "living": "Quiet and thinly built compared with the resorts further round the coast, with Tenerife South airport close by. Dry and sunny, and often windy.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Arico"
+    },
+    "Valle de Guerra|San Cristóbal de La Laguna": {
+      "qid": "Q6159099",
+      "photos": [
+        "File:Valle de Guerra. Tenerife.jpg",
+        "File:Valle guerra.ICIA.jpg",
+        "File:At Tenerife 2023 325.jpg",
+        "File:El teide nevado , visto desde el club tagoro - panoramio.jpg"
+      ],
+      "place": "A village in the north-east of Tenerife, part of San Cristóbal de La Laguna, in a farming valley that runs down to the Atlantic. With Bajamar, Tejina and Punta del Hidalgo it makes up a small district at the foot of the Anaga mountains, with sea-water pools on the rocky coast nearby. La Laguna, the island's old capital and a World Heritage city, is about a quarter of an hour away.",
+      "living": "A lived-in farming village rather than a resort, with greenhouses on the coastal plain. The north of Tenerife is greener and cloudier than the south, and the sea is often rough.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/Valle_de_Guerra"
+    },
+    "Vélez-Málaga|Vélez-Málaga": {
+      "qid": "Q492741",
+      "photos": [
+        "File:Vélez-Málaga from Ermita de la Virgen de los Remedios (Vélez-Málaga, Dec 2012).jpg",
+        "File:Jt 201603 DSC 0460.jpg",
+        "File:Jt 201603 DSC 0381.jpg",
+        "File:Jt 201603 DSC 0434.jpg",
+        "File:Vélez-Málaga, the street \"Calle Alcantarilla\".jpg"
+      ],
+      "place": "The capital of the Axarquía, east of Málaga: a market town in the fertile valley of the river Vélez, 4 km inland from its own beach resort, Torre del Mar, with about 86,000 people in the whole municipality. A Moorish fortress tops the hill above the old town, and the hills behind are covered with avocado and mango orchards and the vines that make the Axarquía's raisins.",
+      "living": "A busy, ordinary Andalusian town that isn't run for tourists, with the beach and seafront at Torre del Mar a few minutes away and Málaga about 35 km west.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/V%C3%A9lez-M%C3%A1laga"
+    },
+    "Vallgorguina|Vallgorguina": {
+      "qid": "Q15458",
+      "photos": [
+        "File:Vallgorguina.jpg",
+        "File:Cami de can montasell-vallgorguina-2012.JPG",
+        "File:Campo de futbol-vallgorguina-2012.JPG",
+        "File:Correfoc de la fiesta mayor-2014.JPG",
+        "File:Cal Tallador-Vallgorguina 2015.JPG"
+      ],
+      "place": "A village of about 3,300 people in the Baix Montseny, in a wooded hollow between the Corredor and Montnegre ranges, on the border of the Vallès Oriental and the Maresme. The GR 92 long-distance path along the Mediterranean passes through, the Pedra Gentil dolmen is in the woods nearby, and local roads lead over to Sant Celoni and down to Arenys de Munt and the coast.",
+      "living": "A quiet, green village lived in all year, with plenty of commuters.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Vallgorguina"
+    },
+    "Vélez de Benaudalla|Vélez de Benaudalla": {
+      "qid": "Q619690",
+      "photos": [
+        "File:Vélez de Benaudalla avec en arrière plan la Sierra Nevada.JPG",
+        "File:Presa de Rules - 51576012393.jpg",
+        "File:Guadalfeo1.JPG",
+        "File:Vélez De Benaudalla (166031267).jpeg",
+        "File:Rules1.jpg"
+      ],
+      "place": "A village of about 3,100 people in the valley of the river Guadalfeo, at the inland edge of Granada's Costa Tropical, where the A-44 motorway from Granada reaches the coast. The Sierra Nevada rises to the north, the Rules reservoir is just upstream, and Motril and Salobreña are on the coast about 10 km south.",
+      "living": "A quiet, ordinary village lived in all year, with the beaches of the Costa Tropical a quarter of an hour away and Granada about 45 minutes up the motorway.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/V%C3%A9lez_de_Benaudalla"
+    },
+    "la Vila Joiosa / Villajoyosa|la Vila Joiosa / Villajoyosa": {
+      "qid": "Q935589",
+      "photos": [
+        "File:View of Villajoyosa.jpg",
+        "File:Playa Paraíso, Villajoyosa, España, 2014-07-03, DD 01-02 PAN.JPG",
+        "File:Santuario de la Malladeta.jpg",
+        "File:Fachada de Vilamuseu.jpg",
+        "File:Finca la Barbera dels Aragonés (2).jpg"
+      ],
+      "place": "A coastal town of about 37,000 people, the capital of the Marina Baixa, 32 km north-east of Alicante. Known simply as la Vila, it's an old fishing town famous for its row of brightly painted houses above the river mouth and for its chocolate factories, and it stands on the site of the Iberian and Roman town of Allon. Benidorm is next along the coast.",
+      "living": "A real town with a life of its own as well as visitors, much quieter than Benidorm. The coastal tram runs to Alicante.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Villajoyosa"
+    },
+    "Las Rosas|El Rosario": {
+      "qid": "Q176624",
+      "photos": [
+        "File:At Tenerife 2023 1597.jpg",
+        "File:Santa Cruz de Tenerife, Canary Islands, Spain - panoramio.jpg",
+        "File:At Tenerife 2021 0305.jpg",
+        "File:At Tenerife 2021 0304.jpg"
+      ],
+      "place": "Las Rosas is one of the oldest villages of El Rosario, a municipality of about 18,000 people on the slopes behind Santa Cruz de Tenerife. It runs from the pine forests and farmland of La Esperanza at 900 m, good walking country, down to the built-up coast at Tabaiba and Radazul, with its marina and diving.",
+      "living": "Part of the Santa Cruz metropolitan area, so Santa Cruz, La Laguna and Tenerife North airport are close. The higher slopes are often in cloud.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/El_Rosario_%28Tenerife%29"
+    },
+    "Librilla|Alhama de Murcia": {
+      "qid": "Q1010250",
+      "photos": [
+        "File:Librilla.JPG",
+        "File:Vistadecarrascoy.jpg",
+        "File:Barrancodelosespectros.jpg",
+        "File:Miradordelibrilla.jpg"
+      ],
+      "place": "A village of about 5,900 people in the Bajo Guadalentín, on both sides of the ravine of the river Orón, about 25 km south-west of Murcia. Its houses and church tower stand on the edge of the gorge, with Sierra Espuña on the skyline to the west.",
+      "living": "An ordinary farming village, lived in all year, beside the A-7 motorway to Murcia, Lorca and the coast. Summers are very hot.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Librilla"
+    },
+    "Tamaimo|Guía de Isora": {
+      "qid": "Q6138384",
+      "photos": [
+        "File:A0317 Tenerife, Looking direction Tamaino and Puerto de Santiago aerial view.jpg",
+        "File:J00 766 Tamaimo, Puerto de Santiago.jpg",
+        "File:Teneriffa – Wilde Natur bei Tamaimo - panoramio.jpg",
+        "File:2025 Macizo de Teno 85.jpg",
+        "File:Tamaimo (38931769831).jpg"
+      ],
+      "place": "A village in the south-west of Tenerife, in the municipality of Santiago del Teide, on the road that climbs from the coast at Puerto de Santiago and Los Gigantes up to Santiago del Teide. Around it are old farm terraces, prickly pear and dark volcanic rock, with the cliffs of Los Gigantes close by on the coast.",
+      "living": "A lived-in village rather than a resort, with the beaches and restaurants of Puerto de Santiago a few minutes below. Sunny and dry, like the rest of this coast.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/Tamaimo"
+    },
+    "El Bebedero|La Orotava": {
+      "qid": "Q920391",
+      "photos": [
+        "File:At Tenerife 2021 0282.jpg",
+        "File:-OROTAVA- TENERIFE - panoramio.jpg",
+        "File:003 Tenerife dragon tree in La Orotava - flora of Canary Islands.jpg",
+        "File:003 Tenerife dragon tree in La Orotava - public park greenery in La Orotava, Tenerife.jpg",
+        "File:At La Orotava 2023 004.jpg"
+      ],
+      "place": "El Bebedero is a hamlet at about 930 m on the slopes above La Orotava, the historic town of the Orotava Valley in the north of Tenerife. La Orotava's old centre of balconied houses is a protected historic quarter, and the municipality, the largest on the island, climbs from the coast to the summit of Teide (3,718 m), so much of the Teide National Park lies within it. Puerto de la Cruz is 4 km below the town.",
+      "living": "La Orotava is a town of about 42,500 people with everything you need; up at El Bebedero it's rural, with pine forest above and often cloud. Tenerife North airport is closer than the main airport in the south.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/La_Orotava"
+    },
+    "Jete|Jete": {
+      "qid": "Q531740",
+      "photos": [
+        "File:Jete, en Granada (España).jpg",
+        "File:Itrabo seen towards the sea.jpg",
+        "File:Itrabo seen down Calle Carmen.jpg",
+        "File:Fuente en Otívar (Granada).jpg",
+        "File:Arco de ladrillo de Los Huertos.JPG"
+      ],
+      "place": "A white village of about 1,000 people in the valley of the river Verde, in the west of Granada's Costa Tropical, a few kilometres inland from Almuñécar. The terraced slopes around it are covered with avocado, mango and custard-apple orchards, with the mountains behind.",
+      "living": "Small and quiet, with the beaches of Almuñécar about ten minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/Jete"
+    },
+    "El Romeral|Alhaurín de la Torre": {
+      "qid": "Q976528",
+      "photos": [
+        "File:Alhaurín de la Torre at dusk.jpg",
+        "File:Alhaurín de la Torre na kraji města.JPG",
+        "File:Arcos de Zapata de Alhaurin.jpg",
+        "File:Hacienda Segovia Fountain.jpg",
+        "File:Monte Calamorro (5304666362).jpg"
+      ],
+      "place": "El Romeral is on the edge of Alhaurín de la Torre, a fast-growing town of about 45,000 people at the entrance to the Guadalhorce valley, about 17 km west of Málaga. The town sits on the lower slopes of the Sierra de Mijas, with the river Guadalhorce and its farmland below.",
+      "living": "Effectively part of greater Málaga: suburban, lived in all year, and much grown since the 1990s. Málaga airport is close, and the beaches of Torremolinos and Benalmádena are just over the hill.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Alhaur%C3%ADn_de_la_Torre"
+    },
+    "Novelda|Novelda": {
+      "qid": "Q983473",
+      "photos": [
+        "File:Novelda - Klosteret Santa María Magdalena - panoramio (10).jpg",
+        "File:Ayuntamiento de Novelda, Plaza de España, Novelda, Alicante - panoramio.jpg",
+        "File:Novelda - Klosteret Santa María Magdalena - panoramio.jpg",
+        "File:Novelda - Klosteret Santa María Magdalena - panoramio (13).jpg",
+        "File:Novelda - Klosteret Santa María Magdalena - panoramio (12).jpg"
+      ],
+      "place": "A town of about 26,600 people in the Vinalopó valley inland from Alicante, known for marble quarrying, grapes and the spice trade. On the hill outside town are the Moorish castle of La Mola, with its unusual triangular tower, and the sanctuary of Santa María Magdalena, a church designed by a follower of Gaudí; in town, a modernista house is now a museum.",
+      "living": "A working industrial and farming town, lived in all year. Alicante is about 25 minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Novelda"
+    },
+    "Valldoreix|Molins de Rei": {
+      "qid": "Q2891751",
+      "photos": [
+        "File:34 Cases del passeig de Rubí (Valldoreix, Sant Cugat del Vallès), des del pge. Figuera.jpg",
+        "File:Església de Valldoreix.jpg",
+        "File:61 Xalet de l'avinguda de Joan Borràs, 38 (Valldoreix, Sant Cugat del Vallès).jpg",
+        "File:35 Xalet a la rbla. Mn. J. Verdaguer 104-106 (Valldoreix, Sant Cugat del Vallès).jpg",
+        "File:56 Xalet de Manuel Borràs, av. Joan Borràs 40 (Valldoreix, Sant Cugat del Vallès).jpg"
+      ],
+      "place": "A garden suburb of about 8,800 people at the southern end of Sant Cugat del Vallès, on the northern slopes of the Collserola hills just behind Barcelona. It grew from about 1916 as a garden city of villas around the old Romanesque church of Sant Cebrià and the railway station, and it has its own local council within Sant Cugat.",
+      "living": "Leafy and residential, with FGC trains into central Barcelona and the Collserola forest park on the doorstep.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Valldoreix"
+    },
+    "near Gondomar|Tomiño": {
+      "qid": "Q1628263",
+      "photos": [
+        "File:Vista Panoramica .jpg",
+        "File:Tomiño (52057408006).jpg",
+        "File:Iglesia de San Miguel de Peitieiros - Gondomar (Pontevedra).jpg",
+        "File:Iglesia de San Miguel de Peitieiros (1506974737).jpg"
+      ],
+      "place": "Hill country in the north of Tomiño, a municipality of about 13,700 people in the Baixo Miño, in Galicia's far south-west. Tomiño runs down to the river Miño, the border with Portugal, opposite Vila Nova de Cerveira; Tui is next door, and Gondomar and the Vigo area are over the hills to the north.",
+      "living": "Rural and green, with scattered villages and woods. Vigo is about half an hour away. Like the rest of coastal Galicia, it's wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Tomi%C3%B1o"
+    },
+    "La Cala del Moral|Málaga": {
+      "qid": "Q3206993",
+      "photos": [
+        "File:Rincon de la Victoria.jpg",
+        "File:Rincón de la Victoria, Málaga, Spain - panoramio.jpg",
+        "File:Málaga-Este, Málaga, Spain - panoramio.jpg",
+        "File:Old Railway in La Cala del Moral 01.jpg",
+        "File:La Cochinita (Lalone, 2022) 02.jpg"
+      ],
+      "place": "A seaside town of about 16,000 people just east of Málaga, part of Rincón de la Victoria and now joined to it along the shore; this area is on the hills above it, at around 300 m. It began as a fishing village in the early 20th century, and a path runs along the cliffs and through the tunnels of the old coastal railway to Rincón.",
+      "living": "A lived-in commuter town on the edge of Málaga, busy in summer.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/La_Cala_del_Moral"
+    },
+    "Castalla|Castalla": {
+      "qid": "Q1646122",
+      "photos": [
+        "File:Castle of Castalla.jpg",
+        "File:Castell de Castalla.jpg",
+        "File:Ermita i església des de la torre Grossa del castell, Castalla.jpg",
+        "File:Panorámica del valle de Xorret de Catí (16222076080).jpg",
+        "File:Castalla vista de de la torre Grossa del Castell.jpg"
+      ],
+      "place": "A town of about 11,900 people at around 700 m in the mountains of inland Alicante, 35 km from the city, and the main town of the Foia de Castalla basin. Its castle stands on the rocky hill above the old town, and pine-covered ranges surround the basin.",
+      "living": "A working town, lived in all year, with cooler winters than the coast. Alicante is about 35 minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Castalla"
+    },
+    "San Andrés|Santa Cruz de Tenerife": {
+      "qid": "Q1012415",
+      "photos": [
+        "File:Jachten im Nordatlantik in der Nähe vom Strand Playa de las Teresitas auf Teneriffa, Spanien (48225364652).jpg",
+        "File:Teneriffa February 2012 - panoramio (25).jpg",
+        "File:Playa de Las Teresitas en Santa Cruz.jpg",
+        "File:At Tenerife 2022 080.jpg",
+        "File:38729 San Andrés, Santa Cruz de Tenerife, Spain - panoramio (1).jpg"
+      ],
+      "place": "A village of about 3,000 people and one of Tenerife's oldest, founded around 1498 on the coast at the foot of the Anaga mountains, 7 km north-east of Santa Cruz. Its colourful houses climb the hillside above a small fishing harbour, and next to it is Las Teresitas, the city's best-known beach, sheltered by a breakwater. The Anaga mountains rise steeply behind.",
+      "living": "A fishing and residential village with seafood restaurants, busy with beach-goers from the city at weekends. Santa Cruz is ten minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/San_Andr%C3%A9s%2C_Santa_Cruz_de_Tenerife"
+    },
+    "la Font d'en Carròs|la Font d'en Carròs": {
+      "qid": "Q2041807",
+      "photos": [
+        "File:Gallipuentes en el camino de la Foia 02.jpg",
+        "File:La Font d'en Carròs agost 2024 19.jpg",
+        "File:Partidor de Sotaia, Potries 02.jpg",
+        "File:La Font d'en Carròs agost 2024 33.jpg"
+      ],
+      "place": "A small town of about 4,000 people in the Safor, in the south of Valencia province, 6 km from Gandia. It sits among the orange groves at the edge of the coastal plain, with the hills of the Safor rising behind.",
+      "living": "A lived-in town rather than a resort, with Gandia's beach about a quarter of an hour away and Valencia about an hour north.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/Fuente_Encarroz"
+    },
+    "Ponteareas|Ponteareas": {
+      "qid": "Q617119",
+      "photos": [
+        "File:Casa consistorial de Ponteareas.jpg",
+        "File:Corpus Christi Puenteareas 2017 - 35005966310.jpg",
+        "File:Ponteareas, N-120.jpg",
+        "File:Corpus Christi Puenteareas 2017 - 35263482901.jpg"
+      ],
+      "place": "A town of about 23,000 people on the river Tea, a tributary of the Miño, in the Condado district of southern Galicia. It's the centre of a fertile, hilly farming area of vineyards, orchards and cattle, and is best known for its Corpus Christi festival, when residents carpet the streets with flower petals. The ruins of Sobroso castle are close by.",
+      "living": "A busy market town, lived in all year. Vigo is about half an hour away. Green, and wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Ponteareas"
+    },
+    "l'Altet|Alacant / Alicante": {
+      "qid": "Q6746200",
+      "photos": [
+        "File:Панорама Аликанте - panoramio.jpg",
+        "File:Islote en la playa de Tabarca.jpg",
+        "File:Urbanova, vista aerea - panoramio.jpg",
+        "File:Viaje en tren Alicante-Murcia en julio de 2022 97.jpg"
+      ],
+      "place": "A village of about 6,300 people on the coast between Alicante and Santa Pola, part of the municipality of Elche, right beside Alicante–Elche airport. Its long sandy beach has a Blue Flag, and the city of Alicante is just across the bay.",
+      "living": "The airport is next door, which is handy for travel but means aircraft overhead. It's lived in all year, with Alicante and Elche each about a quarter of an hour away.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/El_Altet"
+    },
+    "El Rodeo|Coín": {
+      "qid": "Q1110418",
+      "photos": [
+        "File:Coín 2013 043.jpg",
+        "File:SIERRA DE LAS NIEVES-MALAGA-vista desde coin - panoramio.jpg",
+        "File:NACIMIENTO RIO COIN - panoramio - joselito2311 (2).jpg",
+        "File:Coín 2013 016.jpg",
+        "File:Coin 33.jpg"
+      ],
+      "place": "El Rodeo is in the countryside on the edge of Coín, a town of about 26,600 people in the Guadalhorce valley, 33 km west of Málaga and 30 km north of Marbella. Coín has long lived from farming, marble quarrying and pottery; around it are orchards and smallholdings, with mountains on the skyline.",
+      "living": "A real town lived in all year, with a large foreign community drawn by the Costa del Sol beaches about 25 minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Co%C3%ADn"
+    },
+    "La Mamola|Polopos": {
+      "qid": "Q5964195",
+      "photos": [
+        "File:La Mamola - 52344811463.jpg",
+        "File:Castillo de Baños de Abajo (Granada).jpg",
+        "File:Torre atalaya del Cantor 20210610 02.jpg",
+        "File:Evening over the Contraviesa - Flickr - MarkC333.jpg",
+        "File:Torre atalaya del Cantor 20210610 01.jpg"
+      ],
+      "place": "A coastal village of about 1,000 people in the east of Granada's Costa Tropical, and the seat of the municipality of Polopos. It sits at the foot of a hill topped by the Torre de Cautor, an old watchtower, with a beach and seafront in front and the steep hills of the Contraviesa behind, terraced with vegetable greenhouses.",
+      "living": "A small working village rather than a resort: its fishing fleet left in the 1980s and most work is now in the greenhouses. Motril is about half an hour west.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/La_Mamola"
+    },
+    "Olvan|Olvan": {
+      "qid": "Q15527",
+      "photos": [
+        "File:Mare de Déu del Roser de l'Ametlla de Casserres 1.jpg",
+        "File:Pisos Colònia Ametlla Casserres 1.jpg",
+        "File:Plaça Major d'Olvan - panoramio.jpg",
+        "File:Masia El Raurell de la Quar.jpg",
+        "File:Església de Santa Maria d'Olvan de nit.jpg"
+      ],
+      "place": "A small municipality of about 900 people in the Berguedà, in the foothills of the Catalan Pyrenees, made up of the village of Olvan and part of Cal Rosal, an old industrial colony on the river Llobregat. Berga, the capital of the Berguedà, is a few kilometres north, and the Pyrenean ranges rise beyond it.",
+      "living": "Quiet and rural, with Berga's shops and services close by. Barcelona is about an hour away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Olvan"
+    },
+    "Alcolea|Laujar de Andarax": {
+      "qid": "Q1444083",
+      "photos": [
+        "File:Alcolea, en Almería (España).jpg",
+        "File:Vista de Paterna desde carretera 01.jpg",
+        "File:Restos romanos en Úbeda la Vieja - JJ Merelo.jpg"
+      ],
+      "place": "A small village of about 800 people in the south-west of the Almería Alpujarra, at around 750 m above the valley of the Río Grande de Adra, between the Sierra Nevada and the Sierra de Gádor. It dates from Moorish times, and the municipality also takes in the hamlets of Darrícal and Lucainena among bare, eroded hills.",
+      "living": "Remote and very quiet, with few services. Berja and the coast at Adra are about half an hour away and Almería a little over an hour.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/Alcolea_%28Almer%C3%ADa%29"
+    },
+    "Benimarfull|Benimarfull": {
+      "qid": "Q1770942",
+      "photos": [
+        "File:El Benicadell des de Benimarfull.JPG",
+        "File:Carrer Capella de Benimarfull.JPG",
+        "File:Benimarfull, raconada.JPG",
+        "File:Puente sobre el Río Agrés. - panoramio.jpg",
+        "File:Vía Pecuaria Colada del Camino de Casablanca a Benilup, junto a la Casa Blanca. - panoramio.jpg"
+      ],
+      "place": "A village of about 470 people in the Comtat, in the hills of northern Alicante province, 14.5 km from Alcoi. It sits among olive groves and orchards with mountain ridges on every side, the Serra de Mariola among them.",
+      "living": "Tiny and quiet, with shops and services in Cocentaina and Alcoi nearby.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Benimarfull"
+    },
+    "la Garriga|la Garriga": {
+      "qid": "Q15415",
+      "photos": [
+        "File:075 Sant Esteve de la Garriga, vist des de la Doma.jpg",
+        "File:21 Església de Sant Esteve (la Garriga), façana oest.jpg",
+        "File:203 Torre Enriqueta, c. Rosselló d'Amunt 9 (la Garriga).JPG",
+        "File:223 Cases a la pl. Oliveres 5-11 (la Garriga).JPG",
+        "File:104 La Doma, panteó Fargas, al fons Sant Esteve de la Garriga.jpg"
+      ],
+      "place": "A town of about 17,400 people in the Vallès Oriental, in the valley of the Congost about 35 km north of Barcelona. It's known across Catalonia for its thermal springs and modernista houses, for its furniture industry and for the carpets of flowers laid in the streets for Corpus Christi. Wooded hills rise on both sides of the valley.",
+      "living": "A real town lived in all year, with trains to Barcelona on the R3 line.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/La_Garriga"
+    },
+    "San Bartolomé de Tirajana|San Bartolomé de Tirajana": {
+      "qid": "Q693258",
+      "photos": [
+        "File:Barranco de soria kz1.JPG",
+        "File:Gran Canaria San Bartolomé church R01.jpg",
+        "File:BergweltGranCanarias2.jpg",
+        "File:Gran Canaria San Bartolomé Ayuntamiento R01.jpg",
+        "File:Cadera de Tirajana (4695814166).jpg"
+      ],
+      "place": "Tunte, the village capital of San Bartolomé de Tirajana, sits at about 900 m in the Caldera de Tirajana, a great basin in the mountains of southern Gran Canaria, 17 km inland. It's a farming village below the island's highest peaks, while the municipality, the largest in the Canaries with about 54,000 people, reaches down to the resorts of Maspalomas and Playa del Inglés on the coast.",
+      "living": "Quiet and rural up here, cooler and sometimes cloudy, with the beaches and busy resorts of the south coast about half an hour's drive down.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/San_Bartolom%C3%A9_de_Tirajana"
+    },
+    "Lapela|Salvaterra de Miño": {
+      "qid": "Q1805752",
+      "photos": [
+        "File:Torre de Lapela (4).jpg",
+        "File:Ecopista - panoramio (18).jpg",
+        "File:Lapela (3).jpg",
+        "File:Ecopista - panoramio (21).jpg",
+        "File:Ecopista - panoramio (19).jpg"
+      ],
+      "place": "Both banks of the river Miño, which here forms the border between Spain and Portugal. On the Galician side is Salvaterra de Miño, a town of about 10,600 people opposite Monção, with which it forms a cross-border 'Eurocity'. Across the river is Lapela, a Portuguese village with a medieval tower above the water, and the Ecopista do Minho, a cycle and walking path on an old railway line along the river.",
+      "living": "Green farming country, lived in all year on both sides of the river. Vigo is about 40 minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Salvaterra_de_Mi%C3%B1o"
+    },
+    "Sant Llorenç d'Hortons|Sant Llorenç d'Hortons": {
+      "qid": "Q321918",
+      "photos": [
+        "File:Sant Joan Samora des del turó del Pi Gros.JPG",
+        "File:Montserrat i Sant Llorenç d'Hortons - P1040498.jpg",
+        "File:Montserrat i Sant Llorenç d'Hortons - P1040499.jpg",
+        "File:Vinyes vora Can Miquel de les Planes 20211023.jpg",
+        "File:Rectoria de Sant Llorenç d'Hortons.jpg"
+      ],
+      "place": "A village of about 2,600 people at the north-east tip of the Alt Penedès, where it meets the Anoia and the Baix Llobregat, among vineyards and pine woods with the jagged massif of Montserrat on the skyline. The Penedès is cava country, and there are wine cellars around the village.",
+      "living": "A quiet village lived in all year, close to Martorell and the main motorways.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Sant_Lloren%C3%A7_d%27Hortons"
+    },
+    "Santpedor|Santpedor": {
+      "qid": "Q16736",
+      "photos": [
+        "File:Santpedor.JPG",
+        "File:Montserrat des del Pla de Lluçà, Santpedor (març 2011) - panoramio.jpg",
+        "File:Santa Maria de Claret, Santpedor, el Bages.jpg",
+        "File:Aiguamoll de la Bòbila.jpeg",
+        "File:FGC 254.03 Santpedor (15244563829).jpg"
+      ],
+      "place": "A town of about 7,700 people in the Bages, just north of Manresa on the flattest part of the comarca, among fields with Montserrat on the horizon. It keeps gateways from its old town walls, the Romanesque-Gothic church of Sant Pere and the hermitage of Sant Francesc, and it's the home town of Pep Guardiola. Wetlands south of the town are being restored for birds.",
+      "living": "A growing town of farmland and new industrial estates, lived in all year. Manresa is next door.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Santpedor"
+    },
+    "Lorca|Lorca": {
+      "qid": "Q47571",
+      "photos": [
+        "File:Lorca-Castillo.jpg",
+        "File:Colegiata de San Patricio (Lorca-Murcia).jpg",
+        "File:Lorca Ayuntamiento de Lorca from the eastern end of Plaza de España.jpg",
+        "File:Lorca Castle as seen from Calle Eliodoro Puche.jpg",
+        "File:Lorca Colegiata de San Patricio and panorama of Lorca from Iglesia de Santa Maria 2.jpg"
+      ],
+      "place": "Murcia's third city, with about 99,000 people in a municipality that is the second largest in Spain by area and reaches the sea between Águilas and Mazarrón. Below its great castle, the old town is a protected historic quarter of baroque churches and palaces, nicknamed the city of a hundred coats of arms, and its Holy Week processions are famous. A shallow earthquake did serious damage in 2011.",
+      "living": "A real working city with everything you need, set in dry country that is very hot in summer. Murcia's airport is closer than Alicante's.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Lorca%2C_Spain"
+    },
+    "La Malahá|Las Gabias": {
+      "qid": "Q583023",
+      "photos": [
+        "File:Montículo de Loh con La Malahá al fondo.jpg",
+        "File:La Malahá II.jpg",
+        "File:Sierra Nevada desde Escúzar - WLE Spain 2015.jpg",
+        "File:Torre y puente arabe.jpg",
+        "File:Puente árabe.jpg"
+      ],
+      "place": "A village of about 1,900 people at around 700 m on the south-western edge of the plain of Granada, at the foot of Montevives, a hill once mined, about 15 km south-west of the city. Around it are rolling fields and olive groves, with the Sierra Nevada on the skyline.",
+      "living": "A quiet farming village, lived in all year, about 20 minutes from Granada. Winters are cold at this height.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/La_Malah%C3%A1"
+    },
+    "Almogía|Almogía": {
+      "qid": "Q1754150",
+      "photos": [
+        "File:Almogía.jpg",
+        "File:Castillo de Almogía (Almogía, Sept 2024).jpg",
+        "File:Square Almogía.jpg",
+        "File:Río Campanillas (Málaga). (26503934312).jpg",
+        "File:Iglesia Almogía.jpg"
+      ],
+      "place": "A white hill village of about 4,300 people in the Montes de Málaga, about 25 km north-west of Málaga, among almond and olive groves on rolling hills that rise to Sancti Petri (794 m). The river Campanillas runs through the municipality.",
+      "living": "Most people work down on the coast, so it's a lived-in village rather than a resort. Málaga is about 25 minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Almog%C3%ADa"
+    },
+    "Real|Castelo de Paiva": {
+      "qid": "Q1008953",
+      "photos": [
+        "File:Castelo de Paiva.jpg",
+        "File:Castelo de Paiva - Portugal (292958486).jpg",
+        "File:Paiva - panoramio (12).jpg",
+        "File:Paiva - panoramio (13).jpg",
+        "File:Castelo de Paiva - Portugal (98049793).jpg"
+      ],
+      "place": "A rural parish of about 1,200 people, 5 km from the small town of Castelo de Paiva, in the hills on the south bank of the Douro east of Porto. Its highest point is Monte de Santo Adrião, and the river Paiva runs through wooded valleys close by.",
+      "living": "Very rural, with few services in the parish itself; Castelo de Paiva has shops and services, and Porto is about 45 minutes away. Northern Portugal is green because it's wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://pt.wikipedia.org/wiki/Real_%28Castelo_de_Paiva%29"
+    },
+    "near Mazarrón|Lorca": {
+      "qid": "Q6099336",
+      "photos": [
+        "File:Playa de Calnegre.jpg",
+        "File:Cala de Calnegre 14-12-2024.jpg",
+        "File:Cala Blanca se encuentra en el entorno natural de Puntas d Calnegre, Lorca..jpg",
+        "File:Puntas de Calnegre 07.jpg",
+        "File:Puntas Calnegre- Cabo Cope 01.JPG"
+      ],
+      "place": "Dry hills behind Lorca's short stretch of coast, between Águilas and Mazarrón. The nearest village is Ramonete, about 1,300 people spread along the main road and the road down to the sea, living mainly from greenhouse tomatoes. Below it are some of the wildest beaches and coves in Murcia, at Puntas de Calnegre and Cabo Cope.",
+      "living": "Remote and agricultural, with few services; Mazarrón and Águilas have the shops and the resorts. Sunny almost all year. Murcia's airport is closer than Alicante's.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/Ramonete"
+    },
+    "Castellar del Vallès|Castellar del Vallès": {
+      "qid": "Q13918",
+      "photos": [
+        "File:Iglesia de Sant Esteve de Castellar del Vallés.jpg",
+        "File:Castellar del Vallés con Sant Llorenç del Munt.jpg",
+        "File:Castellar del Vallès. Parish church. 1885-1892. Joan Martorell and Emili Sala, architects (16202479964).jpg",
+        "File:Castellar del Vallés VistaGeneral.jpg",
+        "File:Crta Sentmenat 108.jpg"
+      ],
+      "place": "A town of about 25,400 people in the north of the Vallès Occidental, 7 km from Sabadell and 11 km from Terrassa, on the river Ripoll at the foot of the hills. It grew up on the textile industry, and the mills and houses of the Tolrà family are still part of its heritage. The Sant Llorenç del Munt natural park rises just to the north.",
+      "living": "A lived-in town on the edge of the Barcelona metropolitan area, with mild winters.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Castellar_del_Vall%C3%A8s"
+    },
+    "Benicolet|Benicolet": {
+      "qid": "Q1919305",
+      "photos": [
+        "File:Ayuntamiento de Benicolet 03.jpg",
+        "File:Iglesia de San Juan Bautista de Benicolet 01.jpg",
+        "File:Iglesia de San Juan Bautista de Benicolet 07.jpg",
+        "File:Arcoiris despues de la tormenta - panoramio.jpg"
+      ],
+      "place": "A small village of about 600 people on the eastern side of the Vall d'Albaida, in the hills of southern Valencia province, towards the Safor and Gandia. Around it are orchards and pine-covered hills.",
+      "living": "Tiny and quiet, with few services of its own. Gandia and the coast are about half an hour away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Benicolet"
+    },
+    "A Seara|Moaña": {
+      "qid": "Q1617430",
+      "photos": [
+        "File:Desde el mar - panoramio.jpg",
+        "File:Mejilloneras en Vigo - panoramio.jpg",
+        "File:Moaña vista 1.JPG",
+        "File:Moaña vista.JPG",
+        "File:Moaña vista de Meira.JPG"
+      ],
+      "place": "A Seara is part of Moaña, a town of about 19,300 people on the O Morrazo peninsula, on the north shore of the Ría de Vigo facing the city. It mixes beaches, such as O Con and A Xunqueira, with fishing harbours and mussel and oyster rafts in the ría, and the hills behind rise to Monte Faro de Domaio (624 m), the highest point of the peninsula.",
+      "living": "A seafaring town lived in all year, with many people commuting to Vigo by ferry or over the Rande bridge. Vigo's airport is close. Green, and wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Moa%C3%B1a"
+    },
+    "O Arrabal|O Rosal": {
+      "qid": "Q603015",
+      "photos": [
+        "File:Real Monasterio de Santa María (Oya-Pontevedra).jpg",
+        "File:Cascadas no regato da cal - panoramio.jpg",
+        "File:O Rosal (52044228729).jpg",
+        "File:Casa do concello de O Rosal.jpg",
+        "File:O Rosal (52043954948).jpg"
+      ],
+      "place": "O Arrabal is in the hills of O Rosal, a municipality of about 6,500 people in Galicia's far south-west, between the mouth of the Miño, the border with Portugal, and the Atlantic. The valley is known for its Albariño vineyards, the hills above have waterfalls and the Folón and Picón watermills, and the monastery of Santa María de Oia stands on the coast nearby.",
+      "living": "Rural and green, with A Guarda's harbour and beaches a few minutes away and Vigo about 45 minutes. Wet from autumn to spring, and the Atlantic coast is often windy.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/O_Rosal"
+    },
+    "Pinos Puente|Pinos Puente": {
+      "qid": "Q611199",
+      "photos": [
+        "File:Vista de Pinos Puente (Granada, España).jpg",
+        "File:El río Cubillas por Pinos Puente, en Granada (España).jpg",
+        "File:Brick barn, Fuente Vaqueros, Andalucía, Spain.jpg",
+        "File:Desde los tres juanes - panoramio.jpg",
+        "File:Caserío de la Jeroma (Granada).jpg"
+      ],
+      "place": "A town of about 9,800 people in the north-west of the Vega de Granada, the fertile plain west of the city, where the river Cubillas runs out of the hills. Irrigated fields, poplars and olive groves surround it, with the Sierra Elvira and the hills of Moclín and Íllora behind.",
+      "living": "A farming town, lived in all year and part of Granada's metropolitan area, about 20 minutes from the city. Winters are cold and summers hot. Granada's own airport is a few minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/Pinos_Puente"
+    },
+    "Xixona / Jijona|Xixona / Jijona": {
+      "qid": "Q747527",
+      "photos": [
+        "File:Xixona poble.jpg",
+        "File:2016 01 04 IMG 9999 4. CASCO ANTIGUO DE XIXONA.jpg",
+        "File:Xixona, Alicante-View North-(RLH).jpg",
+        "File:Pista del Barranc del Infern, en el Sabinar. - panoramio.jpg",
+        "File:VISTA DEL CASTILLO Y TORRE GROSSA DE XIXONA AL ATARDECER.jpg"
+      ],
+      "place": "A town of about 7,700 people at around 450 m in the hills behind Alicante, famous as the home of turrón, the almond nougat eaten all over Spain at Christmas. Its old town climbs a steep hill below the ruins of a Moorish castle, and the mountains around are rugged and dry, with almond terraces and cliffs.",
+      "living": "A working town that lives from its turrón and ice-cream factories, busiest before Christmas. Alicante is about half an hour away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Xixona_%2F_Jijona"
+    },
+    "Camacha|Santa Cruz": {
+      "qid": "Q857666",
+      "photos": [
+        "File:Camacha Madeira January 2014 - panoramio.jpg",
+        "File:Eglise de Camacha.jpg",
+        "File:Levada do Caniço.jpg",
+        "File:Camacha, Portugal - panoramio (6).jpg",
+        "File:Madeira em Abril de 2011 IMG 2250 (5664563355).jpg"
+      ],
+      "place": "A small town of about 6,200 people at around 700 m in the hills of south-east Madeira, 7 km north-east of Funchal and 3 km above Caniço. It's known for its wicker basket-making, for the old summer estates of Funchal families, and as the place where the first organised football match in Portugal was played, in 1875. Levada paths run along the wooded valleys around it.",
+      "living": "A lived-in town on the Funchal–Santo António da Serra road, cooler and mistier than the coast below.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Camacha"
+    },
+    "Cepelos|Amarante": {
+      "qid": "Q1023435",
+      "photos": [
+        "File:Amarante (55011037583).jpg",
+        "File:20200202 AmaranteHwy 4655 (49653698203).jpg",
+        "File:Amarante (55009976237).jpg",
+        "File:20200202 AmaranteSub 4774 (49654670157).jpg",
+        "File:BragaAveiro - 217 (30275110806).jpg"
+      ],
+      "place": "A former parish of about 1,800 people on the edge of Amarante, now part of the town's parish, in the valley of the river Tâmega east of Porto. Amarante's old centre, with its granite bridge and the church of São Gonçalo on the riverbank, is a few minutes away, and green, terraced hills with vineyards for vinho verde rise on both sides of the valley.",
+      "living": "Lived in all year, with the shops and services of Amarante next door and the A4 motorway to Porto. Green, and wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://pt.wikipedia.org/wiki/Cepelos_%28Amarante%29"
+    },
+    "Gémeos|Celorico de Basto": {
+      "qid": "Q1818534",
+      "photos": [
+        "File:DSC 0341 (51394345436).jpg",
+        "File:A refuge by the shadow (51392788123).jpg",
+        "File:DSC 0338 (51394944224).jpg",
+        "File:DSC 0350 (51394148277).jpg",
+        "File:Celorico de Basto (30194572642).jpg"
+      ],
+      "place": "A rural former parish of about 650 people in the Basto country of the Minho, right next to Celorico de Basto, the small town at the centre of the municipality. Scattered hamlets, granite farmhouses and watermills lie among green hills, woods and vinho verde vineyards, with mountains on the horizon.",
+      "living": "Very rural, with Celorico's shops and services a few minutes away. Northern Portugal is green because it's wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://pt.wikipedia.org/wiki/G%C3%A9meos_%28Celorico_de_Basto%29"
+    },
+    "Vallmoll|Vallmoll": {
+      "qid": "Q576658",
+      "photos": [
+        "File:Casa de la vila de Vallmoll 02.jpg",
+        "File:Volta de Sant Llorenç (Vallmoll).jpg",
+        "File:Vallmoll Volta stLlorenç IPA-2345 2512.jpg",
+        "File:Vallmoll Volta stLlorenç IPA-2345 2514.jpg",
+        "File:Calders-Escaldes (Vallmoll).3.jpg"
+      ],
+      "place": "A village of about 2,000 people in the Alt Camp, a few kilometres south of Valls and about 15 km north of Tarragona, among vineyards, almond and hazelnut groves and pine woods. Newer housing estates spread out into the woods around the old centre.",
+      "living": "A quiet village lived in all year, with Valls, Reus and Tarragona close by and the beaches of the Costa Daurada about 20 minutes away. Reus airport is nearer than Barcelona's.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Vallmoll"
+    },
+    "Macinhata do Vouga|Águeda": {
+      "qid": "Q1882825",
+      "photos": [
+        "File:CP 9630 (41789279544).jpg",
+        "File:CP E214 (49243990227).jpg",
+        "File:CP 9637 (8922641199).jpg",
+        "File:Antigo-IP5.jpg",
+        "File:CP E123 - Ex. VV 3.13 (8923259628).jpg"
+      ],
+      "place": "A rural parish of about 3,200 people in the hills of Águeda, inland from Aveiro, where the river Vouga leaves the mountains. Its station on the narrow-gauge Vouga line houses a railway museum, and historic trains still run along the line in summer; the valley is green with eucalyptus, pine and small farms.",
+      "living": "Quiet and rural, with Águeda's shops and services about 15 minutes away and Aveiro's beaches about half an hour.",
+      "checked": "2026-11-30",
+      "wiki": "https://pt.wikipedia.org/wiki/Macinhata_do_Vouga"
+    },
+    "O Mosteiro|Vilanova de Arousa": {
+      "qid": "Q32438",
+      "photos": [
+        "File:Molino Y Río Mill River (34280496).jpeg",
+        "File:Casa consistorial de Meis.jpg",
+        "File:Iglesia de Santa María do Mosteiro (3633538262).jpg",
+        "File:Meis, San Tomé de Nogueira 03-01a.jpg",
+        "File:Pendóns de millo, Meis 01-02.jpg"
+      ],
+      "place": "O Mosteiro is the small capital of Meis, a rural municipality of about 4,700 people in the heart of O Salnés, the Albariño wine country of the Rías Baixas. It's a land of maize fields, vineyards and wooded valleys with streams and old mills, with the Cistercian monastery of Armenteira on the hill above. The Ría de Arousa and the beaches of Vilanova and O Grove are a short drive away.",
+      "living": "Rural and quiet, with Pontevedra about 20 minutes away and Santiago de Compostela's airport about 45 minutes. Wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Meis"
+    },
+    "Hostalric|Massanes": {
+      "qid": "Q13643",
+      "photos": [
+        "File:Iglesia de santa maria-hostalric-2012.JPG",
+        "File:079 Muralla d'Hostalric, des de l'estació.jpg",
+        "File:Castell d'Hostalric - 50388881232.jpg",
+        "File:095 Portal de Barcelona (Hostalric), cara exterior.jpg",
+        "File:Hostalric (50388011118).jpg"
+      ],
+      "place": "A small walled town of about 4,500 people in the Selva, above the river Tordera, on the edge of the Montseny. Its medieval walls and towers still circle the old streets, and a large 18th-century fortress, built over the castle that once guarded the road between Barcelona and Girona, crowns the hill. The Montseny massif rises to the west.",
+      "living": "Lived in all year, with trains on the Barcelona–Girona line and the motorway close by. Girona airport is closer than Barcelona's.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Hostalric"
+    },
+    "la Foia|Elx / Elche": {
+      "qid": "Q956720",
+      "photos": [
+        "File:Torre del gall 1.jpg",
+        "File:Orihuela paisaje.jpg"
+      ],
+      "place": "A farming village of about 2,800 people in the countryside of Elche, on the flat, irrigated plain of the Baix Vinalopó south-west of the city. Its landmark is the Torre del Gall, an old country house with a tower. The El Hondo wetlands, a natural park known for its birds, are close by, with the Sierra de Orihuela on the skyline.",
+      "living": "Rural but close to everything: Elche is about 15 minutes away, and the airport and the beaches of Santa Pola are close too.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/La_Hoya_%28Alicante%29"
+    },
+    "Nigüelas|Nigüelas": {
+      "qid": "Q606160",
+      "photos": [
+        "File:RK1502 P1020198 Niguelas.jpg",
+        "File:Spain - Nigüelas - 51713754771.jpg",
+        "File:RK1502 P1020206 Niguelas.jpg",
+        "File:Walking path in Lecrín during golden hour (DSCF6047).jpg",
+        "File:RK1502 P1020310 Falla de Niguelas.jpg"
+      ],
+      "place": "A village of about 1,200 people at around 900 m in the Lecrín valley, on the western flank of the Sierra Nevada south of Granada. Most of the municipality lies within the Sierra Nevada National and Natural Park, the river Torrente rises there, and the Nigüelas fault, a long scarp in the mountainside, is a protected natural monument.",
+      "living": "A quiet village lived in all year, about half an hour from Granada and 45 minutes from the coast at Motril. Winters are cold at this height.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/Nig%C3%BCelas"
+    },
+    "Palol de Revardit|Palol de Revardit": {
+      "qid": "Q13609",
+      "photos": [
+        "File:Sant Miquel de Palol de Revardit 8.jpg",
+        "File:Ca l'Uric Gros, pedrera d'en Masoliver i granja d'en Riera - Palol de Revardit - P1120980.jpg",
+        "File:Vista des de la Beguda - Palol de Revardit - P1130027.jpg",
+        "File:Sant Miquel de Palol de Revardit.JPG",
+        "File:Pou de glaç.JPG"
+      ],
+      "place": "A rural municipality of about 460 people in the Pla de l'Estany, south of Banyoles and a few kilometres north of Girona, made up of Palol de Revardit and the hamlets of Riudellots de la Creu and Sant Martí de la Mota. Farmland and oak and pine woods roll away towards the volcanic Garrotxa and the Pyrenees.",
+      "living": "Very quiet, with Banyoles and its lake and the city of Girona each about 15 minutes away. Girona airport is close.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Palol_de_Revardit"
+    },
+    "Moraira|Benissa": {
+      "qid": "Q1349520",
+      "photos": [
+        "File:Vista de Moraira des del Cap d'Or.JPG",
+        "File:Bahía de Moraira.jpg",
+        "File:Far City (48701144).jpeg",
+        "File:Moraira (6914943284).jpg",
+        "File:Moraira - panoramio (8).jpg"
+      ],
+      "place": "A small, upmarket seaside town on the Costa Blanca, part of Teulada in the Marina Alta, 80 km north of Alicante. It grew from a fishing village around its harbour and old castle, and with neighbouring El Portet it has about 8 km of coves, rocky shore and small beaches, backed by hills of villas and vineyards, with the Peñón de Ifach in view down the coast.",
+      "living": "Mostly holiday and retirement homes, with a large foreign community; busy in summer and much quieter in winter.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Moraira"
+    },
+    "Benahavís|Benahavís": {
+      "qid": "Q816672",
+      "photos": [
+        "File:Benahavís DSCF1477.JPG",
+        "File:Benahavis climbing - panoramio (1).jpg",
+        "File:Torre Leonera, en Banahavís, provincia de Málaga.jpg",
+        "File:Benahavís DSCF1473.JPG",
+        "File:Benahavís DSCF1476.JPG"
+      ],
+      "place": "A white mountain village of about 9,500 people on the southern edge of the Serranía de Ronda, 7 km inland from the coast between Marbella and Estepona. Its land is cut by the gorges of the Guadalmina, Guadaiza and Guadalmansa rivers and holds the ruins of Montemayor castle. The village is known for its many restaurants, and the municipality for its golf courses and gated estates.",
+      "living": "Prosperous and international, with many villas and holiday homes on the estates below the village. The Costa del Sol beaches are ten minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Benahav%C3%ADs"
+    },
+    "Santomera|Santomera": {
+      "qid": "Q1765918",
+      "photos": [
+        "File:Humedal de Ajauque 002.jpg",
+        "File:Humedal de Ajauque 007.jpg",
+        "File:Presa del embalse de Santomera.jpg",
+        "File:Calle Santomera street in Torrevieja, Alicante, Spain, 2022 January.jpg",
+        "File:Viaje en tren Alicante-Murcia en julio de 2022 71.jpg"
+      ],
+      "place": "A town of about 16,400 people on the north-eastern edge of the Huerta de Murcia, the irrigated plain around the city, where Murcia meets the province of Alicante. The municipality also includes El Siscar and La Matanza, and the Santomera reservoir lies in the dry hills just north of the town.",
+      "living": "An ordinary, lived-in town in Murcia's metropolitan area, about 15 minutes from the city. Summers are very hot.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Santomera"
+    },
+    "near Banyeres de Mariola|Alcoi / Alcoy": {
+      "qid": "Q5485997",
+      "photos": [
+        "File:La serra de Mariola vista des de Benialfaquí.JPG",
+        "File:Sotorroni, vista cap a Polop - panoramio.jpg",
+        "File:Baixada a la cova de Bolumini - panoramio.jpg",
+        "File:Barranc el Troncal - panoramio.jpg",
+        "File:Alcoy, Alicante, Spain - panoramio - jgaldon.jpg"
+      ],
+      "place": "High country in the Serra de Mariola, a limestone range between Alcoi, Cocentaina, Bocairent, Ontinyent and Banyeres de Mariola, most of it a natural park since 2002. It rises to Montcabrer (1,389 m) and is known for its pine and oak woods, its yews and its hundreds of aromatic and medicinal herbs. Banyeres de Mariola, the nearest village, is a few kilometres west.",
+      "living": "Remote countryside with scattered farmhouses; shops and services are in Banyeres, Bocairent and Alcoi. At over 800 m it's cool, and winters can bring snow.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Serra_Mariola_Natural_Park"
+    },
+    "Albatera|Orihuela": {
+      "qid": "Q618585",
+      "photos": [
+        "File:S. Isidro de Albatera-5.JPG",
+        "File:Iglesia de San Jaime Apóstol de Albatera 01.jpg",
+        "File:Casino de Albatera 01.jpg",
+        "File:Iglesia de San Jaime Apóstol de Albatera 05.jpg",
+        "File:Rambla Salada vista general.jpg"
+      ],
+      "place": "A town of about 13,600 people in the north of the Vega Baja del Segura, the irrigated plain of the lower Segura, at the foot of the dry Sierra de Crevillent. It lives from farming, trade and clothing manufacture, and its main monument is the baroque church of Santiago Apóstol, built in 1727. Badlands and bare hills rise just north of the town.",
+      "living": "An ordinary, lived-in town with a station on the Murcia–Alicante line. Summers are very hot.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Albatera"
+    },
+    "Jolda (São Paio)|Arcos de Valdevez": {
+      "qid": "Q1021975",
+      "photos": [
+        "File:Aerial photograph of Rio Lima (1).jpg",
+        "File:Aerial photograph of Rio Lima (4).jpg",
+        "File:Aerial photograph of Rio Lima (2).jpg",
+        "File:Aerial photograph of Rio Lima (7).jpg",
+        "File:Aerial photograph of Rio Lima (8).jpg"
+      ],
+      "place": "A small parish of about 300 people on the north bank of the river Lima in Arcos de Valdevez, a few kilometres downstream of Ponte da Barca, in Portugal's green north-west. Vineyards, woods and small fields run down to the wide, tree-lined river, with the hills of the Peneda-Gerês on the horizon.",
+      "living": "Very rural, with Ponte da Barca and Arcos de Valdevez each a few minutes away for shops and services. The Minho is green because it's wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://pt.wikipedia.org/wiki/S%C3%A3o_Paio_de_Jolda"
+    },
+    "near Mogán|San Bartolomé de Tirajana": {
+      "qid": "Q651257",
+      "photos": [
+        "File:Arguineguin Playa1.jpg",
+        "File:Arguineguin NZ7 0450 (49434522737).jpg",
+        "File:Arguineguin.jpg",
+        "File:Plantation d'aloe vera, Grande Canarie.jpg",
+        "File:WLM14ES - Ruinas del yacimiento prehispánico El Llanillo - rvr (2).jpg"
+      ],
+      "place": "Arguineguín is an old fishing village on the dry south coast of Gran Canaria, in Mogán, now grown into one of the larger towns on this coast, with a beach, a fishing port and fish restaurants. Its Tuesday market is the biggest on the island. Behind it rise bare, sun-baked ravines, and the bigger resorts of Puerto Rico and Maspalomas are on either side.",
+      "living": "A town with locals as well as visitors, less touristy than Maspalomas or Playa del Inglés. Sunny and dry almost all year.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Arguinegu%C3%ADn"
+    },
+    "near Santa Lucía de Tirajana|San Bartolomé de Tirajana": {
+      "qid": "Q63198570",
+      "photos": [
+        "File:Bahia Feliz, Tarajalillo, San Bartolome de Tirajana, Las Palmas, Grand Canaria, Spain - panoramio.jpg",
+        "File:At Gran Canaria 2021 0588.jpg",
+        "File:Castillo del Romeral.jpg",
+        "File:Gran Canaria, playgrounds in San Augustín - panoramio.jpg",
+        "File:Gran Canaria, highway to San Augustín - panoramio.jpg"
+      ],
+      "place": "The south-east coast of Gran Canaria, in San Bartolomé de Tirajana, between the village of Castillo del Romeral (about 3,300 people) and the holiday resorts of Bahía Feliz and Playa del Águila, where an old Binter airliner stands on show by the road. The coast is low and rocky with small beaches, the land behind is dry and flat, and Vecindario, the big town of Santa Lucía de Tirajana, is just inland to the north.",
+      "living": "Sunny, dry and often windy, with holiday complexes on the shore and the GC-1 motorway close by. Maspalomas is about 15 minutes south-west, and Gran Canaria airport is close to the north.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/Castillo_del_Romeral"
+    },
+    "l'Olleria|l'Olleria": {
+      "qid": "Q1993458",
+      "photos": [
+        "File:Ball dels Locos Olleria Magdalena-9.jpg",
+        "File:Ball dels Locos Olleria Magdalena-3.jpg",
+        "File:Ball dels Locos Olleria Magdalena-7.jpg",
+        "File:Ball dels Locos Olleria Magdalena-14.jpg",
+        "File:Ball dels Locos Olleria Magdalena-2.jpg"
+      ],
+      "place": "A town of about 8,800 people in the centre of the Vall d'Albaida, in the hills of southern Valencia province, famous for its glass-making, especially blown glass, and an industrial centre for the valley. Its festivals for Mary Magdalene, with traditional dances such as the Ball dels Locos, music and human towers in the streets, fill the old town each summer.",
+      "living": "A working town, lived in all year, between Xàtiva and Ontinyent. The coast at Gandia is about 40 minutes away and Valencia about an hour.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/L%27Olleria"
+    },
+    "Sanxenxo|Sanxenxo": {
+      "qid": "Q840355",
+      "photos": [
+        "File:Entrepinares - panoramio.jpg",
+        "File:Playa del Silgar, en Sangenjo (Pontevedra, España).jpg",
+        "File:Mares de Sanxenxo (15597434396).jpg",
+        "File:Paisaje - panoramio (5).jpg",
+        "File:Illote da Lanzada 15XI2013.jpg"
+      ],
+      "place": "One of Galicia's best-known seaside resorts, a town of about 18,000 people in the south of O Salnés, on the Atlantic between the rías of Pontevedra and Arousa, 15 km west of Pontevedra. It has Blue Flag beaches, a large marina and lively nightlife, and the hills behind are planted with Albariño vineyards.",
+      "living": "Its population multiplies several times over in summer, and in winter it's much quieter. Pontevedra is about 20 minutes away; Vigo and Santiago airports are each under an hour away. Wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Sanxenxo"
+    },
+    "Dornelas|Vale de Cambra": {
+      "qid": "Q395953",
+      "photos": [
+        "File:Arredores de Silva Escura - Portugal (4601143220).jpg",
+        "File:Vale de Cambra.JPG",
+        "File:Côvo - Portugal (51496953027).jpg",
+        "File:Cabreia e Minas do Braçal I (49830909563).jpg",
+        "File:Silva Escura - Portugal (5115146072).jpg"
+      ],
+      "place": "Dornelas is a hamlet at around 600 m in the hills of Vale de Cambra, a municipality of about 21,000 people inland from Aveiro, on the edge of the Porto metropolitan area. The town itself, an industrial centre, sits in a green valley; above it rise wooded hills and the granite uplands of the Serra da Freita, with waterfalls, stone villages and walking paths.",
+      "living": "Rural at this height, with Vale de Cambra's shops and services about a quarter of an hour below. Green, and wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Vale_de_Cambra"
+    },
+    "Torvizcón|Torvizcón": {
+      "qid": "Q618372",
+      "photos": [
+        "File:Torvizcón.jpg",
+        "File:View at Guardia Civil building - panoramio.jpg",
+        "File:Torvizcon Plaza - panoramio.jpg",
+        "File:Road in Torvizcon - panoramio.jpg"
+      ],
+      "place": "A white village of about 600 people in the southern Alpujarra, on the steep slopes above the Guadalfeo valley between the Sierra Nevada and the Sierra de la Contraviesa. Almonds, vines and figs grow on the terraced hillsides, and its Mudéjar church of Nuestra Señora del Rosario dates from the 16th century. Much of the municipality is within the protected Alpujarra historic site.",
+      "living": "Small, remote and quiet, with Órgiva's shops and market about 20 minutes away. Granada is about an hour away.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/Torvizc%C3%B3n"
+    },
+    "Medas|Gondomar": {
+      "qid": "Q1916042",
+      "photos": [
+        "File:Rio Douro - Portugal (36965938465).jpg",
+        "File:Praia da Lomba - Portugal (28499986727).jpg",
+        "File:Albufeira de Pombal - Portugal (45072532594).jpg",
+        "File:Melres - Portugal (42381506932).jpg",
+        "File:Architecture Along the Duoro River, Portugal (54267022728).jpg"
+      ],
+      "place": "A riverside former parish of about 2,100 people on the north bank of the Douro, in the east of Gondomar, about 20 km upstream from Porto. Wooded hills drop to the river, where there's a marina at Pombal, river beaches, a campsite on the slopes and boats on the water; the parish also takes in Broalhos, Pombal and Vila Cova.",
+      "living": "Quiet and green, with Porto and its airport close by. Wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://pt.wikipedia.org/wiki/Medas"
+    },
+    "Cabeceiras de Basto|Cabeceiras de Basto": {
+      "qid": "Q551048",
+      "photos": [
+        "File:Cabeceiras de Basto - Portugal 🇵🇹 (54786038513).jpg",
+        "File:In and around São Miguel de Refojos V (50665237622).jpg",
+        "File:A swimming hole (50687700133).jpg",
+        "File:Into the arms of the father (50686754141).jpg",
+        "File:In and around São Miguel de Refojos XVII (50669321733).jpg"
+      ],
+      "place": "A small town of about 4,400 people, centre of a hilly municipality of about 15,500 in the Basto country of northern Portugal, below the Serra da Cabreira (1,197 m). The town grew around the great Benedictine monastery of São Miguel de Refojos, with its baroque church, and the valleys around are green with fields, woods and vinho verde vineyards, with granite rivers and pools in the hills.",
+      "living": "A lived-in country town with its own shops and services. Northern Portugal is green because it's wet from autumn to spring, and the hills are cold in winter.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Cabeceiras_de_Basto"
+    },
+    "Betxí|Onda": {
+      "qid": "Q54948",
+      "photos": [
+        "File:Betxí Solaig210805.JPG",
+        "File:Betxí des de l'ermita de sant Antoni.jpg",
+        "File:Palau-castell de Betxí 19.jpg",
+        "File:Palau-castell de Betxí 21.jpg",
+        "File:Palau-castell de Betxí 49.jpg"
+      ],
+      "place": "A town of about 5,700 people on the Plana Baixa, the orange-growing coastal plain south-west of Castelló, at the foot of the Serra d'Espadà. Its landmark is a Renaissance palace of the counts of Arizo, now restored, and it's known for the Sant Antoni Pop Festival. Orange groves surround it, with Vila-real and Onda close by.",
+      "living": "A lived-in town rather than a resort, with Castelló and its beaches about 20 minutes away. Valencia airport is about an hour away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Betx%C3%AD"
+    },
+    "Vilafamés|Vilafamés": {
+      "qid": "Q1116829",
+      "photos": [
+        "File:Castillo de Vilafamés, patrimonio de La Plana de l'Arc, provincia de Castellón.jpg",
+        "File:La atractiva Roca Grossa de Villafamés.jpg",
+        "File:File by Alexander Baranov - IMG 8126 (15977219728).jpg",
+        "File:Façana de la Església parroquial de l'Assumpció (Vilafamés).JPG",
+        "File:File by Alexander Baranov - IMG 8132 (15977347050).jpg"
+      ],
+      "place": "A hill village of about 2,000 people in the Plana Alta, inland from Castelló, listed among the Most Beautiful Villages of Spain. Its old town of narrow, winding streets of red sandstone climbs to a castle of Moorish origin, and the Roca Grossa, a huge boulder, sits balanced on the slope. Below the village are olive groves, almonds and vineyards, with pine-covered hills around.",
+      "living": "Quiet and lived in all year, with many visitors at weekends. Castelló and the coast are about 20 minutes away, and Valencia airport about an hour and a quarter.",
+      "checked": "2026-11-30",
+      "wiki": "https://pt.wikipedia.org/wiki/Vilafam%C3%A9s"
+    },
+    "Cinfães|Cinfães": {
+      "qid": "Q861464",
+      "photos": [
+        "File:Arredores de Marcelim - Portugal (52304579985).jpg",
+        "File:Bustelo da Lage.jpg",
+        "File:Cinfães DSC 0029 (36453875744).jpg",
+        "File:Caminho do Prado IV (36942362026).jpg",
+        "File:4690 Cinfães, Portugal - panoramio - cipriwarrior (1).jpg"
+      ],
+      "place": "A small town of about 3,100 people, centre of a large rural municipality of about 17,500 on the south bank of the Douro, below the Serra de Montemuro. The country is rugged: terraced hillsides, stone villages, old paved mule tracks through the woods and moorland on the tops. It has Romanesque churches, such as São Cristóvão de Nogueira, and towers linked to the Knights Templar.",
+      "living": "Very rural, with the town's shops and services at the centre. Green and wet from autumn to spring; the Montemuro uplands get cold in winter.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Cinf%C3%A3es"
+    },
+    "Nogueira|Peso da Régua": {
+      "qid": "Q2652833",
+      "photos": [
+        "File:20200202 DouroVal 4914.jpg",
+        "File:20200202 DouroVal 4907.jpg",
+        "File:2025-a-Palast Mateus - 33 (54886535855).jpg",
+        "File:20200202 DouroVal 4912.jpg",
+        "File:2025-a-Palast Mateus - 32 (54886246401).jpg"
+      ],
+      "place": "A former parish of about 600 people on a ridge between the rivers Corgo and Tanha, a few kilometres above Peso da Régua, at the western end of the Douro wine region, a World Heritage landscape. Terraced port vineyards and olive groves cover the steep slopes all around, with the river Douro below and the Marão mountains to the west.",
+      "living": "Rural and quiet, with Peso da Régua's shops, station and riverfront about ten minutes down the hill and Vila Real about 20 minutes away. Summers are hot in the Douro valley.",
+      "checked": "2026-11-30",
+      "wiki": "https://pt.wikipedia.org/wiki/Nogueira_%28Vila_Real%29"
+    },
+    "Sóller|Sóller": {
+      "qid": "Q832991",
+      "photos": [
+        "File:Sóller. Ajuntament. Vista (2).jpg",
+        "File:Sóller, en Mallorca (Baleares, España).jpg",
+        "File:Eingang einer Vinca (23121724940).jpg",
+        "File:Sóller Tranvia de Sóller-4338.jpg",
+        "File:Soller, Mallorca - panoramio.jpg"
+      ],
+      "place": "A town of about 14,000 people near Mallorca's north-west coast, 3 km inland from its harbour, Port de Sóller, in a large bowl-shaped valley of orange and lemon groves ringed by the Serra de Tramuntana, a World Heritage landscape. The village of Fornalutx and the hamlet of Biniaraix are in the same valley. A historic wooden train runs over the mountains to Palma, and an old tram runs down to the port.",
+      "living": "A real town, lived in all year, though busy with visitors in summer. Palma is reached through the Sóller tunnel.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/S%C3%B3ller"
+    },
+    "Orpesa / Oropesa del Mar|Orpesa / Oropesa del Mar": {
+      "qid": "Q1596349",
+      "photos": [
+        "File:202007-K5 22662H-LA RENEGÀ.jpg",
+        "File:Overview of Oropesa del Mar, Valencia Region, Spain.jpg",
+        "File:202007-K5 22671h-LA RENEGÀ.jpg",
+        "File:Castell d'Orpesa 13.jpg",
+        "File:202007-K5 22712h1-LA RENEGÀ.jpg"
+      ],
+      "place": "A seaside town of about 12,600 people on the coast of the Plana Alta, north of Castelló. The old village on its hill, with the ruins of a castle, looks over sandy bays to the south and a rocky coast of small coves and cliffs to the north, where a coastal path runs past old watchtowers. Holiday apartments line the bays.",
+      "living": "A resort that fills up in summer and quietens in winter, though the old town is lived in all year. Castelló is about 20 minutes away and Valencia airport about an hour.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Oropesa_del_Mar"
+    },
+    "Carvoeiro|Viana do Castelo": {
+      "qid": "Q1046208",
+      "photos": [
+        "File:Green and rolling countryside in northern Portugal (52712607091).jpg",
+        "File:CP 2611 (54738128455).jpg",
+        "File:Pelos Caminhos da Chã de Arefe I (51812145271).jpg",
+        "File:Pelos Caminhos da Chã de Arefe II (51811311927).jpg",
+        "File:Pelos Caminhos da Chã de Arefe III (51812376158).jpg"
+      ],
+      "place": "A rural parish of about 1,000 people in the hills of Viana do Castelo, on its border with Barcelos, in Portugal's green north-west, the Minho. Granite farmhouses, maize fields and woods fill the valley, and the Minho railway line crosses the valley nearby on a tall stone viaduct. Viana do Castelo, an old port with Atlantic beaches, is about a quarter of an hour away.",
+      "living": "Rural and quiet, with shops and services in neighbouring Barroselas and in Viana. The Minho is green because it's wet from autumn to spring.",
+      "checked": "2026-11-30",
+      "wiki": "https://pt.wikipedia.org/wiki/Carvoeiro_%28Viana_do_Castelo%29"
+    },
+    "Avelãs de Caminho|Anadia": {
+      "qid": "Q2258947",
+      "photos": [
+        "File:Anadia - Portugal (1422156059).jpg",
+        "File:Anadia - Portugal (1893088396).jpg",
+        "File:Aliança Underground Museum - panoramio (3).jpg",
+        "File:CPA 4002 (46969866234).jpg",
+        "File:Anadia - Portugal (2688539571).jpg"
+      ],
+      "place": "A village of about 1,300 people in Anadia, in the Bairrada, the wine country between Aveiro and Coimbra known for its sparkling wines and for roast suckling pig. Vineyards and pine woods cover the low hills around, the big wine cellars of the area are close by, and the main Lisbon–Porto railway passes through.",
+      "living": "A quiet, lived-in village with Anadia's shops and services a few minutes away. Coimbra and Aveiro are each about half an hour away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Avel%C3%A3s_de_Caminho"
+    },
+    "Câmara de Lobos|Câmara de Lobos": {
+      "qid": "Q623736",
+      "photos": [
+        "File:Bahía de Cámara de Lobos, Madeira, Portugal, 2019-05-29, DD 50.jpg",
+        "File:20211122.Câmara de Lobos.-026.jpg",
+        "File:2012-10-25 15-17-03 Pentax JH (49281477561).jpg",
+        "File:Shoreside buildings and walkway in Câmara de Lobos, Madeira, 2023 May.jpg",
+        "File:2016. A costa en Cámara de Lobos. Madeira. Portugal.jpg"
+      ],
+      "place": "A fishing town just west of Funchal on Madeira's south coast, the main port for the island's black scabbardfish, with colourful boats pulled up in a small rocky bay. The municipality, about 33,000 people, climbs steeply from the sea past banana terraces and vineyards to the mountains, and includes Cabo Girão, one of the highest sea cliffs in Europe, and the valley of Curral das Freiras.",
+      "living": "Effectively a suburb of Funchal, lived in all year, with steep streets and busy with visitors at the harbour.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/C%C3%A2mara_de_Lobos"
+    },
+    "São Jorge|Santana": {
+      "qid": "Q1088866",
+      "photos": [
+        "File:2010-03-03 15 12 04 Portugal-São Jorge.jpg",
+        "File:2010-03-03 14 03 06 Portugal-São Jorge.jpg",
+        "File:2010-03-03 15 15 31 Portugal-São Jorge.jpg",
+        "File:Vista do Miradouro da Vigia - Ilha da Madeira - Portugal (52527637445).jpg",
+        "File:2010-03-03 15 13 42 Portugal-São Jorge.jpg"
+      ],
+      "place": "A farming parish of about 1,200 people on Madeira's green north coast, in Santana, founded in 1515 and one of the oldest on the island. Its houses and small terraced fields sit on a plateau above high sea cliffs, with a lighthouse on the point, and deep wooded valleys run up into the mountains behind.",
+      "living": "Rural and quiet, with Santana's shops and services a few minutes away. The north side of Madeira is cooler, cloudier and wetter than the south.",
+      "checked": "2026-11-30",
+      "wiki": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jorge_%28Santana%29"
+    },
+    "Marratxí|Marratxí": {
+      "qid": "Q950940",
+      "photos": [
+        "File:Marratxinet2.JPG",
+        "File:Marratxinet vist des de Sa Cabaneta.JPG",
+        "File:Sant Marçal venguent de Marratxinet.JPG",
+        "File:Marratxinet3.JPG",
+        "File:Pas peatonal per sota Ma-13.jpg"
+      ],
+      "place": "A municipality of about 40,000 people just north-east of Palma, on the edge of the Raiguer, with no single centre: it's a string of villages and residential estates, such as Pont d'Inca, Pla de na Tesa, Pòrtol and Sa Cabaneta, among fields, almond groves and low wooded hills, with the Serra de Tramuntana to the north. Pòrtol and Sa Cabaneta are known for their pottery.",
+      "living": "Effectively Palma's suburbs, lived in all year, with trains on the Mallorca line into the city.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Marratx%C3%AD"
+    },
+    "Portals Nous|Calvià": {
+      "qid": "Q974395",
+      "photos": [
+        "File:06042024-20240406 MIRADOR PORTALS NOUS (9).jpg",
+        "File:Portals Nous, Illes Balears, Spain - panoramio (24).jpg",
+        "File:Costa blanes03b.jpg",
+        "File:Costal Portals, Illetas, Mallorca - panoramio.jpg",
+        "File:Calvia Bendinat.jpg"
+      ],
+      "place": "An upmarket resort and residential area of about 2,100 people in Calvià, on the bay of Palma west of the city, including the villas of Bendinat. It has Puerto Portals, a well-known marina of large yachts, three beaches, a wide cove with the small island of Illa d'en Sales, and a Marineland dolphin park. Wooded hills of villas rise behind the shore.",
+      "living": "One of Mallorca's most expensive addresses, popular with the wealthy and with summer visitors; quieter in winter. Palma is about 15 minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Portals_Nous"
+    },
+    "Ribeira da Janela|Porto Moniz": {
+      "qid": "Q223437",
+      "photos": [
+        "File:Madeira Nordküste 8.JPG",
+        "File:2010-03-01 11 24 28 Portugal-Porto Moniz.jpg",
+        "File:2010-03-01 11 31 50 Portugal-Porto Moniz.jpg",
+        "File:2010-03-01 11 42 57 Portugal-Porto Moniz.jpg",
+        "File:2010-03-01 11 26 22 Portugal-Porto Moniz.jpg"
+      ],
+      "place": "A tiny parish of about 200 people on Madeira's wild north-west coast, in Porto Moniz, at the mouth of the Ribeira da Janela, the longest stream on the island. Its landmark is a tall sea stack with a natural window through it, just offshore; houses and terraced fields cling to the steep slopes above the river, and the island's only campsite is here.",
+      "living": "Remote and very quiet, with few services; Porto Moniz and its natural rock pools are a few minutes away. The north-west is cooler, cloudier and wetter than the south.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Ribeira_da_Janela"
+    },
+    "Costitx|Sencelles": {
+      "qid": "Q851224",
+      "photos": [
+        "File:Costitx, Mallorca - vista aèria (2013).jpg",
+        "File:Costitx.jpg",
+        "File:Costitx, carrer Major.jpg",
+        "File:Santuari de Son Corró 04.jpg",
+        "File:Casa de camp a Costitx.jpg"
+      ],
+      "place": "A small village of about 1,600 people in the centre of Mallorca, on the Pla, the island's farming plain of almonds, cereals and stone walls. Near it is Son Corró, a Talayotic sanctuary where the famous bronze bulls' heads of Costitx were found, and just to the south is the Mallorca Astronomical Observatory.",
+      "living": "Quiet and rural, with Inca about 15 minutes away and Palma about half an hour.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Costitx"
+    },
+    "s'Arenal de Llucmajor|Llucmajor": {
+      "qid": "Q355580",
+      "photos": [
+        "File:Les Meravelles, Palma, Illes Balears, Spain - panoramio (649).jpg",
+        "File:S’Arenal Luftbild 02.JPG",
+        "File:Platja de Palma 2013-09-19.JPG",
+        "File:El Arenal-i sétány, Mallorca.jpg",
+        "File:Mallorca - Panorama de la Bahía de Palma visto desde El Arenal - panoramio.jpg"
+      ],
+      "place": "A seaside resort of about 10,000 people at the eastern end of the Bay of Palma, split between Llucmajor and Palma, at the end of Playa de Palma, a beach about 4 km long. It began as a fishermen's and quarrymen's village and grew after the railway arrived in the 1910s; today it's a busy holiday town of hotels and apartments along the beach promenade.",
+      "living": "Very busy in summer and much quieter in winter, though many people live here all year. Palma airport is very close and the city about 15 km away.",
+      "checked": "2026-11-30",
+      "wiki": "https://ca.wikipedia.org/wiki/L%27Arenal"
+    },
+    "Banyalbufar|Banyalbufar": {
+      "qid": "Q616408",
+      "photos": [
+        "File:Banyalbufar Terraces - panoramio.jpg",
+        "File:Bañalbufar (Baleares, España).jpg",
+        "File:Banyalbufar - panoramio.jpg",
+        "File:Banyalbufar 23.jpg",
+        "File:Auf dem Wanderweg zwischen Banyalbufar und Port des Canonge.jpg"
+      ],
+      "place": "A small village of about 570 people on Mallorca's west coast, in the Serra de Tramuntana, a World Heritage landscape, about 25 km from Palma. Its stone houses sit among steep terraces of vines and vegetables, watered by old irrigation tanks, above the sea, and the GR 221 dry-stone route passes through on its way along the mountains.",
+      "living": "Quiet and lived in all year, with few shops; Esporles and Palma have the rest. The mountain road is narrow and winding.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Banyalbufar"
+    },
+    "Sa Pobla|sa Pobla": {
+      "qid": "Q984493",
+      "photos": [
+        "File:La Puebla, en Baleares (España).jpg",
+        "File:Búger - Sa Pobla (Puig de Santa Magdalena) 01 ies.jpg",
+        "File:Recol·lecció de patates.JPG",
+        "File:Sa Pobla Placa Major 02.jpg",
+        "File:Nationalpark Alcudia Mallorca (22212437072) (2).jpg"
+      ],
+      "place": "A farming town of about 15,000 people in the north of Mallorca, on the plain between the Serra de Tramuntana and the Bay of Alcúdia. Its fertile, well-watered fields make it the island's main market-garden town, known for early potatoes, many of them exported to Britain, and the S'Albufera wetlands, rich in birds, are close by. It's the terminus of the Mallorca railway.",
+      "living": "A real working town, lived in all year, with the beaches of Alcúdia and Pollença about 15 minutes away. Trains run to Palma.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Sa_Pobla"
+    },
+    "s'Arracó|Andratx": {
+      "qid": "Q9072272",
+      "photos": [
+        "File:S'Arracó (1).jpg",
+        "File:04 Plaça del General Weyler, s'Arracó (Andratx).jpg",
+        "File:S'Arracó (2).jpg",
+        "File:03 Casa a la pl. Toledo 3, cantonada pl. General Weyler (s'Arracó).jpg",
+        "File:Andratx 003.jpg"
+      ],
+      "place": "A village of about 800 people in its own valley in the far south-west of Mallorca, part of Andratx, between the valleys of Andratx and sa Palomera. It grew around a chapel in the early 18th century, and most of its houses line the road from Andratx to Sant Elm, among almond, olive and citrus groves with pine-covered hills around. The fishing harbour and marina of Port d'Andratx are close by.",
+      "living": "Quiet, with a large foreign community, and Sant Elm's beach and the Dragonera island a few minutes away.",
+      "checked": "2026-11-30",
+      "wiki": "https://es.wikipedia.org/wiki/S%27Arrac%C3%B3"
     }
   }
 }
