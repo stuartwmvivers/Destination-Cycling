@@ -1,7 +1,7 @@
 {
  "radius_km": 15,
  "source": "OpenStreetMap via Overpass API",
- "fetched": "2026-11-05",
+ "fetched": "2026-12-03",
  "areas": {
   "a2651": {
    "shops": 14,
@@ -5722,6 +5722,2167 @@
     {
      "name": "Yes We Bike!",
      "km": 11.9,
+     "hire": false,
+     "repair": false,
+     "web": "https://yeswe.bike/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a17203": {
+   "shops": 23,
+   "hire": 3,
+   "repair_stations": 21,
+   "near": [
+    {
+     "name": "Materiel-velo.com",
+     "km": 4.3,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.materiel-velo.com/a145-magasin-materiel-velo-la-motte-servolex.html",
+     "kind": "shop"
+    },
+    {
+     "name": "Atelier Titane / Grade9",
+     "km": 5.1,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.ateliertitane.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Le Guidon urbain",
+     "km": 5.5,
+     "hire": false,
+     "repair": false,
+     "web": "https://guidonurbain.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Mondovélo Chambéry",
+     "km": 5.8,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.sport2000.fr/magasins/fiche/730199-mondovelo-chambery",
+     "kind": "shop"
+    },
+    {
+     "name": "Vélostation (Public)",
+     "km": 5.8,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Synchro Vélostation",
+     "km": 5.8,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.velostation-chambery.fr/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Roue libre - Vélobricolade Fodere",
+     "km": 5.9,
+     "hire": false,
+     "repair": true,
+     "web": "https://rouelibre.net",
+     "kind": "shop"
+    },
+    {
+     "name": "Fringale",
+     "km": 6.0,
+     "hire": false,
+     "repair": true,
+     "web": "https://fringalecafe.fr/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a17446": {
+   "shops": 14,
+   "hire": 2,
+   "repair_stations": 8,
+   "near": [
+    {
+     "name": "Tonton Cycles",
+     "km": 6.9,
+     "hire": false,
+     "repair": true,
+     "web": "https://tontoncycles.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Giant",
+     "km": 7.4,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.giant-aix-les-bains.fr",
+     "kind": "shop"
+    },
+    {
+     "name": "Glacier Cycles",
+     "km": 8.0,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.glacier-cycles.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "Vélobricolac",
+     "km": 8.4,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.velobricolac.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Grand Lac Vélodéa",
+     "km": 8.4,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Ecox",
+     "km": 8.5,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.ecox.fr/nos-magasins/aix-les-bains",
+     "kind": "shop"
+    },
+    {
+     "name": "JHOG",
+     "km": 8.8,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.jhog.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Cycles Capcool",
+     "km": 9.0,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.cyclescapcool.com/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a17678": {
+   "shops": 3,
+   "hire": 18,
+   "repair_stations": 6,
+   "near": [
+    {
+     "name": "Agence J'yvélo",
+     "km": 4.9,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Saint-Félix - Centre-Bourg",
+     "km": 6.7,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Alby-sur-Chéran - Parking covoiturage",
+     "km": 8.4,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Prolinx Sport",
+     "km": 9.0,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Alby-sur-Chéran - Collège",
+     "km": 9.3,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Héry-sur-Alby - Centre-Bourg",
+     "km": 9.6,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Chainaz-les-Frasses - Salle des fêtes",
+     "km": 9.6,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Alby-sur-Chéran - Centre-Bourg",
+     "km": 9.6,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    }
+   ]
+  },
+  "a6578": {
+   "shops": 0,
+   "hire": 0,
+   "repair_stations": 0,
+   "near": []
+  },
+  "a6316": {
+   "shops": 9,
+   "hire": 1,
+   "repair_stations": 0,
+   "near": [
+    {
+     "name": "Pedalsempre",
+     "km": 9.3,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "GaiaBike",
+     "km": 9.4,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Orlando",
+     "km": 9.5,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Câmara Municipal de Arouca",
+     "km": 11.7,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "2 Bike Store",
+     "km": 13.6,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Vitor Bikes",
+     "km": 13.8,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Extreme Cycles",
+     "km": 14.0,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Full bike",
+     "km": 14.2,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a6001": {
+   "shops": 4,
+   "hire": 2,
+   "repair_stations": 1,
+   "near": [
+    {
+     "name": "Dragobikes",
+     "km": 7.2,
+     "hire": false,
+     "repair": true,
+     "web": "https://dragobikes.negocio.site/",
+     "kind": "shop"
+    },
+    {
+     "name": "Turisport",
+     "km": 7.3,
+     "hire": false,
+     "repair": true,
+     "web": "http://www.turisportamposta.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "Riu a L'Ebre",
+     "km": 8.5,
+     "hire": true,
+     "repair": false,
+     "web": "https://riualebre.com",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "ON YOUR BIKE",
+     "km": 9.0,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Lo mas de la cuixota",
+     "km": 11.3,
+     "hire": true,
+     "repair": false,
+     "web": "https://lomasdelacuixota.com/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Fabregues MotorSports",
+     "km": 12.1,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a16531": {
+   "shops": 4,
+   "hire": 4,
+   "repair_stations": 3,
+   "near": [
+    {
+     "name": "Raccoon Workshop",
+     "km": 4.8,
+     "hire": true,
+     "repair": true,
+     "web": "http://www.raccoon-workshop.cc",
+     "kind": "shop"
+    },
+    {
+     "name": "PapaOurs l'Atelier du Cycle",
+     "km": 6.8,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "eXtrem' Evasion",
+     "km": 13.3,
+     "hire": true,
+     "repair": false,
+     "web": "https://extremevasionvercors.fr/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Just Bike",
+     "km": 13.6,
+     "hire": false,
+     "repair": false,
+     "web": "https://justbike38.wixsite.com/just-bike",
+     "kind": "shop"
+    },
+    {
+     "name": "Green E-Bike Country",
+     "km": 13.6,
+     "hire": true,
+     "repair": true,
+     "web": "http://www.greenebikecountry.com",
+     "kind": "shop"
+    },
+    {
+     "name": "Decathlon",
+     "km": 15.0,
+     "hire": true,
+     "repair": true,
+     "web": "https://www.decathlon.fr/store-view/magasin-de-sports-villard-de-lans-0070354203542",
+     "kind": "hire",
+     "points": 1
+    }
+   ]
+  },
+  "a17288": {
+   "shops": 26,
+   "hire": 2,
+   "repair_stations": 20,
+   "near": [
+    {
+     "name": "AltaO'",
+     "km": 5.4,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Worden",
+     "km": 7.3,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Specializes - Velo Sophie",
+     "km": 7.5,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.velosophie-chambery.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "Dvélos",
+     "km": 7.6,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.dvelos.com/magasin/6-chambery",
+     "kind": "shop"
+    },
+    {
+     "name": "mondovelò",
+     "km": 7.8,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.sport2000.fr/magasins/fiche/730499-mondovelo-chambery-saint-alban-leysse",
+     "kind": "shop"
+    },
+    {
+     "name": "Decathlon",
+     "km": 7.9,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.decathlon.fr/store-view/magasin-de-sports-saint-alban-leysse-0070007600076",
+     "kind": "shop"
+    },
+    {
+     "name": "Roue Libre - Vélobricolade Percolateur",
+     "km": 8.3,
+     "hire": false,
+     "repair": true,
+     "web": "https://rouelibre.net",
+     "kind": "shop"
+    },
+    {
+     "name": "VAE Center",
+     "km": 8.7,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.vaecenter.fr/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a17682": {
+   "shops": 47,
+   "hire": 106,
+   "repair_stations": 34,
+   "near": [
+    {
+     "name": "Saint-Jorioz - Parking Collège",
+     "km": 0.5,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Le Conty location de  vélos",
+     "km": 0.6,
+     "hire": true,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "IMPACC",
+     "km": 1.4,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.impacc.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "CoolBicycle",
+     "km": 1.5,
+     "hire": true,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Saint-Jorioz - Plage",
+     "km": 1.5,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Sevrier - Parking des Tennis",
+     "km": 1.6,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "EcoTriporteur",
+     "km": 1.7,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "veltop",
+     "km": 2.2,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a8249": {
+   "shops": 4,
+   "hire": 7,
+   "repair_stations": 0,
+   "near": [
+    {
+     "name": "M Bikes",
+     "km": 10.8,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Av. das Comunidades Portuguesas, Vila Nova de Cerveira",
+     "km": 10.9,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Praça do Município, Vila Nova de Cerveira",
+     "km": 10.9,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Rua da Estação, Valença",
+     "km": 11.3,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Piscina Municipal, Valença",
+     "km": 11.7,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Podium Bikes",
+     "km": 11.8,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Praza do Seixo",
+     "km": 13.0,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Grip Bikes",
+     "km": 13.3,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a17920": {
+   "shops": 41,
+   "hire": 87,
+   "repair_stations": 27,
+   "near": [
+    {
+     "name": "Sillingy - Collège",
+     "km": 2.5,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Annecy – Ferrières",
+     "km": 2.7,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Sillingy - Les Bains",
+     "km": 3.0,
+     "hire": true,
+     "repair": false,
+     "web": "https://mobilites.grandannecy.fr/velonecy-60-minutes-1416",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Dvélos",
+     "km": 3.1,
+     "hire": true,
+     "repair": true,
+     "web": "https://www.dvelos.com/magasin/10-annecy",
+     "kind": "shop"
+    },
+    {
+     "name": "Mondovélo",
+     "km": 3.6,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.sport2000.fr/magasins/fiche/740499-mondovelo-annecy-epagny",
+     "kind": "shop"
+    },
+    {
+     "name": "Scott Reference Center",
+     "km": 3.8,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Cyclable Annecy Epagny",
+     "km": 3.8,
+     "hire": false,
+     "repair": true,
+     "web": "https://annecy-epagny.cyclable.com",
+     "kind": "shop"
+    },
+    {
+     "name": "LOOP SPORTS",
+     "km": 3.8,
+     "hire": false,
+     "repair": false,
+     "web": "https://loop-sports.fr/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a17675": {
+   "shops": 5,
+   "hire": 1,
+   "repair_stations": 2,
+   "near": [
+    {
+     "name": "Atelier Glisse Cycles",
+     "km": 3.2,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Prolinx Sport",
+     "km": 7.1,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "ESAT du Colombier - Odynéo",
+     "km": 9.1,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Cycles Capcool",
+     "km": 9.9,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.cyclescapcool.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "Tonton Cycles",
+     "km": 13.3,
+     "hire": false,
+     "repair": true,
+     "web": "https://tontoncycles.fr/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a406": {
+   "shops": 1,
+   "hire": 0,
+   "repair_stations": 0,
+   "near": [
+    {
+     "name": "Biciclo",
+     "km": 8.3,
+     "hire": false,
+     "repair": false,
+     "web": "http://biciclo.zafarraya.net",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a16703": {
+   "shops": 19,
+   "hire": 10,
+   "repair_stations": 12,
+   "near": [
+    {
+     "name": "Happy Bike",
+     "km": 2.4,
+     "hire": false,
+     "repair": false,
+     "web": "http://happybike.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Deux Roues",
+     "km": 4.3,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Véligood",
+     "km": 6.4,
+     "hire": true,
+     "repair": true,
+     "web": "https://veligood.org/",
+     "kind": "shop"
+    },
+    {
+     "name": "Routens Evolution Voiron",
+     "km": 6.7,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.routens.com/page/4-les-magasins#voiron",
+     "kind": "shop"
+    },
+    {
+     "name": "Cyclo4U",
+     "km": 7.0,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "E-go Mobilité Electrique",
+     "km": 7.1,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.bosch-ebike.com/fr/service/recherche-de-revendeurs/e-go-mobilite-electrique-37604",
+     "kind": "shop"
+    },
+    {
+     "name": "Mvélo+, agence Voiron",
+     "km": 7.2,
+     "hire": true,
+     "repair": true,
+     "web": "https://www.veloplus-m.fr/550-vos-agences-de-location.htm",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Bik'assist",
+     "km": 9.2,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.bikassist.com/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a10061": {
+   "shops": 15,
+   "hire": 11,
+   "repair_stations": 16,
+   "near": [
+    {
+     "name": "B.S Cycles",
+     "km": 3.2,
+     "hire": true,
+     "repair": true,
+     "web": "https://bs-cycles.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Cycles et scooters Colomines",
+     "km": 6.1,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "L'Atelier du Cycle",
+     "km": 6.4,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Alberabike",
+     "km": 6.6,
+     "hire": true,
+     "repair": true,
+     "web": "http://www.alberabike.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Cycles Vallespir",
+     "km": 8.4,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Argelès Vélos & Trottinettes",
+     "km": 8.8,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.argelesvelos.fr/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Guidon Futé",
+     "km": 9.2,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Velocation",
+     "km": 9.3,
+     "hire": true,
+     "repair": true,
+     "web": "https://www.velocation.fr/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a7257": {
+   "shops": 5,
+   "hire": 0,
+   "repair_stations": 0,
+   "near": [
+    {
+     "name": "Cicles Sans Specialized Concept Store",
+     "km": 6.7,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "VBSPORTS Vilafranca",
+     "km": 7.2,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Penedès Ecotours",
+     "km": 7.4,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Cicles Catalunya",
+     "km": 7.6,
+     "hire": false,
+     "repair": true,
+     "web": "http://www.ciclescatalunya.cat",
+     "kind": "shop"
+    },
+    {
+     "name": "La Biciclera",
+     "km": 7.8,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a3689": {
+   "shops": 7,
+   "hire": 1,
+   "repair_stations": 1,
+   "near": [
+    {
+     "name": "Bicicalderona",
+     "km": 8.4,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Bike Pobla",
+     "km": 8.5,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Bicicles Restore-It!",
+     "km": 9.4,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.bicicletesrestoreit.com/",
+     "kind": "shop"
+    },
+    {
+     "name": null,
+     "km": 11.4,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Rocabikes",
+     "km": 12.1,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Valencia Electric Bikes",
+     "km": 12.3,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Bicimax",
+     "km": 12.5,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a17039": {
+   "shops": 9,
+   "hire": 1,
+   "repair_stations": 9,
+   "near": [
+    {
+     "name": "Élément Cycles",
+     "km": 3.5,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Vélo Station",
+     "km": 3.8,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Ecox",
+     "km": 9.1,
+     "hire": false,
+     "repair": true,
+     "web": "https://ecox-allevard.business.site",
+     "kind": "shop"
+    },
+    {
+     "name": "Cauter Sport",
+     "km": 9.4,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "VAE Center",
+     "km": 10.2,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.vaecenter.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Worden",
+     "km": 13.8,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Roue Libre - Vélobricolade Percolateur",
+     "km": 14.4,
+     "hire": false,
+     "repair": true,
+     "web": "https://rouelibre.net",
+     "kind": "shop"
+    },
+    {
+     "name": "Dvélos",
+     "km": 14.8,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.dvelos.com/magasin/6-chambery",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a16950": {
+   "shops": 7,
+   "hire": 7,
+   "repair_stations": 1,
+   "near": [
+    {
+     "name": "Alp'À Vélo",
+     "km": 0.8,
+     "hire": true,
+     "repair": true,
+     "web": "https://alpavelo.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Pignon sur Routes",
+     "km": 7.8,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.pignonsurroutes.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Bik'assist",
+     "km": 10.4,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.bikassist.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "Brun Sports",
+     "km": 10.5,
+     "hire": true,
+     "repair": false,
+     "web": "http://www.brun-sports.com",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Cyclo Piet",
+     "km": 12.5,
+     "hire": true,
+     "repair": true,
+     "web": "https://adventurebiker.lokki.rent/",
+     "kind": "shop"
+    },
+    {
+     "name": "E-go Mobilité Electrique",
+     "km": 14.6,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.bosch-ebike.com/fr/service/recherche-de-revendeurs/e-go-mobilite-electrique-37604",
+     "kind": "shop"
+    },
+    {
+     "name": "Mvélo+, agence Voiron",
+     "km": 14.6,
+     "hire": true,
+     "repair": true,
+     "web": "https://www.veloplus-m.fr/550-vos-agences-de-location.htm",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Véligood",
+     "km": 14.7,
+     "hire": true,
+     "repair": true,
+     "web": "https://veligood.org/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a17442": {
+   "shops": 6,
+   "hire": 0,
+   "repair_stations": 2,
+   "near": [
+    {
+     "name": "Respire Cycle & Café",
+     "km": 6.9,
+     "hire": false,
+     "repair": false,
+     "web": "https://respirecyclecafe.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "alpin bike",
+     "km": 7.8,
+     "hire": false,
+     "repair": true,
+     "web": "https://alpinbike.fr/morestel/",
+     "kind": "shop"
+    },
+    {
+     "name": "Tonton Cycles",
+     "km": 12.8,
+     "hire": false,
+     "repair": true,
+     "web": "https://tontoncycles.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Cycles Capcool",
+     "km": 13.1,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.cyclescapcool.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "ESAT du Colombier - Odynéo",
+     "km": 13.5,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Atelier 243",
+     "km": 14.8,
+     "hire": false,
+     "repair": true,
+     "web": "https://atelier-243.weebly.com/contact.html",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a16291": {
+   "shops": 7,
+   "hire": 1,
+   "repair_stations": 0,
+   "near": [
+    {
+     "name": "D-Dépanne vélo",
+     "km": 8.5,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.ddepanne-velo.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "SuspensionLab",
+     "km": 8.9,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.suspensionlab.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Just Bike",
+     "km": 10.1,
+     "hire": false,
+     "repair": false,
+     "web": "https://justbike38.wixsite.com/just-bike",
+     "kind": "shop"
+    },
+    {
+     "name": "Mondovélo Saint Paul les Romans",
+     "km": 10.5,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.sport2000.fr/magasins/fiche/260199-mondovelo-saint-paul-les-romans",
+     "kind": "shop"
+    },
+    {
+     "name": "Vagabonde Cycles",
+     "km": 13.8,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "! Kelvélo",
+     "km": 14.2,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Cycle Cassese",
+     "km": 14.4,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a16934": {
+   "shops": 4,
+   "hire": 8,
+   "repair_stations": 7,
+   "near": [
+    {
+     "name": "Station Bee's",
+     "km": 13.0,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.stationsbees.com/stations/station-bees-serrieres-ardeche-07",
+     "kind": "shop"
+    },
+    {
+     "name": "Repare bike",
+     "km": 13.7,
+     "hire": false,
+     "repair": false,
+     "web": "repare-bike.fr",
+     "kind": "shop"
+    },
+    {
+     "name": "Place Chipier",
+     "km": 13.9,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Place de la Libération",
+     "km": 14.2,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Gare Rive-de-Gier",
+     "km": 14.3,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Boulevard des Provinces",
+     "km": 14.4,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Baignade naturelle Arnaud Beltrame",
+     "km": 14.4,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Pilat Bike Services",
+     "km": 14.7,
+     "hire": false,
+     "repair": false,
+     "web": "https://pilatbikeservices.com/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a16126": {
+   "shops": 7,
+   "hire": 2,
+   "repair_stations": 2,
+   "near": [
+    {
+     "name": "Vagabonde Cycles",
+     "km": 2.8,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Cycle Cassese",
+     "km": 8.0,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Cycles Couloud",
+     "km": 8.7,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Mondovélo Saint Paul les Romans",
+     "km": 8.8,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.sport2000.fr/magasins/fiche/260199-mondovelo-saint-paul-les-romans",
+     "kind": "shop"
+    },
+    {
+     "name": "! Kelvélo",
+     "km": 9.2,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Gare TGV",
+     "km": 9.3,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Véloland",
+     "km": 13.7,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "R'Cycle",
+     "km": 14.0,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.rcycle.fr/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a14350": {
+   "shops": 22,
+   "hire": 6,
+   "repair_stations": 8,
+   "near": [
+    {
+     "name": "Niko Velo",
+     "km": 3.8,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Cycles Arroudj",
+     "km": 8.7,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "L'Officina Bici da Corsa",
+     "km": 9.3,
+     "hire": true,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Velorelax",
+     "km": 9.3,
+     "hire": true,
+     "repair": true,
+     "web": "http://www.velorelaxduventoux.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "L'atelier du cycliste",
+     "km": 9.3,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.latelierducycliste.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "Cycle One Pernes les Fontaines",
+     "km": 10.0,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Vel'eau Loc",
+     "km": 10.0,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Mondovélo Sport 2000",
+     "km": 10.8,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a20464": {
+   "shops": 17,
+   "hire": 35,
+   "repair_stations": 16,
+   "near": [
+    {
+     "name": "Boulevard d'Italie",
+     "km": 6.7,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Carmes",
+     "km": 6.8,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Rose de Vents",
+     "km": 6.9,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Larvotto",
+     "km": 6.9,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Grimaldi Forum",
+     "km": 7.0,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 2
+    },
+    {
+     "name": "Newteon",
+     "km": 7.1,
+     "hire": true,
+     "repair": true,
+     "web": "http://www.magasin-velo-electrique.com",
+     "kind": "shop"
+    },
+    {
+     "name": "Marché",
+     "km": 7.1,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "MonaBike",
+     "km": 7.2,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 2
+    }
+   ]
+  },
+  "a20431": {
+   "shops": 7,
+   "hire": 4,
+   "repair_stations": 2,
+   "near": [
+    {
+     "name": "Sun e-bike",
+     "km": 2.9,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.sun-e-bike.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "Rent Bike Luberon",
+     "km": 2.9,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Stations Bees",
+     "km": 5.3,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.StationsBees.com",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Station Bees",
+     "km": 8.6,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.cadenet-lourmarin.stationsbees.com",
+     "kind": "shop"
+    },
+    {
+     "name": "General Bike Luberon",
+     "km": 8.7,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Stations Bee's",
+     "km": 9.2,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.stationsbees.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "Xtrem-bike shop",
+     "km": 9.3,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "La petite vitesse",
+     "km": 12.1,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a20344": {
+   "shops": 29,
+   "hire": 34,
+   "repair_stations": 53,
+   "near": [
+    {
+     "name": "Escapade",
+     "km": 2.1,
+     "hire": true,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Loisibike Côte d’Azur",
+     "km": 4.3,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.loisibike.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "Bikool",
+     "km": 5.4,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Cycles Omega",
+     "km": 5.7,
+     "hire": false,
+     "repair": true,
+     "web": "https://www.cyclesomega.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "La Bicyclette",
+     "km": 7.0,
+     "hire": true,
+     "repair": false,
+     "web": "https://labicyclette.paysdegrasse.fr/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Giant",
+     "km": 7.2,
+     "hire": false,
+     "repair": true,
+     "web": "http://www.giant-mougins.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "L'atelier du cycle",
+     "km": 7.5,
+     "hire": false,
+     "repair": true,
+     "web": "http://www.latelierducycle.fr/",
+     "kind": "shop"
+    },
+    {
+     "name": "L’atelier du Cycle",
+     "km": 8.0,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a3867": {
+   "shops": 7,
+   "hire": 2,
+   "repair_stations": 3,
+   "near": [
+    {
+     "name": "Bikeservice",
+     "km": 3.2,
+     "hire": false,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Bicicletes Nadal Oliver",
+     "km": 3.6,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.bicicletesnadal.com",
+     "kind": "shop"
+    },
+    {
+     "name": "Ciclos Gomila",
+     "km": 4.5,
+     "hire": false,
+     "repair": false,
+     "web": "https://www.ciclosgomila.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "Cycling Planet",
+     "km": 7.4,
+     "hire": false,
+     "repair": false,
+     "web": "http://www.cyclingplanet.es",
+     "kind": "shop"
+    },
+    {
+     "name": "North Wind Cycles.com",
+     "km": 7.5,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Comerç Bike",
+     "km": 11.7,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Mayol",
+     "km": 14.4,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Tramuntana Tours",
+     "km": 14.4,
+     "hire": false,
+     "repair": false,
+     "web": "https://tramuntanatours.com/",
+     "kind": "shop"
+    }
+   ]
+  },
+  "a3622": {
+   "shops": 33,
+   "hire": 118,
+   "repair_stations": 1,
+   "near": [
+    {
+     "name": "Bicipalma 4",
+     "km": 6.4,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.bicipalma.com/ca/palma/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Comerç Bike",
+     "km": 6.8,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Bicipalma 5",
+     "km": 6.9,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.bicipalma.com/ca/palma/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Bicipalma 78",
+     "km": 7.6,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.bicipalma.com/ca/palma/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Justrentabike",
+     "km": 8.3,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.justrentabike.es",
+     "kind": "shop"
+    },
+    {
+     "name": null,
+     "km": 8.4,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": null,
+     "km": 8.4,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Rad Vélo Mallorca & Lexberg.no",
+     "km": 8.4,
+     "hire": true,
+     "repair": true,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a20717": {
+   "shops": 0,
+   "hire": 0,
+   "repair_stations": 0,
+   "near": []
+  },
+  "a20688": {
+   "shops": 0,
+   "hire": 0,
+   "repair_stations": 0,
+   "near": []
+  },
+  "a20815": {
+   "shops": 2,
+   "hire": 0,
+   "repair_stations": 0,
+   "near": [
+    {
+     "name": "JMC Cycles",
+     "km": 5.3,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Cycle",
+     "km": 12.9,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a20852": {
+   "shops": 5,
+   "hire": 2,
+   "repair_stations": 0,
+   "near": [
+    {
+     "name": "Cycles Orsini",
+     "km": 2.5,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Gattu Bike Corsica",
+     "km": 2.6,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.gattu.corsica/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Giant",
+     "km": 2.7,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Cycle",
+     "km": 5.6,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Cycles 20",
+     "km": 7.3,
+     "hire": false,
+     "repair": false,
+     "web": "http://cycles20.fr",
+     "kind": "shop"
+    },
+    {
+     "name": "Objectif-Nature",
+     "km": 8.1,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "JMC Cycles",
+     "km": 14.1,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    }
+   ]
+  },
+  "a20844": {
+   "shops": 2,
+   "hire": 2,
+   "repair_stations": 0,
+   "near": [
+    {
+     "name": "Balagne Cycles",
+     "km": 1.1,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Velostation Algajola Sport et Nature",
+     "km": 5.8,
+     "hire": true,
+     "repair": false,
+     "web": "http://www.algajola-sportetnature.com",
+     "kind": "shop"
+    },
+    {
+     "name": "Lozari Natura Sport",
+     "km": 7.6,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    }
+   ]
+  },
+  "a3397": {
+   "shops": 10,
+   "hire": 16,
+   "repair_stations": 0,
+   "near": [
+    {
+     "name": "Punt bike",
+     "km": 6.2,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Quintana",
+     "km": 8.3,
+     "hire": false,
+     "repair": false,
+     "web": "http://www.ciclosquintana.com/",
+     "kind": "shop"
+    },
+    {
+     "name": "Outlet bike",
+     "km": 8.3,
+     "hire": false,
+     "repair": false,
+     "web": null,
+     "kind": "shop"
+    },
+    {
+     "name": "Quintana Playa de Palma",
+     "km": 9.4,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.ciclosquintana.com/en/",
+     "kind": "shop"
+    },
+    {
+     "name": "Hürzeler",
+     "km": 9.7,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Justrentabike",
+     "km": 10.4,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.justrentabike.es",
+     "kind": "shop"
+    },
+    {
+     "name": "Cyclista Ughy & Wittner Radverleih",
+     "km": 10.4,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.cyclista.at/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "e-Bike Point",
+     "km": 10.8,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    }
+   ]
+  },
+  "a3537n": {
+   "shops": 2,
+   "hire": 7,
+   "repair_stations": 0,
+   "near": [
+    {
+     "name": "Rent-A-Bike",
+     "km": 5.9,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "DoctorBicycles Bike Rental",
+     "km": 6.1,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.doctorbicycles.com",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "S.A.M.",
+     "km": 6.3,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "RideMallorca",
+     "km": 6.4,
+     "hire": true,
+     "repair": false,
+     "web": "https://ridemallorca.com/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Cycling Center Paguera",
+     "km": 6.7,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.rad-international.de/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Tramuntbike",
+     "km": 9.1,
+     "hire": true,
+     "repair": false,
+     "web": null,
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "international",
+     "km": 9.2,
+     "hire": true,
+     "repair": false,
+     "web": "https://www.rad-international.de/",
+     "kind": "hire",
+     "points": 1
+    },
+    {
+     "name": "Yes We Bike!",
+     "km": 11.0,
      "hire": false,
      "repair": false,
      "web": "https://yeswe.bike/",

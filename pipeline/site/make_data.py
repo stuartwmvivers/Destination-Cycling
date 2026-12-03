@@ -2,8 +2,9 @@
 """Data for the Places pages (docs/interface-plan.md, DC-27): run by hand, its output is committed and copied by the build.
 
 Areas: bases one per SPREAD_KM (as the score page's "one per area" list): the best AREAS under the agreed default settings,
-the best AREAS counting summer-only flights, the best REGION_MIN on the Balearics, the Canaries and Madeira, and the
-best PORTUGAL_MIN on mainland Portugal.
+the best AREAS counting summer-only flights, the best REGION_MIN on the Balearics, the Canaries and Madeira and CORSICA_MIN on Corsica, the
+best PORTUGAL_MIN on mainland Portugal, and enough of the best in France (Corsica included) for at least FRANCE_MIN there
+(owner, 30 November 2026: about 130 areas, at least 25 in France, DC-46).
 For each: its score components (so the page can re-rank live), place, setting, airports, near climbs, and the year's
 weather at the base itself:
 - the high at the base's own height: the weather point's daily high (2017-2025), moved from the model's height
@@ -21,12 +22,16 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 from common import ROOT, SCORE_JSON, WORK, DEM, dem_name
 from price_shortlist import airport_curve, province
 
-AREAS, REGION_MIN, PORTUGAL_MIN, SPREAD_KM, LAPSE = 80, 8, 16, 15, 6.5
+AREAS, REGION_MIN, PORTUGAL_MIN, FRANCE_MIN, SPREAD_KM, LAPSE = 100, 8, 16, 25, 15, 6.5
+CORSICA_MIN = 5   # Corsica has no direct flights at all: a few areas show it without crowding out mainland France
+STICKY = 1.0      # points: an area already listed is kept over a neighbour that beats it by less (fewer lost photos and favourites)
 EAT_KM, EAT_LIST = 10, 8   # eating-out centres within EAT_KM in a straight line (about a 15-minute drive); the nearest EAT_LIST names
 REGIONS = {'balearics': lambda lat, lon: 38.5 < lat < 40.3 and lon > 1.1,   # as places.js's WHERE filters
-           'canaries': lambda lat, lon: lat < 30, 'madeira': lambda lat, lon: 32 < lat < 34}
+           'canaries': lambda lat, lon: lat < 30, 'madeira': lambda lat, lon: 32 < lat < 34,
+           'corsica': lambda lat, lon: 41.3 < lat < 43.1 and lon > 8.4}
 OUT = os.path.join(ROOT, 'data', 'processed', 'site')
 PRIVATE_OUT = os.path.join(ROOT, 'data', 'private', 'site_prices.json')
+prev_ids = os.path.join(ROOT, 'data', 'processed', 'site_area_ids.json')   # every area id ever issued, so none is reused for another place
 
 def setting(built):
     return 'Countryside' if built < 4 else 'Village' if built < 10 else 'Small town' if built < 20 else 'Town' if built < 35 else 'City edge'
@@ -47,7 +52,10 @@ def main():
     wnode = {w['node']: w for w in json.load(open(os.path.join(WORK, 'weather_bases.json')))['bases']}
     wb = [wnode[n] for n in nodes]
     mu = json.load(open(os.path.join(WORK, 'municipalities.json'), encoding='utf-8'))
-    portuguese = lambda i: mu['base_muni'][i] >= 0 and mu['munis'][mu['base_muni'][i]]['ine'].startswith('PT')
+    def country(i):   # from the municipality's code: 'PT…', 'FR…', 'AD…', 'MC', else Spain's INE code
+        k = mu['munis'][mu['base_muni'][i]]['ine'] if mu['base_muni'][i] >= 0 else ''
+        return k[:2] if k[:2] in ('PT', 'FR', 'AD', 'MC') else 'ES'
+    portuguese = lambda i: country(i) == 'PT'
     def total(i, seasonal):
         ap = airport_curve(B['yr_min'][i])
         if seasonal: ap = max(ap, d['seasonal_credit'] * airport_curve(B['any_min'][i]))
@@ -55,10 +63,15 @@ def main():
                 * (1 - d['built']['strength'] * (B['c_built'][i] or 0)))
     gated = [i for i in range(N) if len(B['near'][i]) >= d['gate_n']]
     km = lambda i, j: math.hypot(B['lat'][i] - B['lat'][j], (B['lon'][i] - B['lon'][j]) * math.cos(math.radians(B['lat'][i]))) * 111.2
+    # the areas listed before this run (ids, and STICKY): read here, before areas.json is rewritten
+    prev = os.path.join(OUT, 'areas.json')
+    prev = json.load(open(prev, encoding='utf-8'))['areas'] if os.path.exists(prev) else []
+    known = {(round(a['lat'], 4), round(a['lon'], 4)): a['id'] for a in prev}
+    listed = lambda i: (round(B['lat'][i], 4), round(B['lon'][i], 4)) in known
     def spread(pool, n, seasonal, taken=()):
         """The best n of pool under one setting, one per SPREAD_KM; skips any within SPREAD_KM of taken."""
         out = []
-        for i in sorted(pool, key=lambda i: -total(i, seasonal)):
+        for i in sorted(pool, key=lambda i: -(total(i, seasonal) + STICKY * listed(i))):
             if all(km(i, j) > SPREAD_KM for j in out): out.append(i)
             if len(out) >= n: break
         return [i for i in out if all(km(i, j) > SPREAD_KM for j in taken)]
@@ -67,9 +80,19 @@ def main():
     # the best AREAS counting summer-only routes too, and the best REGION_MIN on each island group
     top = spread(gated, AREAS, False)
     top += spread(gated, AREAS, True, top)
-    for region in REGIONS.values():
-        top += spread([i for i in gated if region(B['lat'][i], B['lon'][i])], REGION_MIN, True, top)
+    for name, region in REGIONS.items():
+        top += spread([i for i in gated if region(B['lat'][i], B['lon'][i])], CORSICA_MIN if name == 'corsica' else REGION_MIN, True, top)
     top += spread([i for i in gated if portuguese(i) and B['lat'][i] > 34], PORTUGAL_MIN, True, top)
+    # France: top up with the best French areas (summer flights counted) until FRANCE_MIN are listed
+    french = sum(country(i) == 'FR' for i in top)
+    if french < FRANCE_MIN:
+        pool = [i for i in gated if country(i) == 'FR']
+        n = FRANCE_MIN - french
+        while True:   # spread() drops any within SPREAD_KM of those taken, so ask for more until n are new
+            extra = spread(pool, n, True, top)
+            if len(extra) >= FRANCE_MIN - french or n > len(pool): break
+            n += 1
+        top += extra[:FRANCE_MIN - french]
     top.sort(key=lambda i: -total(i, False))
 
     d0 = dt.date(2017, 1, 1); month = np.array([(d0 + dt.timedelta(days=k)).month for k in range(3287)])
@@ -112,6 +135,16 @@ def main():
         c = [(math.dist(q, exy(p['lat'], p['lon'])), p) for p in by_name.get(B['name'][i], [])]
         k, p = min(c, key=lambda x: x[0], default=(None, None))
         return [p['lat'], p['lon']] if p and k <= SPREAD_KM else None
+    # area ids stay as they were when a rerun shifts the base numbers (adding France did): favourites, links and the
+    # photo, facility and appeal files are keyed by id. A base already listed keeps its id; a new one gets 'a' + its
+    # base number, unless an earlier area had that id, so an old favourite never points at a different place.
+    used = set(known.values()) | set(json.load(open(prev_ids, encoding='utf-8'))) if os.path.exists(prev_ids) else set(known.values())
+    def area_id(i):
+        k = known.get((round(B['lat'][i], 4), round(B['lon'][i], 4)))
+        if k: return k
+        k = f'a{i}'
+        while k in used: k += 'n'
+        return k
     areas = []
     for rank, i in enumerate(top, 1):
         z = elevation(B['lat'][i], B['lon'][i])
@@ -129,8 +162,8 @@ def main():
         m = mu['base_muni'][i]; mm = mu['munis'][m] if m >= 0 else None
         ap = lambda code: {'code': code, 'name': airports[code]['name'], 'edi': airports[code].get('edi'), 'gla': airports[code].get('gla')} if code else None
         areas.append({
-            'id': f'a{i}', 'base': i, 'default_rank': rank, 'name': B['name'][i], 'lat': B['lat'][i], 'lon': B['lon'][i], 'town': town(i),
-            'muni': mm['name'] if mm else None, 'province': province(mm['ine']) if mm else '', 'country': 'PT' if portuguese(i) else 'ES',
+            'id': area_id(i), 'base': i, 'default_rank': rank, 'name': B['name'][i], 'lat': B['lat'][i], 'lon': B['lon'][i], 'town': town(i),
+            'muni': mm['name'] if mm else None, 'province': province(mm['ine']) if mm else '', 'country': country(i),
             'elev': None if z is None else round(z), 'built5': B['built5'][i], 'setting': setting(B['built5'][i] or 0),
             'c': {k: B['c_' + k][i] for k in ['climbing', 'weather', 'quiet', 'walking', 'flat', 'gravel', 'built']},
             'near_n': len(B['near'][i]),
@@ -146,6 +179,7 @@ def main():
             'airports': {a['code']: {'name': a['name'], 'edi': a.get('edi'), 'gla': a.get('gla')} for a in d['airports']},
             'eating': {'walk_m': E['walk_m'], 'min_n': E['min_n'], 'km': EAT_KM, 'osm': E['osm']}}
     json.dump({'meta': meta, 'areas': areas}, open(os.path.join(OUT, 'areas.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(sorted(used | {a['id'] for a in areas}), open(prev_ids, 'w', encoding='utf-8'))
     print(f'{len(areas)} areas -> data/processed/site/areas.json ({os.path.getsize(os.path.join(OUT, "areas.json")) // 1024} KB)')
 
     # every base, for the Explore map: what the page needs to score and describe it, in columns, rounded

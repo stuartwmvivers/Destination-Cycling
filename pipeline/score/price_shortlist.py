@@ -21,8 +21,27 @@ PROVINCES = {'01': 'Araba/Álava', '02': 'Albacete', '03': 'Alicante', '04': 'Al
              'PT09': 'Guarda', 'PT10': 'Leiria', 'PT11': 'Lisboa', 'PT12': 'Portalegre', 'PT13': 'Porto', 'PT14': 'Santarém', 'PT15': 'Setúbal',
              'PT16': 'Viana do Castelo', 'PT17': 'Vila Real', 'PT18': 'Viseu', 'PT31': 'Madeira', 'PT32': 'Madeira'}
 
+# French departments ('FR' + the first two characters of the INSEE code; 2A/2B Corsica), Andorra and Monaco
+PROVINCES.update({'FR01': 'Ain', 'FR02': 'Aisne', 'FR03': 'Allier', 'FR04': 'Alpes-de-Haute-Provence', 'FR05': 'Hautes-Alpes', 'FR06': 'Alpes-Maritimes',
+             'FR07': 'Ardèche', 'FR08': 'Ardennes', 'FR09': 'Ariège', 'FR10': 'Aube', 'FR11': 'Aude', 'FR12': 'Aveyron', 'FR13': 'Bouches-du-Rhône',
+             'FR14': 'Calvados', 'FR15': 'Cantal', 'FR16': 'Charente', 'FR17': 'Charente-Maritime', 'FR18': 'Cher', 'FR19': 'Corrèze',
+             'FR2A': 'Corse-du-Sud', 'FR2B': 'Haute-Corse', 'FR21': "Côte-d'Or", 'FR22': "Côtes-d'Armor", 'FR23': 'Creuse', 'FR24': 'Dordogne',
+             'FR25': 'Doubs', 'FR26': 'Drôme', 'FR27': 'Eure', 'FR28': 'Eure-et-Loir', 'FR29': 'Finistère', 'FR30': 'Gard', 'FR31': 'Haute-Garonne',
+             'FR32': 'Gers', 'FR33': 'Gironde', 'FR34': 'Hérault', 'FR35': 'Ille-et-Vilaine', 'FR36': 'Indre', 'FR37': 'Indre-et-Loire',
+             'FR38': 'Isère', 'FR39': 'Jura', 'FR40': 'Landes', 'FR41': 'Loir-et-Cher', 'FR42': 'Loire', 'FR43': 'Haute-Loire',
+             'FR44': 'Loire-Atlantique', 'FR45': 'Loiret', 'FR46': 'Lot', 'FR47': 'Lot-et-Garonne', 'FR48': 'Lozère', 'FR49': 'Maine-et-Loire',
+             'FR50': 'Manche', 'FR51': 'Marne', 'FR52': 'Haute-Marne', 'FR53': 'Mayenne', 'FR54': 'Meurthe-et-Moselle', 'FR55': 'Meuse',
+             'FR56': 'Morbihan', 'FR57': 'Moselle', 'FR58': 'Nièvre', 'FR59': 'Nord', 'FR60': 'Oise', 'FR61': 'Orne', 'FR62': 'Pas-de-Calais',
+             'FR63': 'Puy-de-Dôme', 'FR64': 'Pyrénées-Atlantiques', 'FR65': 'Hautes-Pyrénées', 'FR66': 'Pyrénées-Orientales', 'FR67': 'Bas-Rhin',
+             'FR68': 'Haut-Rhin', 'FR69': 'Rhône', 'FR70': 'Haute-Saône', 'FR71': 'Saône-et-Loire', 'FR72': 'Sarthe', 'FR73': 'Savoie',
+             'FR74': 'Haute-Savoie', 'FR75': 'Paris', 'FR76': 'Seine-Maritime', 'FR77': 'Seine-et-Marne', 'FR78': 'Yvelines', 'FR79': 'Deux-Sèvres',
+             'FR80': 'Somme', 'FR81': 'Tarn', 'FR82': 'Tarn-et-Garonne', 'FR83': 'Var', 'FR84': 'Vaucluse', 'FR85': 'Vendée', 'FR86': 'Vienne',
+             'FR87': 'Haute-Vienne', 'FR88': 'Vosges', 'FR89': 'Yonne', 'FR90': 'Territoire de Belfort', 'FR91': 'Essonne', 'FR92': 'Hauts-de-Seine',
+             'FR93': 'Seine-Saint-Denis', 'FR94': 'Val-de-Marne', 'FR95': "Val-d'Oise",
+                  'AD': 'Andorra', 'MC': 'Monaco'})
+
 def province(ine):
-    return PROVINCES.get(ine[:4] if ine.startswith('PT') else ine[:2], '')
+    return PROVINCES.get(ine[:4] if ine.startswith(('PT', 'FR')) else ine[:2], '')
 
 def airport_curve(m):
     if m is None: return 0.15

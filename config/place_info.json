@@ -1,5 +1,5 @@
 {
-  "about": "Photos and short descriptions for every area: the first 10 on 4 Nov 2026, the other 90 on 30 Nov 2026. Keys are area name|municipality as in data/processed/site/areas.json. 'photos' are up to five Wikimedia Commons files, the first shown largest, chosen by eye from the place's Wikidata image, Commons category and geotagged photos nearby. For hamlets and 'near X' areas the text and photos describe the nearest town, or the natural park, where that honestly describes the area. 'place' and 'living' were written with AI help from the English, Spanish, Catalan and Portuguese Wikipedia articles (linked by 'qid'; 'wiki' is the one shown), keeping only facts found there or widely known; 'checked' is the date. 'Why cycle here' is not stored: app.js writes it from the area's own figures. Run pipeline/site/make_places.py to fetch the photos and credits.",
+  "about": "Photos and short descriptions for every area: the first 10 on 4 Nov 2026, the other 90 on 30 Nov 2026, and 37 more when France was added on 3 Dec 2026 (those 37 photos were chosen from the Commons file names and descriptions, not viewed one by one, so some may need swapping). Keys are area name|municipality as in data/processed/site/areas.json. 'photos' are up to five Wikimedia Commons files, the first shown largest, chosen by eye from the place's Wikidata image, Commons category and geotagged photos nearby. For hamlets and 'near X' areas the text and photos describe the nearest town, or the natural park, where that honestly describes the area. 'place' and 'living' were written with AI help from the English, French, Spanish, Catalan and Portuguese Wikipedia articles (linked by 'qid'; 'wiki' is the one shown), keeping only facts found there or widely known; 'checked' is the date. 'Why cycle here' is not stored: app.js writes it from the area's own figures. Run pipeline/site/make_places.py to fetch the photos and credits.",
   "places": {
     "Callosa d'en Sarrià|Callosa d'en Sarrià": {
       "qid": "Q1770160",
@@ -1382,6 +1382,491 @@
       "living": "Quiet, with a large foreign community, and Sant Elm's beach and the Dragonera island a few minutes away.",
       "checked": "2026-11-30",
       "wiki": "https://es.wikipedia.org/wiki/S%27Arrac%C3%B3"
+    },
+    "Saint-Sulpice|Saint-Sulpice": {
+      "qid": "Q261357",
+      "photos": [
+        "File:Saint-Sulpice depuis Saint-Cassin (2015).JPG",
+        "File:Chambéry depuis col de l'Épine.JPG",
+        "File:Route du col de l'Épine.JPG",
+        "File:View from ‘col de l'Épine’ - panoramio.jpg",
+        "File:Pointe de la Galoppaz depuis Épine.JPG"
+      ],
+      "place": "A village of about 820 people on the eastern slopes of the Chaîne de l'Épine, a few kilometres west of Chambéry, below the road over the Col de l'Épine. The Lac du Bourget and Aix-les-Bains lie just to the north, and the Chartreuse and Bauges massifs are in sight across the valley.",
+      "living": "A quiet village lived in all year, with the shops and services of Chambéry about 15 minutes away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Saint-Sulpice%2C_Savoie"
+    },
+    "Saint-Jean-de-Chevelu|Saint-Paul-sur-Yenne": {
+      "qid": "Q544258",
+      "photos": [
+        "File:Saint-Jean-de-Chevelu et lacs depuis le Mont du Chat (avril 2018).JPG",
+        "File:Saint-Jean-de-Chevelu depuis le Belvédère des Maisons Fortes.jpg",
+        "File:Saint-Jean-de-Chevelu (chef-lieu et lacs).JPG",
+        "File:Col du Chat - Route.JPG",
+        "File:Lacet de la RD 914 descendant du col du Chat (juillet 2021).JPG"
+      ],
+      "place": "A village of about 830 people at the western foot of the Mont du Chat, beside two small lakes, in the farmland between Yenne and the Lac du Bourget. The road over the Col du Chat starts nearby, and the Mont du Chat itself, a Tour de France climb, rises above, with Aix-les-Bains on the far side.",
+      "living": "Farming country with a few small villages; Yenne has the nearest everyday shops, and Chambéry and Aix-les-Bains are about half an hour away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Saint-Jean-de-Chevelu"
+    },
+    "Massingy|Massingy": {
+      "qid": "Q844636",
+      "photos": [
+        "File:Massingy (50873064288).jpg",
+        "File:Col du Sapenay @ Massingy (50874200181).jpg",
+        "File:Église Saint-Pierre @ Massingy (50874217841).jpg",
+        "File:Belvédère @ Ligny @ Massingy (50873761146).jpg",
+        "File:Château de Charansonnay.jpg"
+      ],
+      "place": "A village of about 850 people in the rolling farmland of the Albanais, between Rumilly and the northern end of the Lac du Bourget, below the Col du Sapenay. Annecy and Aix-les-Bains are each about 20 km away.",
+      "living": "A small farming village; Rumilly, a few kilometres away, has the shops and services.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Massingy%2C_Haute-Savoie"
+    },
+    "Espadanedo|Cinfães": {
+      "qid": "Q64700",
+      "photos": [
+        "File:Douro Valley P3050043 (32690408594).jpg",
+        "File:Rio Douro em Portugal DSC01033 (15687599756).jpg",
+        "File:Igreja de Santa Maria Maior de Tarouquela I (36411616644).jpg"
+      ],
+      "place": "A rural parish of about 1,160 people in the municipality of Cinfães, on the steep southern side of the Douro valley, made up of some thirty small hamlets. The Montemuro hills rise behind, and the Romanesque church of Tarouquela is nearby.",
+      "living": "Scattered hamlets lived in all year; the town of Cinfães has the everyday shops, and Porto is about an hour away.",
+      "checked": "2026-12-03",
+      "wiki": "https://pt.wikipedia.org/wiki/Espadanedo_%28Cinf%C3%A3es%29"
+    },
+    "Escariz|Arouca": {
+      "qid": "Q2257427",
+      "photos": [
+        "File:Dólmen da Aliviada 03.jpg"
+      ],
+      "place": "A parish of about 2,100 people in the hills of the municipality of Arouca, in the Aveiro district, a few kilometres north-west of the town. The area is part of the Arouca UNESCO Geopark, known for the Paiva Walkways and the 516 Arouca suspension bridge; the Dólmen da Aliviada is a local prehistoric monument.",
+      "living": "Villages lived in all year; Arouca has the shops and services, and Porto is about 50 km away.",
+      "checked": "2026-12-03",
+      "wiki": "https://pt.wikipedia.org/wiki/Escariz_%28Arouca%29"
+    },
+    "l'Aldea|l'Aldea": {
+      "qid": "Q983575",
+      "photos": [
+        "File:Torre de l'Aldea, Baix Ebre, Tarragona.jpg",
+        "File:Panorámica de la torre de l'Aldea.jpg",
+        "File:Església de Sant Josep (l'Aldea, Tarragona).jpg",
+        "File:L'aldea43.JPG"
+      ],
+      "place": "A town of about 4,700 people on the left bank of the Ebre where its delta begins, created in 1983 from part of Tortosa. The Ebro Delta's rice fields, lagoons and beaches spread out to the east, and the Ports massif rises inland beyond Tortosa.",
+      "living": "A working town lived in all year, with a station on the line between Tarragona and Valencia, and Tortosa's services about 10 km away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/L%27Aldea"
+    },
+    "Rovon|Rovon": {
+      "qid": "Q657697",
+      "photos": [
+        "File:Rovon depuis Riquettière.jpg",
+        "File:Rovon.Eglise.Monument.Cure.jpg"
+      ],
+      "place": "A small farming village of about 600 people at the foot of the Vercors cliffs, above the Isère valley near Saint-Marcellin, within the Vercors regional natural park. In the Middle Ages it was the seat of the Dauphin's castellan for the neighbouring parishes; today it is walnut groves and orchards.",
+      "living": "A quiet rural village; Saint-Marcellin, about 10 km away, has the shops, and Grenoble is about 45 minutes away.",
+      "checked": "2026-12-03",
+      "wiki": "https://fr.wikipedia.org/wiki/Rovon"
+    },
+    "Les Déserts|Thoiry": {
+      "qid": "Q841332",
+      "photos": [
+        "File:Les Déserts Margériaz.jpg",
+        "File:Bauges (35520602073).jpg",
+        "File:Église des Déserts (hiver 2014).JPG",
+        "File:Mont Margeriaz (50985277356).jpg",
+        "File:Col de la Doria @ Mont Margeriaz (50985386707).jpg"
+      ],
+      "place": "A mountain commune of about 850 people on the plateau above Chambéry, at the edge of the Bauges massif, below Mont Margériaz. It includes the Nordic ski area of La Féclaz, and the roads up to the plateau from Chambéry and Aix-les-Bains are well-known local climbs.",
+      "living": "Small villages lived in all year, busier with skiers in winter; Chambéry is about 20 minutes down the hill.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Les_D%C3%A9serts"
+    },
+    "Saint-Jorioz|Saint-Jorioz": {
+      "qid": "Q912337",
+      "photos": [
+        "File:Saint Jorioz vu de la Cochette.jpg",
+        "File:Saint-Jorioz (50488462358).jpg",
+        "File:La Tournette @ Saint-Jorioz (50488460248).jpg",
+        "File:Dents de Lanfon @ Lake Annecy @ Marais de l'Enfer @ Saint-Jorioz (40731454271).jpg",
+        "File:Belvédère @ Semnoz (51231107226).jpg"
+      ],
+      "place": "A lakeside town of about 6,400 people on the western shore of the Lac d'Annecy, about 9 km south of Annecy, between the lake and the slopes of the Semnoz. A cycle path runs along the shore, and the climbs of the Semnoz and the Col de Leschaux start close by.",
+      "living": "Lived in all year and busy with visitors in summer, with beaches and campsites on the lake; Annecy's shops and services are 15 minutes away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Saint-Jorioz"
+    },
+    "Linhares|Paredes de Coura": {
+      "qid": "Q1771784",
+      "photos": [
+        "File:A green corridor (50334382522).jpg",
+        "File:The way to Santiago (50334233483).jpg",
+        "File:Puente de Rubiães (3379697291).jpg"
+      ],
+      "place": "A rural parish in the green hills of Paredes de Coura, in the Minho, merged with Cossourado in 2013 (517 people in 2011). The Portuguese Way to Santiago crosses the municipality at Rubiães, and Paredes de Coura is known for its summer music festival. The Spanish border on the Minho river is about 20 km north.",
+      "living": "Farms and hamlets lived in all year; Paredes de Coura has everyday shops, and Valença and Ponte de Lima are about half an hour away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Linhares_%28Paredes_de_Coura%29"
+    },
+    "Dalmaz|La Balme-de-Sillingy": {
+      "qid": "Q735350",
+      "photos": [
+        "File:La Balme-de-Sillingy (VII.2013).JPG",
+        "File:Eglise Saint-Martin @ La Balme de Sillingy @ Belvédère @ Hike to Montagne de la Mandallaz & Lac de La Balme de Sillingy (47606146351).jpg",
+        "File:Montagne de la Mandallaz (50917701823).jpg",
+        "File:Sculpture @ Lac de la Balme-de-Sillingy (51056127606).jpg"
+      ],
+      "place": "Dalmaz is a hamlet of La Balme-de-Sillingy, a village of about 5,300 people 13 km north-west of Annecy, below the wooded ridge of the Montagne de la Mandallaz, with a small lake of its own. The farmland of the Albanais and the gorges of the Fier are nearby.",
+      "living": "A growing village for people working in Annecy, with everyday shops; Annecy is about 20 minutes away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/La_Balme-de-Sillingy"
+    },
+    "Ceyzérieu|Ceyzérieu": {
+      "qid": "Q212615",
+      "photos": [
+        "File:Village de Ceyzérieu, Ain, France.jpg"
+      ],
+      "place": "A village of about 1,060 people in the Bugey, between Belley and Culoz, beside the Marais de Lavours nature reserve. The Grand Colombier, one of the hardest climbs in the Jura and a Tour de France regular, rises just to the north.",
+      "living": "A rural village lived in all year; Belley, about 15 minutes away, has the shops and services.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Ceyz%C3%A9rieu"
+    },
+    "Periana|Periana": {
+      "qid": "Q732206",
+      "photos": [
+        "File:Centro de Periana.jpg",
+        "File:Periana al fondo (7232273220).jpg",
+        "File:Baños de Vilo mar 12.jpg"
+      ],
+      "place": "A hill town of about 3,500 people in the Axarquía, 23 km north of Vélez-Málaga, below the Sierra de Alhama and above the Viñuela reservoir. It was badly damaged in the Andalusian earthquake of Christmas 1884; today it is known for its olive oil and peaches.",
+      "living": "A working country town lived in all year; Málaga and its airport are about an hour away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Periana"
+    },
+    "Voreppe|Saint-Quentin-sur-Isère": {
+      "qid": "Q752466",
+      "photos": [
+        "File:Voreppe.JPG",
+        "File:Voreppe - Grande Rue.jpg",
+        "File:Voreppe - La Roize.jpg",
+        "File:La route cyclable longeant l'Isère, vers Voreppe - panoramio.jpg",
+        "File:Chateau de Siéyès.jpg"
+      ],
+      "place": "A town of about 9,900 people at the cluse de Voreppe, the gap where the Isère passes between the cliffs of the Chartreuse and the Vercors, 15 km north-west of Grenoble. A cycle route follows the Isère, and climbs into both massifs start nearby.",
+      "living": "Part of Grenoble's urban area, lived in all year, with a station and all the everyday services.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Voreppe"
+    },
+    "Saint-Génis-des-Fontaines|Saint-Génis-des-Fontaines": {
+      "qid": "Q752157",
+      "photos": [
+        "File:St-Génis-des-Fontaines 01.JPG",
+        "File:Sant Genís de Fontanes. Sculpted architrave over the main door of the church. 1019-1020. (21231339089).jpg",
+        "File:Sant Genís de Fontanes. Monestir 1.jpg",
+        "File:Sant Genís de Fontanes. Plaça de la República.jpg"
+      ],
+      "place": "A small town of about 3,100 people in the Roussillon, at the foot of the Albères range between Céret and the coast at Argelès-sur-Mer. Its former abbey church has a carved lintel dated 1019–1020, one of the oldest dated pieces of Romanesque sculpture in France.",
+      "living": "Lived in all year, with everyday shops; Perpignan is about 25 minutes away and the beaches of Argelès about 15.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Saint-G%C3%A9nis-des-Fontaines"
+    },
+    "Sant Martí Sarroca|Sant Martí Sarroca": {
+      "qid": "Q593512",
+      "photos": [
+        "File:Sant marti sarroca3.JPG",
+        "File:Portal d'entrada castell, Sant Martí Sarroca.jpg",
+        "File:Cal Balada-Sant Martí Sarroca (1).jpg",
+        "File:Rellotge de sol, masia, Sant Martí Sarroca, Barcelona.jpg"
+      ],
+      "place": "A village of about 3,500 people in the vineyards of the Alt Penedès, the cava and wine country between Barcelona and Tarragona, with a castle and Romanesque church on the hill above it. Vilafranca del Penedès is about 10 km to the south-east.",
+      "living": "A wine-growing village lived in all year; Vilafranca has the shops and trains, and Barcelona is about 45 minutes away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Sant_Mart%C3%AD_Sarroca"
+    },
+    "Nàquera / Náquera|Bétera": {
+      "qid": "Q1810161",
+      "photos": [
+        "File:Fotos de Náquera 01.jpg",
+        "File:Fotos de Náquera 02.jpg",
+        "File:Calle en Náquera.jpg",
+        "File:Fotos de Náquera 04.jpg"
+      ],
+      "place": "A town of about 8,600 people in the Camp de Túria, 24 km north of Valencia, on the southern edge of the Serra Calderona natural park, whose wooded hills and climbs start at its door.",
+      "living": "Lived in all year, partly by people working in Valencia, with everyday shops; Valencia and its airport are about half an hour away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/N%C3%A0quera_/_N%C3%A1quera"
+    },
+    "Villaroux|Les Mollettes": {
+      "qid": "Q1214422",
+      "photos": [
+        "File:Villaroux et sommet de l'Arclusaz en automne (octobre 2021).JPG",
+        "File:Villaroux et son église en automne (octobre 2021).JPG",
+        "File:Prés et champs à Villaroux en automne (octobre 2021).JPG",
+        "File:Centre du village de Villaroux (octobre 2021).JPG",
+        "File:Vaches en contrebas de Villaroux en soirée (octobre 2021).JPG"
+      ],
+      "place": "A tiny village of about 190 people among meadows and woods a few kilometres south-east of Montmélian, looking across the Combe de Savoie to the Arclusaz in the Bauges. The vineyards of the Combe de Savoie and climbs into the Bauges, the Chartreuse and Belledonne are all within reach.",
+      "living": "A handful of houses and farms; Montmélian has the shops, and Chambéry is about 25 minutes away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Villaroux"
+    },
+    "Entre-deux-Guiers|Entre-deux-Guiers": {
+      "qid": "Q1069696",
+      "photos": [
+        "File:Entre-deux-Guiers eglise.JPG",
+        "File:Guiers Vif à Saint-Christophe entre Isère et Savoie (été 2022).JPG",
+        "File:Pont sur le Guiers de St-Christophe côté Isère au matin (été 2022).JPG",
+        "File:Centre de Saint-Christophe-sur-Guiers (juillet 2022).JPG"
+      ],
+      "place": "A village of about 1,900 people on the plain of the Guiers, at the western edge of the Chartreuse massif, halfway between Grenoble and Chambéry. Until 1860 its bridge over the Guiers Vif was the border between France and the Kingdom of Sardinia, which then held Savoy. The roads up into the Chartreuse start close by.",
+      "living": "Lived in all year, with everyday shops shared with Les Échelles across the river; Chambéry and Voiron are each about half an hour away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Entre-deux-Guiers"
+    },
+    "Brangues|Brangues": {
+      "qid": "Q1002989",
+      "photos": [
+        "File:35 - Le château de Brangues (38510), propriété de Paul Claudel.jpg",
+        "File:Brangues.jpg",
+        "File:Allée du château de Brangues.jpg",
+        "File:Le jardin entourant la tombe de Paul Claudel.jpg"
+      ],
+      "place": "A village of about 610 people in the flat farmland by the Rhône at the northern tip of the Isère, facing the hills of the Bugey. Its château was the home of the poet and diplomat Paul Claudel from 1927, and he is buried in its park. The climbs of the Bugey and the Mont du Chat are across the river.",
+      "living": "A quiet farming village; Morestel, about 15 minutes away, has the shops, and Lyon is about an hour away.",
+      "checked": "2026-12-03",
+      "wiki": "https://fr.wikipedia.org/wiki/Brangues"
+    },
+    "Saint-Nazaire-en-Royans|Saint-Hilaire-du-Rosier": {
+      "qid": "Q219558",
+      "photos": [
+        "File:Saint-Nazaire-en-Royans - 2011.jpg",
+        "File:Panorama, Saint-Nazaire-en-Rayons.jpg",
+        "File:Bourne à Saint-Nazaire en Royans (14562817296).jpg",
+        "File:Bateau à roue Saint-Nazaire-en-Royans.JPG",
+        "File:Crépuscule sur la Bourne à Saint-Nazaire-en-Royans - panoramio.jpg"
+      ],
+      "place": "A village of about 830 people where the Bourne flows into the Isère, below the western cliffs of the Vercors, crossed by a tall 19th-century aqueduct. Paddle-wheel boat trips run on the river, and the roads up into the Vercors, through the Gorges de la Bourne and up the Combe Laval, start nearby.",
+      "living": "A small village lived in all year; Saint-Jean-en-Royans and Saint-Marcellin have the shops, and Valence is about 40 minutes away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Saint-Nazaire-en-Royans"
+    },
+    "Chavanay|Chavanay": {
+      "qid": "Q1066101",
+      "photos": [
+        "File:Chavanay-loire-france.jpg",
+        "File:42056 CHAVANAY1.jpg",
+        "File:Vierge de la Grande Gorge (Chavanay).jpg"
+      ],
+      "place": "A wine village of about 2,900 people on the right bank of the Rhône, 50 km south of Lyon, where the Condrieu and Saint-Joseph vineyards climb the slopes of the Pilat regional natural park. The climbs into the Pilat, up towards the Crêt de l'Œillon, start close by.",
+      "living": "A working wine village lived in all year, with everyday shops; Vienne is about 25 minutes away and Lyon about 50.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Chavanay"
+    },
+    "Marches|Marches": {
+      "qid": "Q473298",
+      "photos": [
+        "File:Vierge du Voeu de Marches.jpg",
+        "File:Mairie de Marches 2011-08-03-031.jpg"
+      ],
+      "place": "A farming village of about 870 people on the plain between Valence and Romans-sur-Isère, at the foot of the western Vercors. The roads up into the Vercors start a short ride to the east.",
+      "living": "A small village lived in all year; Valence and Romans, each about 20 minutes away, have everything else.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Marches%2C_Dr%C3%B4me"
+    },
+    "Venasque|Venasque": {
+      "qid": "Q475991",
+      "photos": [
+        "File:Venasque by Rosier.jpg",
+        "File:Grand Rue à Venasque.jpg",
+        "File:Venasque - Tour de l'Horloge.JPG",
+        "File:Venasque - Fontaine.JPG",
+        "File:Tour du Pinet à Venasque.jpg"
+      ],
+      "place": "A hilltop village of about 1,080 people above the plain of Carpentras, one of 'Les Plus Beaux Villages de France', still partly ringed by its ramparts. It looks across to Mont Ventoux, whose climb from Bédoin starts about 25 km away, and the road over the Col de Murs crosses the Monts de Vaucluse just behind it.",
+      "living": "A small village, lived in all year, with a few restaurants; Carpentras has the shops and market, and Avignon is about 40 minutes away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Venasque"
+    },
+    "Bonnieux|Bonnieux": {
+      "qid": "Q247260",
+      "photos": [
+        "File:0 Bonnieux - Vaucluse (1).jpg",
+        "File:Panorama Bonnieux Provence France - panoramio (1).jpg",
+        "File:Bonnieux fr84480 ruelle banner.jpg",
+        "File:Lacoste vude Bonnieux.jpg",
+        "File:Bonnieux Fields - panoramio.jpg"
+      ],
+      "place": "A hilltop village of about 1,200 people on the north side of the Luberon, looking across vineyards and orchards to Lacoste and Mont Ventoux. The Roman Pont Julien stands in the plain below, and the roads over the Luberon and up to the Vaucluse plateau are some of Provence's best-known riding.",
+      "living": "A well-known village, busy with visitors in summer but lived in all year; Apt, 15 minutes away, has the shops, and Avignon is about 45 minutes.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Bonnieux"
+    },
+    "Le Rouret|Le Rouret": {
+      "qid": "Q475850",
+      "photos": [
+        "File:Le Rouret.jpg",
+        "File:View towards Gorges du Loup from Camp Romain.jpg",
+        "File:View of the Estérel from Camp Romain.jpg",
+        "File:View towards Antibes from Camp Romain.jpg",
+        "File:L'église du Rouret.JPG"
+      ],
+      "place": "A village of about 4,200 people in the wooded hills between Grasse and Vence, 20 km inland from Antibes, with views from its Camp Romain to the Estérel and the sea. The Gorges du Loup and the climbs of the hills behind Nice, such as the Col de Vence, are close by.",
+      "living": "Mostly houses among the trees, lived in all year; Grasse is about 15 minutes away and Nice airport about 40.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Le_Rouret"
+    },
+    "Lloseta|Lloseta": {
+      "qid": "Q847317",
+      "photos": [
+        "File:Lloseta, en Baleares (España).jpg",
+        "File:Vista de Lloseta i el Puig Tomir.JPG",
+        "File:Lloseta, Balearic Islands, Spain - panoramio.jpg",
+        "File:Paisatge entre Sencelles i Inca amb la serra de Tramuntana.jpg",
+        "File:Lloseta. Camí del Raiguer. Torrent d'Almadrà.jpg"
+      ],
+      "place": "A town of about 4,600 people in the Raiguer, at the foot of the Serra de Tramuntana between Inca and Alaró, with the Puig de Tomir in view. The Olympic cyclist Miquel Martorell was born here, and the climbs into the Tramuntana, towards Lluc and Orient, start close by.",
+      "living": "A working town lived in all year, with a station on the Palma–Inca line; Palma and its airport are about half an hour away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Lloseta"
+    },
+    "Pòrtol|Palma": {
+      "qid": "Q6093903",
+      "photos": [
+        "File:Pórtol, en el municipio de Marrachí (Baleares, España).jpg",
+        "File:Sa Torre de Pòrtol.JPG",
+        "File:Greixoneres de fang.JPG",
+        "File:Fornada d'olles.JPG",
+        "File:Moli museu des fang.JPG"
+      ],
+      "place": "A village of about 1,600 people in the municipality of Marratxí, on the plain a few kilometres north-east of Palma, between Sa Cabaneta and Santa Maria del Camí. It is known for its traditional pottery, above all the earthenware greixoneres, and the roads into the Tramuntana start a short ride away.",
+      "living": "Lived in all year, close to Palma's suburbs; Palma and its airport are about 15 minutes away.",
+      "checked": "2026-12-03",
+      "wiki": "https://es.wikipedia.org/wiki/P%C3%B3rtol"
+    },
+    "Aléria|Aléria": {
+      "qid": "Q212399",
+      "photos": [
+        "File:Aléria panorama de Cateraggio depuis le site antique.jpg",
+        "File:Ville antique d'Aléria.jpg",
+        "File:Panorama Aleria Tavignano river Corsica.jpg",
+        "File:Aleria banner.jpg",
+        "File:Aléria église Saint-Marcel.jpg"
+      ],
+      "place": "A town of about 2,300 people on a low hill in Corsica's eastern plain, halfway between Bastia and Porto-Vecchio, by the mouth of the Tavignano and the Étang de Diane. It was the Greek and Roman city of Alalia, whose excavated remains can be visited; today it lives from orchards, vineyards and tourism. The Tavignano valley leads inland to Corte and the mountains.",
+      "living": "Lived in all year, with shops, beaches and campsites; Bastia's airport is about an hour away, with no direct flights from Scotland.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Al%C3%A9ria"
+    },
+    "Querciolo|Sorbo-Ocagnano": {
+      "qid": "Q1240733",
+      "photos": [
+        "File:Sorbo-Ocagnano panorama.jpg",
+        "File:Sorbo-Ocagnano dans le village.jpg",
+        "File:Sorbo-Ocagnano église de l'Annonciation.jpg"
+      ],
+      "place": "Querciolo is the coastal part of Sorbo-Ocagnano, a commune of about 900 people in the Casinca, south of Bastia; the old village sits on the hillside above, and the long sandy beaches of the eastern plain are below. The hill villages of the Casinca and the chestnut forests of the Castagniccia are just inland.",
+      "living": "Hill village and newer houses near the coast, lived in all year; Bastia and its airport are about 30 minutes away, with no direct flights from Scotland.",
+      "checked": "2026-12-03",
+      "wiki": "https://fr.wikipedia.org/wiki/Sorbo-Ocagnano"
+    },
+    "Biguglia|Biguglia": {
+      "qid": "Q476364",
+      "photos": [
+        "File:Biguglia vue de l'étang depuis l'église Saint-André.jpg",
+        "File:Biguglia-Etang-3.jpg",
+        "File:Biguglia piazza di l'Olmu.jpg",
+        "File:Serra di Pigno (côté est) - Étang de Biguglia (Bastia) (1).jpg",
+        "File:Biguglia & Marana (5742159689).jpg"
+      ],
+      "place": "A town of about 7,600 people just south of Bastia, the fifth largest in Corsica, with its old village on the hillside and newer districts on the plain by the Étang de Biguglia, a lagoon and nature reserve. The beaches of the Marana are across the lagoon, and the climbs of Cap Corse and the Serra di Pigno start from Bastia.",
+      "living": "Bastia's suburb, lived in all year, with all the everyday services; Bastia's airport is about 10 minutes away, but has no direct flights from Scotland.",
+      "checked": "2026-12-03",
+      "wiki": "https://fr.wikipedia.org/wiki/Biguglia"
+    },
+    "L'Île-Rousse|L'Île-Rousse": {
+      "qid": "Q467030",
+      "photos": [
+        "File:L'Île-Rousse Port2 JPG.jpg",
+        "File:Place Pascal Paoli - L'Île-Rousse (FR2B) - 2021-09-05 - 1.jpg",
+        "File:Marché Couvert - L'Île-Rousse (FR2B) - 2021-09-05 - 1.jpg",
+        "File:Badestrand NO for L'Île-Rousse.JPG",
+        "File:L’Ile-Rousse - anchor near the port - panoramio.jpg"
+      ],
+      "place": "A small port town of about 3,200 people in the Balagne, on Corsica's north-west coast, founded in 1758 by Pasquale Paoli as a rival to Genoese-held Calvi. It is named after the red granite islets of the Pietra, joined to the shore by a causeway. The hill villages of the Balagne and the roads towards the island's mountains start just inland.",
+      "living": "Lived in all year and busy in summer, with a market hall, ferries to the mainland and a station on the Corsican railway; Calvi's airport is about 30 minutes away, with no direct flights from Scotland.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/L%27%C3%8Ele-Rousse"
+    },
+    "near Llucmajor|Llucmajor": {
+      "qid": "Q927498",
+      "photos": [
+        "File:Casa tradicional finca Purgatori.JPG",
+        "File:Barraca de roter.jpg",
+        "File:Plaza de España en Lluchmayor, en Baleares (España).jpg",
+        "File:A part of Llucmajor - panoramio (2).jpg"
+      ],
+      "place": "Farmland in the south of Mallorca near Llucmajor, the island's largest municipality by area (about 23,700 people, in sixteen settlements). Dry-stone walls, almond and carob trees and old fincas fill the plain; the climb to the sanctuary of Cura on the Puig de Randa is close by, and the coast at Cala Pi is to the south.",
+      "living": "Scattered fincas in the countryside; Llucmajor has the shops, and Palma and its airport are about 20–25 minutes away.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Llucmajor"
+    },
+    "Port d'Andratx|Andratx": {
+      "qid": "Q5486014",
+      "photos": [
+        "File:Port d'Andratx - 1.jpg",
+        "File:Port d' Andratx - 2.jpg",
+        "File:Port d'Andratx - 6.jpg",
+        "File:Andratx, Balearic Islands, Spain - panoramio - georama (1).jpg"
+      ],
+      "place": "A natural harbour at the south-western tip of Mallorca, once a fishing refuge and now one of the island's most exclusive resorts, with yachts, villas and coves such as Cala Llamp nearby. The western Tramuntana starts here: the coast road to Estellencs and Banyalbufar and the climb over the Coll de sa Gramola.",
+      "living": "Busy with visitors and second-home owners in summer, quieter in winter; Andratx has everyday shops, and Palma's airport is about 35 minutes away.",
+      "checked": "2026-12-03",
+      "wiki": "https://es.wikipedia.org/wiki/Puerto_de_Andrach"
+    },
+    "Peille|Peille": {
+      "qid": "Q866754",
+      "photos": [
+        "File:Peille - Le village vu de la chapelle Saint-Roch.JPG",
+        "File:2013 Peille (vue depuis la route de La Turbie-Monaco).JPG",
+        "File:Vue hivernale du village de Peille près du col de Saint-Pancrace.jpg",
+        "File:Pont romain de Virounours (Peille).JPG",
+        "File:Chapelle Saint-Antoine de Peille.jpg"
+      ],
+      "place": "A perched village of about 2,100 people in the hills behind Monaco, above the valley of the Peillon, with the ruins of a 13th-century castle above it. It lies on the well-known training climbs behind Nice and Monaco: the road over the Col de la Madone from Menton comes down here, and La Turbie and the Col de Braus are close.",
+      "living": "A quiet hill village lived in all year; Monaco and Nice are about 30 minutes away, and Nice airport about 40.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Peille"
+    },
+    "Sagone|Vico": {
+      "qid": "Q2211882",
+      "photos": [
+        "File:Sagone le port.jpg",
+        "File:Sagone Golfe 1JPG.jpg",
+        "File:Sagone panorama du port.jpg",
+        "File:Vico plage Sagone.jpg",
+        "File:Sagone Golfe 2JPG.jpg"
+      ],
+      "place": "A small seaside resort at the head of the Gulf of Sagone on Corsica's west coast, part of the commune of Vico, about 35 km north of Ajaccio. It was a bishopric from Roman times and later defended by a 16th-century Genoese tower; today it has a long beach, and the roads up to Vico and the mountain villages climb straight from the coast.",
+      "living": "Busy in summer and quiet in winter; Ajaccio and its airport are about 45 minutes away, with no direct flights from Scotland.",
+      "checked": "2026-12-03",
+      "wiki": "https://en.wikipedia.org/wiki/Sagone%2C_Corsica"
+    },
+    "sa Pobla|sa Pobla": {
+      "qid": "Q984493",
+      "photos": [
+        "File:La Puebla, en Baleares (España).jpg",
+        "File:Búger - Sa Pobla (Puig de Santa Magdalena) 01 ies.jpg",
+        "File:Recol·lecció de patates.JPG",
+        "File:Sa Pobla Placa Major 02.jpg",
+        "File:Nationalpark Alcudia Mallorca (22212437072) (2).jpg"
+      ],
+      "place": "A farming town of about 15,000 people in the north of Mallorca, on the plain between the Serra de Tramuntana and the Bay of Alcúdia. Its fertile, well-watered fields make it the island's main market-garden town, known for early potatoes, many of them exported to Britain, and the S'Albufera wetlands, rich in birds, are close by. It's the terminus of the Mallorca railway.",
+      "living": "A real working town, lived in all year, with the beaches of Alcúdia and Pollença about 15 minutes away. Trains run to Palma.",
+      "checked": "2026-11-30",
+      "wiki": "https://en.wikipedia.org/wiki/Sa_Pobla"
     }
   }
 }

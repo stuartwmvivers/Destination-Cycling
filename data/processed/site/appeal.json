@@ -16,7 +16,7 @@
   "sv"
  ],
  "lets_file": "exp_viv_turistica_tabla5_MAY2026.xlsx",
- "fetched": "2026-11-05",
+ "fetched": "2026-12-03",
  "areas": {
   "a2651": {
    "qid": "Q1770160",
@@ -121,19 +121,6 @@
    "let_beds": 104,
    "residents": 32835.0,
    "beds_per_100": 0.3
-  },
-  "a12586": {
-   "qid": "Q6162455",
-   "item": "Villa de Arico",
-   "views": 850,
-   "photographers": 5,
-   "photos": 5,
-   "lets_unit": "municipality",
-   "lets_name": "Arico",
-   "lets": 480,
-   "let_beds": 2146,
-   "residents": 8343.0,
-   "beds_per_100": 25.7
   },
   "a245": {
    "qid": "Q492741",
@@ -264,19 +251,6 @@
    "let_beds": 95,
    "residents": 3168.0,
    "beds_per_100": 3.0
-  },
-  "a8581": {
-   "qid": "Q1607596",
-   "item": "Gondomar",
-   "views": 17461,
-   "photographers": 9,
-   "photos": 105,
-   "lets_unit": "municipality",
-   "lets_name": "Tomiño",
-   "lets": 53,
-   "let_beds": 383,
-   "residents": 13789.0,
-   "beds_per_100": 2.8
   },
   "a190": {
    "qid": "Q3206993",
@@ -486,19 +460,6 @@
    "residents": 1194,
    "beds_per_100": 4.7
   },
-  "a9158": {
-   "qid": "Q20549214",
-   "item": "A Seara",
-   "views": 51,
-   "photographers": 11,
-   "photos": 65,
-   "lets_unit": "municipality",
-   "lets_name": "Moaña",
-   "lets": 169,
-   "let_beds": 756,
-   "residents": 19526.0,
-   "beds_per_100": 3.9
-  },
   "a823": {
    "qid": "Q611199",
    "item": "Pinos Puente",
@@ -564,19 +525,6 @@
    "residents": 3210,
    "beds_per_100": 0.9
   },
-  "a9866": {
-   "qid": "Q12395278",
-   "item": "O Mosteiro, Meis",
-   "views": 300,
-   "photographers": 7,
-   "photos": 61,
-   "lets_unit": "municipality",
-   "lets_name": "Vilanova de Arousa",
-   "lets": 204,
-   "let_beds": 1204,
-   "residents": 10332.0,
-   "beds_per_100": 11.7
-  },
   "a7896": {
    "qid": "Q13643",
    "item": "Hostalric",
@@ -629,19 +577,6 @@
    "residents": 11517.0,
    "beds_per_100": 50.5
   },
-  "a2680": {
-   "qid": "Q621626",
-   "item": "Banyeres de Mariola",
-   "views": 16774,
-   "photographers": 2,
-   "photos": 8,
-   "lets_unit": "municipality",
-   "lets_name": "Alcoi / Alcoy",
-   "lets": 61,
-   "let_beds": 251,
-   "residents": 59187.0,
-   "beds_per_100": 0.4
-  },
   "a2139": {
    "qid": "Q618585",
    "item": "Albatera",
@@ -680,18 +615,6 @@
    "let_beds": 7105,
    "residents": 17622.0,
    "beds_per_100": 40.3
-  },
-  "a5988": {
-   "qid": "Q2258457",
-   "item": "Freguesia de Dornelas",
-   "views": 749,
-   "photographers": 2,
-   "photos": 3,
-   "lets_unit": "parish",
-   "lets_name": "Dornelas",
-   "lets": 2,
-   "let_beds": 8,
-   "residents": null
   },
   "a6554": {
    "qid": "Q1916042",
@@ -756,19 +679,6 @@
    "let_beds": 179,
    "residents": 3080,
    "beds_per_100": 5.8
-  },
-  "a6820": {
-   "qid": "Q757858",
-   "item": "Peso da Régua",
-   "views": 39761,
-   "photographers": 14,
-   "photos": 390,
-   "lets_unit": "parish",
-   "lets_name": "União das freguesias de Peso da Régua e Godim",
-   "lets": 129,
-   "let_beds": 785,
-   "residents": 8905,
-   "beds_per_100": 8.8
   },
   "a3927": {
    "qid": "Q832991",
@@ -939,19 +849,6 @@
    "residents": 34719.0,
    "beds_per_100": 11.8
   },
-  "a12694": {
-   "qid": "Q16589416",
-   "item": "Las Rosas",
-   "views": 449,
-   "photographers": 4,
-   "photos": 42,
-   "lets_unit": "municipality",
-   "lets_name": "El Rosario",
-   "lets": 236,
-   "let_beds": 1109,
-   "residents": 17559.0,
-   "beds_per_100": 6.3
-  },
   "a12635": {
    "qid": "Q6138384",
    "item": "Tamaimo",
@@ -1115,19 +1012,6 @@
    "residents": 597.0,
    "beds_per_100": 2.7
   },
-  "a8338": {
-   "qid": "Q20542564",
-   "item": "O Arrabal",
-   "views": 102,
-   "photographers": 10,
-   "photos": 40,
-   "lets_unit": "municipality",
-   "lets_name": "O Rosal",
-   "lets": 66,
-   "let_beds": 405,
-   "residents": 6402.0,
-   "beds_per_100": 6.3
-  },
   "a2504": {
    "qid": "Q747527",
    "item": "Xixona",
@@ -1247,6 +1131,362 @@
    "residents": 38475.0,
    "beds_per_100": 9.5
   },
+  "a12505": {
+   "qid": "Q628446",
+   "item": "Mogán",
+   "views": 53776,
+   "photographers": 4,
+   "photos": 32,
+   "lets_unit": "municipality",
+   "lets_name": "San Bartolomé de Tirajana",
+   "lets": 3851,
+   "let_beds": 16038,
+   "residents": 53429.0,
+   "beds_per_100": 30.0
+  },
+  "a17203": {
+   "qid": "Q261357",
+   "item": "Saint-Sulpice",
+   "views": 3375,
+   "photographers": 6,
+   "photos": 25
+  },
+  "a17446": {
+   "qid": "Q544258",
+   "item": "Saint-Jean-de-Chevelu",
+   "views": 3725,
+   "photographers": 3,
+   "photos": 11
+  },
+  "a17678": {
+   "qid": "Q844636",
+   "item": "Massingy",
+   "views": 2033,
+   "photographers": 4,
+   "photos": 152
+  },
+  "a6578": {
+   "qid": "Q64700",
+   "item": "Espadanedo",
+   "views": 937,
+   "photographers": 2,
+   "photos": 13,
+   "lets_unit": "parish",
+   "lets_name": "Espadanedo",
+   "lets": 5,
+   "let_beds": 32,
+   "residents": 1161,
+   "beds_per_100": 2.8
+  },
+  "a6316": {
+   "qid": "Q2257427",
+   "item": "Escariz",
+   "views": 1680,
+   "photographers": 1,
+   "photos": 1,
+   "lets_unit": "parish",
+   "lets_name": "Escariz",
+   "lets": 4,
+   "let_beds": 26,
+   "residents": 2111,
+   "beds_per_100": 1.2
+  },
+  "a6001": {
+   "qid": "Q983575",
+   "item": "L'Aldea",
+   "views": 10144,
+   "photographers": 6,
+   "photos": 31,
+   "lets_unit": "municipality",
+   "lets_name": "l'Aldea",
+   "lets": 22,
+   "let_beds": 165,
+   "residents": 4190.0,
+   "beds_per_100": 3.9
+  },
+  "a16531": {
+   "qid": "Q657697",
+   "item": "Rovon",
+   "views": 6535,
+   "photographers": 3,
+   "photos": 6
+  },
+  "a17288": {
+   "qid": "Q841332",
+   "item": "Les Déserts",
+   "views": 6319,
+   "photographers": 3,
+   "photos": 192
+  },
+  "a17682": {
+   "qid": "Q912337",
+   "item": "Saint-Jorioz",
+   "views": 14261,
+   "photographers": 7,
+   "photos": 585
+  },
+  "a8249": {
+   "qid": "Q1771784",
+   "item": "Linhares",
+   "views": 364,
+   "photographers": 0,
+   "photos": 0,
+   "lets_unit": "parish",
+   "lets_name": "União das freguesias de Cossourado e Linhares",
+   "lets": 14,
+   "let_beds": 113,
+   "residents": 509,
+   "beds_per_100": 22.2
+  },
+  "a17920": {
+   "qid": "Q735350",
+   "item": "La Balme-de-Sillingy",
+   "views": 6097,
+   "photographers": 6,
+   "photos": 298
+  },
+  "a17675": {
+   "qid": "Q212615",
+   "item": "Ceyzérieu",
+   "views": 3473,
+   "photographers": 6,
+   "photos": 34
+  },
+  "a406": {
+   "qid": "Q732206",
+   "item": "Periana",
+   "views": 13964,
+   "photographers": 0,
+   "photos": 0,
+   "lets_unit": "municipality",
+   "lets_name": "Periana",
+   "lets": 44,
+   "let_beds": 314,
+   "residents": 3235.0,
+   "beds_per_100": 9.7
+  },
+  "a16703": {
+   "qid": "Q752466",
+   "item": "Voreppe",
+   "views": 19001,
+   "photographers": 13,
+   "photos": 49
+  },
+  "a10061": {
+   "qid": "Q752157",
+   "item": "Saint-Génis-des-Fontaines",
+   "views": 8378,
+   "photographers": 13,
+   "photos": 78
+  },
+  "a7257": {
+   "qid": "Q593512",
+   "item": "Sant Martí Sarroca",
+   "views": 8244,
+   "photographers": 9,
+   "photos": 67,
+   "lets_unit": "municipality",
+   "lets_name": "Sant Martí Sarroca",
+   "lets": 23,
+   "let_beds": 239,
+   "residents": 3284.0,
+   "beds_per_100": 7.3
+  },
+  "a3689": {
+   "qid": "Q1810161",
+   "item": "Nàquera",
+   "views": 15815,
+   "photographers": 2,
+   "photos": 5,
+   "lets_unit": "municipality",
+   "lets_name": "Bétera",
+   "lets": 17,
+   "let_beds": 86,
+   "residents": 25519.0,
+   "beds_per_100": 0.3
+  },
+  "a17039": {
+   "qid": "Q1214422",
+   "item": "Villaroux",
+   "views": 1237,
+   "photographers": 4,
+   "photos": 79
+  },
+  "a16950": {
+   "qid": "Q1069696",
+   "item": "Entre-deux-Guiers",
+   "views": 9190,
+   "photographers": 5,
+   "photos": 8
+  },
+  "a17442": {
+   "qid": "Q1002989",
+   "item": "Brangues",
+   "views": 3307,
+   "photographers": 1,
+   "photos": 15
+  },
+  "a16291": {
+   "qid": "Q219558",
+   "item": "Saint-Nazaire-en-Royans",
+   "views": 7196,
+   "photographers": 7,
+   "photos": 13
+  },
+  "a16934": {
+   "qid": "Q1066101",
+   "item": "Chavanay",
+   "views": 11248,
+   "photographers": 5,
+   "photos": 6
+  },
+  "a16126": {
+   "qid": "Q473298",
+   "item": "Marches",
+   "views": 2607,
+   "photographers": 1,
+   "photos": 1
+  },
+  "a14350": {
+   "qid": "Q475991",
+   "item": "Venasque",
+   "views": 25394,
+   "photographers": 9,
+   "photos": 40
+  },
+  "a20431": {
+   "qid": "Q247260",
+   "item": "Bonnieux",
+   "views": 39174,
+   "photographers": 14,
+   "photos": 116
+  },
+  "a20344": {
+   "qid": "Q475850",
+   "item": "Le Rouret",
+   "views": 11170,
+   "photographers": 6,
+   "photos": 49
+  },
+  "a3867": {
+   "qid": "Q847317",
+   "item": "Lloseta",
+   "views": 13064,
+   "photographers": 4,
+   "photos": 12,
+   "lets_unit": "municipality",
+   "lets_name": "Lloseta",
+   "lets": 54,
+   "let_beds": 358,
+   "residents": 6318.0,
+   "beds_per_100": 5.7
+  },
+  "a3622": {
+   "qid": "Q6093903",
+   "item": "Pòrtol",
+   "views": 6774,
+   "photographers": 2,
+   "photos": 3,
+   "lets_unit": "municipality",
+   "lets_name": "Palma",
+   "lets": 538,
+   "let_beds": 3501,
+   "residents": 424837.0,
+   "beds_per_100": 0.8
+  },
+  "a20717": {
+   "qid": "Q212399",
+   "item": "Aléria",
+   "views": 39403,
+   "photographers": 11,
+   "photos": 22
+  },
+  "a20815": {
+   "qid": "Q1240733",
+   "item": "Sorbo-Ocagnano",
+   "views": 3361,
+   "photographers": 3,
+   "photos": 5
+  },
+  "a20852": {
+   "qid": "Q476364",
+   "item": "Biguglia",
+   "views": 23800,
+   "photographers": 3,
+   "photos": 7
+  },
+  "a20844": {
+   "qid": "Q467030",
+   "item": "L'Île-Rousse",
+   "views": 56668,
+   "photographers": 19,
+   "photos": 344
+  },
+  "a3397": {
+   "qid": "Q927498",
+   "item": "Llucmajor",
+   "views": 53505,
+   "photographers": 10,
+   "photos": 41,
+   "lets_unit": "municipality",
+   "lets_name": "Llucmajor",
+   "lets": 539,
+   "let_beds": 3659,
+   "residents": 38475.0,
+   "beds_per_100": 9.5
+  },
+  "a3537n": {
+   "qid": "Q5486014",
+   "item": "Port d'Andratx",
+   "views": 4278,
+   "photographers": 14,
+   "photos": 429,
+   "lets_unit": "municipality",
+   "lets_name": "Andratx",
+   "lets": 222,
+   "let_beds": 1460,
+   "residents": 11780.0,
+   "beds_per_100": 12.4
+  },
+  "a12694": {
+   "qid": "Q16589416",
+   "item": "Las Rosas",
+   "views": 449,
+   "photographers": 4,
+   "photos": 42,
+   "lets_unit": "municipality",
+   "lets_name": "El Rosario",
+   "lets": 236,
+   "let_beds": 1109,
+   "residents": 17559.0,
+   "beds_per_100": 6.3
+  },
+  "a12586": {
+   "qid": "Q6162455",
+   "item": "Villa de Arico",
+   "views": 850,
+   "photographers": 5,
+   "photos": 5,
+   "lets_unit": "municipality",
+   "lets_name": "Arico",
+   "lets": 480,
+   "let_beds": 2146,
+   "residents": 8343.0,
+   "beds_per_100": 25.7
+  },
+  "a8581": {
+   "qid": "Q1607596",
+   "item": "Gondomar",
+   "views": 17461,
+   "photographers": 9,
+   "photos": 105,
+   "lets_unit": "municipality",
+   "lets_name": "Tomiño",
+   "lets": 53,
+   "let_beds": 383,
+   "residents": 13789.0,
+   "beds_per_100": 2.8
+  },
   "a12508": {
    "qid": "Q738674",
    "item": "Santa Lucía de Tirajana",
@@ -1259,6 +1499,83 @@
    "let_beds": 16038,
    "residents": 53429.0,
    "beds_per_100": 30.0
+  },
+  "a8338": {
+   "qid": "Q20542564",
+   "item": "O Arrabal",
+   "views": 102,
+   "photographers": 10,
+   "photos": 40,
+   "lets_unit": "municipality",
+   "lets_name": "O Rosal",
+   "lets": 66,
+   "let_beds": 405,
+   "residents": 6402.0,
+   "beds_per_100": 6.3
+  },
+  "a9158": {
+   "qid": "Q20549214",
+   "item": "A Seara",
+   "views": 51,
+   "photographers": 11,
+   "photos": 65,
+   "lets_unit": "municipality",
+   "lets_name": "Moaña",
+   "lets": 169,
+   "let_beds": 756,
+   "residents": 19526.0,
+   "beds_per_100": 3.9
+  },
+  "a9866": {
+   "qid": "Q12395278",
+   "item": "O Mosteiro, Meis",
+   "views": 300,
+   "photographers": 7,
+   "photos": 61,
+   "lets_unit": "municipality",
+   "lets_name": "Vilanova de Arousa",
+   "lets": 204,
+   "let_beds": 1204,
+   "residents": 10332.0,
+   "beds_per_100": 11.7
+  },
+  "a5988": {
+   "qid": "Q2258457",
+   "item": "Freguesia de Dornelas",
+   "views": 749,
+   "photographers": 2,
+   "photos": 3,
+   "lets_unit": "parish",
+   "lets_name": "Dornelas",
+   "lets": 2,
+   "let_beds": 8,
+   "residents": null
+  },
+  "a2680": {
+   "qid": "Q621626",
+   "item": "Banyeres de Mariola",
+   "views": 16774,
+   "photographers": 2,
+   "photos": 8,
+   "lets_unit": "municipality",
+   "lets_name": "Alcoi / Alcoy",
+   "lets": 61,
+   "let_beds": 251,
+   "residents": 59187.0,
+   "beds_per_100": 0.4
+  },
+  "a6820": {
+   "qid": "Q757858",
+   "item": "Peso da Régua",
+   "views": 39761,
+   "photographers": 14,
+   "photos": 390,
+   "lets_unit": "parish",
+   "lets_name": "União das freguesias de Peso da Régua e Godim",
+   "lets": 129,
+   "let_beds": 785,
+   "residents": 8905,
+   "beds_per_100": 8.8
   },
   "a1245": {
    "qid": "Q913277",
@@ -1273,18 +1590,19 @@
    "residents": 95726.0,
    "beds_per_100": 0.4
   },
-  "a12505": {
-   "qid": "Q628446",
-   "item": "Mogán",
-   "views": 53776,
+  "a20464": {
+   "qid": "Q866754",
+   "item": "Peille",
+   "views": 22175,
+   "photographers": 6,
+   "photos": 9
+  },
+  "a20688": {
+   "qid": "Q2211882",
+   "item": "Sagone",
+   "views": 7280,
    "photographers": 4,
-   "photos": 32,
-   "lets_unit": "municipality",
-   "lets_name": "San Bartolomé de Tirajana",
-   "lets": 3851,
-   "let_beds": 16038,
-   "residents": 53429.0,
-   "beds_per_100": 30.0
+   "photos": 11
   }
  }
 }

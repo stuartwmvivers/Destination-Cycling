@@ -21,13 +21,15 @@
     { id: 'ignore', label: 'Ignore flights', def: 'The airport factor is left out of the total.' },
   ];
   const FRAMES = [
-    { id: 'spain', label: 'Spain & Portugal', b: [[35.9, -9.6], [43.8, 4.4]] }, { id: 'mallorca', label: 'Mallorca', b: [[39.25, 2.3], [40.0, 3.5]] },
-    { id: 'girona', label: 'Girona', b: [[41.7, 2.3], [42.45, 3.3]] }, { id: 'pyrenees', label: 'Pyrenees', b: [[42.15, -1.6], [42.85, 2.2]] },
+    { id: 'all', label: 'Everywhere', b: [[35.9, -9.6], [51.1, 9.6]] }, { id: 'spain', label: 'Spain & Portugal', b: [[35.9, -9.6], [43.8, 4.4]] }, { id: 'mallorca', label: 'Mallorca', b: [[39.25, 2.3], [40.0, 3.5]] },
+    { id: 'girona', label: 'Girona', b: [[41.7, 2.3], [42.45, 3.3]] }, { id: 'pyrenees', label: 'Pyrenees', b: [[42.15, -1.8], [43.2, 2.9]] },
     { id: 'blanca', label: 'Costa Blanca', b: [[38.3, -0.75], [39.0, 0.3]] }, { id: 'malaga', label: 'Málaga & Granada', b: [[36.55, -5.4], [37.4, -3.1]] },
     { id: 'canaries', label: 'Canaries', b: [[27.6, -18.2], [29.3, -13.4]] }, { id: 'portugal', label: 'Portugal', b: [[36.9, -9.6], [42.2, -6.1]] },
-    { id: 'madeira', label: 'Madeira', b: [[32.6, -17.3], [33.15, -16.25]] },
+    { id: 'madeira', label: 'Madeira', b: [[32.6, -17.3], [33.15, -16.25]] }, { id: 'france', label: 'France', b: [[42.3, -4.8], [51.1, 8.3]] },
+    { id: 'alps', label: 'French Alps', b: [[44.0, 5.5], [46.4, 7.2]] }, { id: 'provence', label: 'Provence & Ventoux', b: [[43.5, 4.6], [44.5, 6.4]] },
+    { id: 'corsica', label: 'Corsica', b: [[41.3, 8.5], [43.05, 9.6]] },
   ];
-  const DEFAULTS = { w: AGREED, on: Object.fromEntries(COMPS.map((c) => [c.id, true])), flights: 'year_round', gate: true, gateN: 3, built: true, builtS: 20, pmin: null, pmax: null, ponly: false, spread: true, frame: 'spain', sel: null };
+  const DEFAULTS = { w: AGREED, on: Object.fromEntries(COMPS.map((c) => [c.id, true])), flights: 'year_round', gate: true, gateN: 3, built: true, builtS: 20, pmin: null, pmax: null, ponly: false, spread: true, frame: 'all', sel: null };
   const KEY = 'dc-score-' + CFG.region;
 
   // ---------- params (remembered in this browser only) ----------

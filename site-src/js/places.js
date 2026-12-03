@@ -39,13 +39,16 @@
   const isPreset = (p) => FACTORS.every((f) => (+S.w[f.id] || 0) === (p.w[f.id] || 0));
   const MAP_FACTORS = FACTORS.filter((f) => !f.areaOnly);   // what the Explore map can score
   const WHERE = [
-    { id: 'all', label: 'Spain & Portugal', f: () => true },
+    { id: 'all', label: 'Everywhere', f: () => true },
     { id: 'main', label: 'Mainland Spain', f: (a) => a.country === 'ES' && a.lat > 30 && !isBalearic(a) },
     { id: 'portugal', label: 'Portugal', f: (a) => a.country === 'PT' && a.lat > 34 },
     { id: 'canaries', label: 'Canary Islands', f: (a) => a.lat < 30 },
     { id: 'madeira', label: 'Madeira', f: (a) => a.lat > 30 && a.lat < 34 },
     { id: 'balearics', label: 'Balearics', f: (a) => isBalearic(a) },
+    { id: 'france', label: 'Mainland France', f: (a) => (a.country === 'FR' || a.country === 'MC') && !isCorsica(a) },
+    { id: 'corsica', label: 'Corsica', f: (a) => isCorsica(a) },
   ];
+  const isCorsica = (a) => a.country === 'FR' && a.lat > 41.3 && a.lat < 43.1 && a.lon > 8.4;
   const isBalearic = (a) => a.lat > 38.5 && a.lat < 40.3 && a.lon > 1.1;
   const DEFAULTS = { w: AGREED, flights: 'year_round', minClimbs: 3, quieter: true, pmin: null, pmax: null, where: 'all' };
   // storage keys keep their mock-up names, so favourites made in the private mock-up survive at its address
@@ -168,7 +171,7 @@
     if (!ap) return '';
     const { r } = ap;
     const row = (label, n, word, cls) => `<div class="rating"><b>${label}</b><span class="dots${cls ? ` ${cls}` : ''}" aria-label="${word}">${[1, 2, 3, 4, 5].map((i) => `<i class="${n != null && i <= n ? 'on' : ''}"></i>`).join('')}</span><span class="what">${word}</span></div>`;
-    const country = a.country === 'PT' ? 'Portugal' : 'Spain';
+    const country = { PT: 'Portugal', FR: 'France', AD: 'Andorra', MC: 'Monaco' }[a.country] || 'Spain';
     const facts = [
       r.views != null ? `${num(r.views)} Wikipedia views in the last 12 months, for the article on ${esc(r.item.replace(/^Freguesia de /, ''))}` : '',
       r.photographers != null ? (r.photographers ? `${num(r.photographers)} different ${r.photographers === 1 ? 'person has' : 'people have'} shared photos taken within 2 km of the centre on Wikimedia Commons` : 'No one has shared photos taken within 2 km of the centre on Wikimedia Commons') : '',
@@ -268,7 +271,7 @@
     app.innerHTML = `
       <section class="intro">
         <h1>Places worth a look</h1>
-        <p>Areas of Spain and Portugal for cycling holidays and a holiday home, best first. Each is judged on the climbs nearby, the winter weather,
+        <p>Areas of Spain, Portugal and France for cycling holidays and a holiday home, best first. Each is judged on the climbs nearby, the winter weather,
         flights from Edinburgh and Glasgow, quiet roads and walking. Choose your priorities, or open <b>Adjust</b> to fine-tune them.</p>
       </section>
       <div class="bar">
@@ -616,13 +619,15 @@
     app.querySelectorAll('[data-pick]').forEach((b) => b.onclick = () => { toggleCmp(b.dataset.pick); comparePage(); });
   }
 
-  // ---------- explore: every 5 km point in Spain and Portugal, coloured by how well it suits the current choices ----------
+  // ---------- explore: every 5 km point in Spain, Portugal and France, coloured by how well it suits the current choices ----------
   const FRAMES = [
-    { id: 'spain', label: 'Spain & Portugal', b: [[35.9, -9.6], [43.8, 4.4]] }, { id: 'malaga', label: 'Málaga & Granada', b: [[36.55, -5.4], [37.4, -3.1]] },
+    { id: 'all', label: 'Everywhere', b: [[35.9, -9.6], [51.1, 9.6]] }, { id: 'spain', label: 'Spain & Portugal', b: [[35.9, -9.6], [43.8, 4.4]] }, { id: 'malaga', label: 'Málaga & Granada', b: [[36.55, -5.4], [37.4, -3.1]] },
     { id: 'blanca', label: 'Costa Blanca', b: [[38.3, -0.75], [39.0, 0.3]] }, { id: 'girona', label: 'Girona', b: [[41.7, 2.3], [42.45, 3.3]] },
-    { id: 'pyrenees', label: 'Pyrenees', b: [[42.15, -1.6], [42.85, 2.2]] }, { id: 'mallorca', label: 'Mallorca', b: [[39.25, 2.3], [40.0, 3.5]] },
+    { id: 'pyrenees', label: 'Pyrenees', b: [[42.15, -1.8], [43.2, 2.9]] }, { id: 'mallorca', label: 'Mallorca', b: [[39.25, 2.3], [40.0, 3.5]] },
     { id: 'canaries', label: 'Canary Islands', b: [[27.6, -18.2], [29.3, -13.4]] }, { id: 'portugal', label: 'Portugal', b: [[36.9, -9.6], [42.2, -6.1]] },
-    { id: 'madeira', label: 'Madeira', b: [[32.6, -17.3], [33.15, -16.25]] },
+    { id: 'madeira', label: 'Madeira', b: [[32.6, -17.3], [33.15, -16.25]] }, { id: 'france', label: 'France', b: [[42.3, -4.8], [51.1, 8.3]] },
+    { id: 'alps', label: 'French Alps', b: [[44.0, 5.5], [46.4, 7.2]] }, { id: 'provence', label: 'Provence & Ventoux', b: [[43.5, 4.6], [44.5, 6.4]] },
+    { id: 'corsica', label: 'Corsica', b: [[41.3, 8.5], [43.05, 9.6]] },
   ];
   const BANDS = ['Limited', 'Fair', 'Good', 'Very good', 'Excellent'];
   const CUTS = [0.2, 0.5, 0.8, 0.95];   // share of qualifying points below each band: the top 5% are Excellent
@@ -665,7 +670,7 @@
     const pre = PRESETS.find(isPreset);
     app.innerHTML = `
       <section class="xhead">
-        <div><h1>Explore the map</h1><p class="muted">Every spot in Spain and Portugal, coloured by how well it suits your choices. Wander, zoom in, tap anywhere.</p></div>
+        <div><h1>Explore the map</h1><p class="muted">Every spot in Spain, Portugal and France, coloured by how well it suits your choices. Wander, zoom in, tap anywhere.</p></div>
         <div class="bar">
           <span class="bar-lab">Priorities</span>
           <div class="chips" role="group" aria-label="Priorities">
@@ -677,7 +682,7 @@
       </section>
       ${adjustOpen ? `<aside class="adjust drawer" aria-label="Adjust the colours">${adjustHtml(true)}</aside>` : ''}
       <div class="xwrap">
-        <div id="xmap" role="region" aria-label="Map of Spain and Portugal coloured by suitability"></div>
+        <div id="xmap" role="region" aria-label="Map of Spain, Portugal and France coloured by suitability"></div>
         <div class="legend" id="legend"></div>
         <div class="xinfo" id="xinfo" hidden></div>
         <div class="xloading" id="xloading">Colouring in the map…</div>
@@ -810,7 +815,7 @@
   function aboutPage() {
     app.innerHTML = `<section class="prose">
       <h1>About this site</h1>
-      <p>It helps us find areas of Spain and Portugal that suit our cycling holidays, and perhaps a holiday home. Every place is judged the same way, from open data, so the list is a fair starting point for a closer look, not a verdict.</p>
+      <p>It helps us find areas of Spain, Portugal and France that suit our cycling holidays, and perhaps a holiday home. Every place is judged the same way, from open data, so the list is a fair starting point for a closer look, not a verdict.</p>
       <h2>How places are judged</h2>
       <ul>
         <li><b>Climbing:</b> climbs of 300 m or more whose foot is within 26 km by road.</li>
@@ -820,7 +825,7 @@
         <li><b>Eating out</b> (shown, not scored): restaurants, cafés and bars from OpenStreetMap, grouped into clusters, each counted within about a 10-minute walk (${num(D.meta.eating.walk_m)} m in a straight line). Distances are in a straight line. Villages are often under-mapped, so small numbers mean “at least”.</li>
         <li><b>Quieter surroundings:</b> places in or beside big towns and resort strips move down a little.</li>
       </ul>
-      <p>The list holds the best ${A.length} areas, at least 15 km apart, under the agreed balance or counting summer-only flights, plus the best of the islands and of mainland Portugal. <a href="#/explore">Explore the map</a> shows every point we scored, every 5 km across both countries.</p>
+      <p>The list holds the best ${A.length} areas, at least 15 km apart, under the agreed balance or counting summer-only flights, plus the best of the islands, of mainland Portugal and of France. <a href="#/explore">Explore the map</a> shows every point we scored, every 5 km across all three countries (and Andorra and Monaco).</p>
       <h2>More detail</h2>
       <ul>
         <li><a href="${CFG.root}score/bases/">Detailed scores</a>: every scored point, the full method and every control, for checking how a score is made.</li>

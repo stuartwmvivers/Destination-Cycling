@@ -58,6 +58,39 @@ The model's weather has been checked against stations only in Spain (Meteocat, A
 
 This doesn't change the climate method or HANDOVER 4.4's reference values; it measures how far the model is off.
 
+**Results (3 Dec 2026, `pipeline/meteofrance_check.py`).** Licence confirmed: Licence Ouverte 2.0 on data.gouv.fr. For each of 21 places, the nearest station within 25 km with at least 85% of days for 2017–2025 is used, preferring stations that also record gusts (all 21 have gusts). The model is the score's own weather point nearest the station, with its high moved to the station's height at 6.5 °C/km. Figures are yearly, over the days both have. The summary is in `data/processed/station_checks/meteofrance.json`.
+
+| Place | Station | km | Station m | Model m | High: st − model | Wet days st/model | Rideable st/model | Oct–May rideable st/model |
+|---|---|---|---|---|---|---|---|---|
+| Bédoin (Ventoux) | Carpentras | 11 | 98 | 690 | +1.0 | 64/106 | 213/133 | 125/83 |
+| Le Bourg-d'Oisans | Alpe-d'Huez | 6 | 1860 | 1620 | +2.0 | 109/164 | 109/67 | 34/16 |
+| Luz-Saint-Sauveur | Adast | 12 | 446 | 1200 | +1.3 | 115/206 | 201/131 | 116/81 |
+| Annecy | Meythet | 4 | 455 | 741 | +1.3 | 117/135 | 180/160 | 95/80 |
+| Céret | Vivès | 6 | 261 | 39 | +1.6 | 64/69 | **170/194** | **103/114** |
+| Vence | Châteauneuf-Grasse | 10 | 379 | 769 | +1.0 | 66/112 | 257/211 | 152/127 |
+| Millau | Millau | 5 | 712 | 788 | +0.6 | 89/129 | **132/163** | **67/80** |
+| Corte | Corte | 4 | 350 | 655 | +1.7 | 75/117 | 254/215 | 154/126 |
+| Ajaccio | Ajaccio | 4 | 5 | 241 | +0.8 | 66/118 | 281/236 | 174/140 |
+| Bagnères-de-Luchon | Luchon | 1 | 618 | 1895 | +1.1 | 114/180 | 205/144 | 124/88 |
+| Briançon | Villar-St-Pancrace | 2 | 1310 | 1439 | +2.4 | 81/133 | 165/123 | 89/53 |
+| Nice | Nice-Rimiez | 4 | 238 | 269 | +1.0 | 62/85 | 266/238 | 163/146 |
+| Aix-en-Provence | Aix-en-Provence | 2 | 173 | 229 | +1.4 | 59/81 | 243/208 | 146/122 |
+| Chambéry (Savoie) | Chambéry-Aix | 9 | 235 | 500 | +0.6 | 115/143 | 183/172 | 96/93 |
+| Bugey (Ain) | Belley | 7 | 330 | 364 | +0.2 | 116/138 | 185/174 | 96/92 |
+| Pau | Pau-Uzein | 11 | 183 | 218 | +1.2 | 127/168 | 205/173 | 123/104 |
+| Clermont-Ferrand | Clermont-Fd | 5 | 331 | 725 | +1.2 | 87/154 | 179/140 | 95/75 |
+| Foix (Ariège) | Cos | 4 | 519 | 464 | +0.5 | 126/145 | 204/181 | 118/103 |
+| Die (Drôme) | St-Roman-Diois | 8 | 545 | 1153 | +1.9 | 93/116 | 186/171 | 104/94 |
+| Digne-les-Bains | Digne-les-Bains | 5 | 554 | 1176 | +1.6 | 77/106 | 245/207 | 147/120 |
+| Draguignan (Var) | Seillans | 14 | 278 | 73 | +1.5 | 67/82 | 232/215 | 140/126 |
+
+What it shows:
+1. **The same pattern as Spain (HANDOVER 5.4).** The model is too cool by day everywhere (+0.2 to +2.4 °C after the height correction) and overcounts wet days everywhere, by 7% at Céret to 80% at Luz. So at 19 of 21 places there are more real rideable days than modelled, typically 10–20% more in the lowlands and 40–100% more in the high mountains (Bourg-d'Oisans, Briançon, Luz, Luchon, Bédoin). **The score's weather is pessimistic in France as in Spain, and most so in the Alps and Pyrenees,** so mountain bases are, if anything, under-rated on weather. Rankings within a region probably hold; between the mountains and the coast the gap is narrower in reality than in the score.
+2. **Wind cuts both ways.** At Céret (the Tramontane) and Millau (an exposed station on the plateau above the town), the stations record gusts of 50 km/h or more on 156 and 166 days a year, against 114 and 70 in the model, so the model counts *more* rideable days than the stations. At Bédoin it is the other way round: the model point sits 600 m up the Ventoux slopes and records twice the station's windy days. Gusts depend on exposure far more than temperature or rain do, and the model's gusts aren't adjusted for height, so the wind part of a rideable day is the least reliable piece for any one base. Station gusts are also instantaneous, while the model's are an hourly maximum.
+3. Several pairs compare a valley station with a model point hundreds of metres higher (Luchon 618 m against 1,895 m, Luz 446 m against 1,200 m). The temperature is corrected for height, but rain and wind aren't, which adds to the wet-day gap there. This is how the score treats every base, so it is the right comparison for the score, but not a pure test of the model.
+
+As for Spain (owner's decision, 20–21 Oct 2026, "option 3"), nothing is corrected: these figures measure the bias and nothing more. A per-region correction would need to be labelled and switchable (HANDOVER 5.4).
+
 ## 4. Prices (private unless the owner decides otherwise)
 
 DVF lists every sale with its price and floor area, so a median €/m² per commune (or per group of small communes) can be worked out for the whole country automatically, with no manual lookups. It's open data, so unlike the notaries' figures it *could* be published. The default is to keep it private like Spain's and Portugal's (owner's decision on 29 Oct 2026 for Portugal).
@@ -114,6 +147,15 @@ Adding France shifts every existing score slightly, because components are scale
 Still short under both: the Izoard, Iseran, Mont Cenis, Loze and Vars, which mostly have real dips (ski resorts, Val d'Isère) or continue past the col. These follow the agreed rule.
 
 The 20% limit is the conservative choice: paved roads very rarely fall more than 20% for long, so real descents are almost never touched. 15% recovers a little more, but it would also flatten genuine short steep ramps, for example in the Basque Country and Asturias. **The owner adopted the 20% fill as the method on 30 Nov 2026** (HANDOVER 9.4; `FILL_GRADE` in `find_climbs.py`; `--fill 0` reproduces the old climbs). Rerun the same evening: 7,167 climbs; 16,124 of 42,007 bases pass the gate (16,115 without the fill; 55 bases gained the gate and 46 lost it, all near the threshold). Every test place in `gate.py --places` comes out as before (Deltebre is still the known exception), and `validate_climbs.py` is unchanged apart from Sa Calobra (625 → 690 m). Three new 25 km weather cells were added (1,063 points); the running download picks them up. Its effect on the score can only be measured once the weather download has finished; the before/after comparison of Spain and Portugal would include it.
+
+**Full score with France (3 Dec 2026).** The weather download finished on 2 Dec. Rerun order: `weather_score.py`, `score_export.py`, then `municipalities.py` (it reads the exported score file, so it must come after the export), then the private `price_join.py`.
+
+- 20,882 bases with a near climb, 16,124 of them passing the gate; weather from all 1,063 points.
+- **Known places:** all 14 French ones as expected (validation table printed by `score_export.py`). Among the 16,124 gate-passing bases: Annecy ranks 2,124th, Céret 1,165th, Bédoin 3,884th, Vence 4,496th, Bourg-d'Oisans 5,850th, and Luz-Saint-Sauveur, Luchon and Briançon 8,900th–11,500th. The high mountain bases score full marks for climbing but almost nothing for weather: it is measured at the climbs' height and weighted to October–May, when the cols are cold or snowbound. Airport access also holds most of France back, as only Paris, Geneva and Basel have year-round flights from Edinburgh or Glasgow.
+- **Spain and Portugal against the scores before France** (the committed file of 1 Nov, so the hairpin fill and the climb-search fix are included too, and can't be separated): Spearman 0.995 over the 9,077 bases that pass the gate in both; median change +1.2 points (more than 1 point for 5,891 bases, more than 3 for 322). Weather +0.10 at the median and flat roads −0.06, because France's cooler and flatter bases now set the percentile scale; gravel +0.05, quiet roads and walking −0.02 to −0.04. 54 bases lost the gate and 55 gained it. 37 of the top 50 in Spain and Portugal (one per 15 km) stay; the rest swap with near ties (Cómpeta 16th → just outside, Frigiliana in).
+- **France in the ranking:** 34 French areas in the overall top 200 (one per 15 km), led by the Savoie and Haute-Savoie between Chambéry, Annecy and the Bugey (Saint-Sulpice 44th, Saint-Jean-de-Chevelu 45th, Massingy 51st), close to Geneva's year-round flights.
+
+**Places (3 Dec 2026, `make_data.py`).** 129 areas: 84 in Spain, 20 in Portugal, 25 in France (5 of them in Corsica). Settings: the best 100 by the default ranking and 100 counting summer flights (was 80), 8 per island group, 5 for Corsica (it has no direct flights at all), 16 for mainland Portugal, and enough of France's best to reach 25 (owner, DC-45/46). Two changes keep the list stable across reruns: an area already listed is kept over a neighbour within 15 km that beats it by less than a point (`STICKY`), and an area keeps its id when the base numbers shift, so favourites, links, photos and the appeal and facility figures stay with the right place (`data/processed/site_area_ids.json` records every id issued, so none is reused). Of the previous 100 areas, 93 stay; 7 drop out (Real, near Mogán, Cinfães, Marratxí, Costitx, s'Arenal de Llucmajor, s'Arracó) and 36 are new. The French 25 are mostly the Savoie, Isère and Haute-Savoie lowlands near Geneva and Lyon, plus Provence (Venasque, Bonnieux), the Riviera hills (Peille, Le Rouret), Roussillon (Saint-Génis-des-Fontaines) and Corsica. None is in the high Alps or Pyrenees, for the reasons above. Photos and descriptions for the 37 new entries are in `config/place_info.json` (photos picked from Commons file names and descriptions, not viewed one by one). France has no holiday-let figures yet.
 
 ## 6. Decisions for the owner
 

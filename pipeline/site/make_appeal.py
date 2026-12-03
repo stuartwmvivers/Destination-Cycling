@@ -84,6 +84,18 @@ def find_item(name, lat, lon, within=8):
                         'label': next((lab[l]['value'] for l in ('en', 'es', 'pt', 'ca') if l in lab), part)}
     return best
 
+# the name search picks the wrong item for these (Peillon for Peille, the old diocese for Sagone): area name|municipality -> item
+OVERRIDE = {'Peille|Peille': 'Q866754', 'Sagone|Vico': 'Q2211882'}
+
+def item(qid):
+    """An item by id, in find_item's form."""
+    e = api('https://www.wikidata.org/w/api.php', {'action': 'wbgetentities', 'ids': qid, 'props': 'claims|sitelinks|labels', 'languages': 'en|es|pt|ca|fr', 'format': 'json'})['entities'][qid]
+    co = e.get('claims', {}).get('P625', [{}])[0].get('mainsnak', {}).get('datavalue', {}).get('value')
+    if not co: return None
+    lab = e.get('labels', {})
+    return {'qid': qid, 'lat': co['latitude'], 'lon': co['longitude'], 'sitelinks': e.get('sitelinks', {}),
+            'label': next((lab[l]['value'] for l in ('en', 'fr', 'es', 'pt', 'ca') if l in lab), qid)}
+
 def views(sitelinks):
     total = 0
     for lang in LANGS:
@@ -167,7 +179,9 @@ def main():
     for a in areas:
         if a['id'] in out: continue
         has_wiki = lambda i: i and any(k[:-4] in LANGS for k in i['sitelinks'] if k.endswith('wiki'))
-        it = find_item(a['name'], a['lat'], a['lon'])
+        q = OVERRIDE.get(f"{a['name']}|{a['muni']}")
+        it = item(q) if q else None
+        it = it or find_item(a['name'], a['lat'], a['lon'])
         if not has_wiki(it) and a['name'].startswith('near '):   # 'near Mogán': the named town may be further off
             it = find_item(a['name'], a['lat'], a['lon'], 20) or it
         if not has_wiki(it) and a['muni'] != a['name']:   # e.g. a town hall item with no article: use the municipality's
@@ -183,7 +197,7 @@ def main():
                 row.update(lets_unit='municipality', lets_name=a['muni'], lets=n, let_beds=beds, residents=pop.get(code))
             else:
                 print(f"  no INE code for {a['muni']}", file=sys.stderr)
-        elif a['lon'] > -10:   # mainland Portugal: RNAL does not cover Madeira or the Azores
+        elif a['country'] == 'PT' and a['lon'] > -10:   # mainland Portugal: RNAL does not cover Madeira or the Azores
             p = al_parish_at(it['lat'] if it else a['lat'], it['lon'] if it else a['lon'])
             if p:
                 n, beds = al_stats(f"DTMNFR='{p[0]}'")

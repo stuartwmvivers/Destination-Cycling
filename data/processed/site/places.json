@@ -3294,75 +3294,6 @@
    "qid": "Q1754150",
    "checked": "2026-11-30"
   },
-  "a6474": {
-   "photos": [
-    {
-     "img": "img/Q1008953-0.jpg",
-     "thumb": "img/Q1008953-0-t.jpg",
-     "w": 1280,
-     "h": 959,
-     "credit": {
-      "artist": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-      "licence": "CC BY 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Castelo_de_Paiva.jpg"
-     }
-    },
-    {
-     "img": "img/Q1008953-1.jpg",
-     "thumb": "img/Q1008953-1-t.jpg",
-     "w": 1280,
-     "h": 922,
-     "credit": {
-      "artist": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-      "licence": "CC BY-SA 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Castelo_de_Paiva_-_Portugal_(292958486).jpg"
-     }
-    },
-    {
-     "img": "img/Q1008953-2.jpg",
-     "thumb": "img/Q1008953-2-t.jpg",
-     "w": 1280,
-     "h": 960,
-     "credit": {
-      "artist": "shura301",
-      "licence": "CC BY 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Paiva_-_panoramio_(12).jpg"
-     }
-    },
-    {
-     "img": "img/Q1008953-3.jpg",
-     "thumb": "img/Q1008953-3-t.jpg",
-     "w": 960,
-     "h": 1280,
-     "credit": {
-      "artist": "shura301",
-      "licence": "CC BY 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Paiva_-_panoramio_(13).jpg"
-     }
-    },
-    {
-     "img": "img/Q1008953-4.jpg",
-     "thumb": "img/Q1008953-4-t.jpg",
-     "w": 1280,
-     "h": 998,
-     "credit": {
-      "artist": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-      "licence": "CC BY-SA 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Castelo_de_Paiva_-_Portugal_(98049793).jpg"
-     }
-    }
-   ],
-   "place": "A rural parish of about 1,200 people, 5 km from the small town of Castelo de Paiva, in the hills on the south bank of the Douro east of Porto. Its highest point is Monte de Santo Adrião, and the river Paiva runs through wooded valleys close by.",
-   "living": "Very rural, with few services in the parish itself; Castelo de Paiva has shops and services, and Porto is about 45 minutes away. Northern Portugal is green because it's wet from autumn to spring.",
-   "wiki": "https://pt.wikipedia.org/wiki/Real_%28Castelo_de_Paiva%29",
-   "qid": "Q1008953",
-   "checked": "2026-11-30"
-  },
   "a1245": {
    "photos": [
     {
@@ -4902,75 +4833,6 @@
    "qid": "Q1021975",
    "checked": "2026-11-30"
   },
-  "a12505": {
-   "photos": [
-    {
-     "img": "img/Q651257-0.jpg",
-     "thumb": "img/Q651257-0-t.jpg",
-     "w": 1280,
-     "h": 583,
-     "credit": {
-      "artist": "Bård Ove Myhr",
-      "licence": "CC BY 2.5",
-      "licence_url": "https://creativecommons.org/licenses/by/2.5",
-      "page": "https://commons.wikimedia.org/wiki/File:Arguineguin_Playa1.jpg"
-     }
-    },
-    {
-     "img": "img/Q651257-1.jpg",
-     "thumb": "img/Q651257-1-t.jpg",
-     "w": 1280,
-     "h": 427,
-     "credit": {
-      "artist": "Bengt Nyman from Vaxholm, Sweden",
-      "licence": "CC BY 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Arguineguin_NZ7_0450_(49434522737).jpg"
-     }
-    },
-    {
-     "img": "img/Q651257-2.jpg",
-     "thumb": "img/Q651257-2-t.jpg",
-     "w": 1204,
-     "h": 800,
-     "credit": {
-      "artist": "Mike Stiberg",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Arguineguin.jpg"
-     }
-    },
-    {
-     "img": "img/Q651257-3.jpg",
-     "thumb": "img/Q651257-3-t.jpg",
-     "w": 1280,
-     "h": 960,
-     "credit": {
-      "artist": "Handelsgeselschaft",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Plantation_d%27aloe_vera,_Grande_Canarie.jpg"
-     }
-    },
-    {
-     "img": "img/Q651257-4.jpg",
-     "thumb": "img/Q651257-4-t.jpg",
-     "w": 1280,
-     "h": 639,
-     "credit": {
-      "artist": "Victor R. Ruiz from Arinaga, Canary Islands, Spain",
-      "licence": "CC BY-SA 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_Ruinas_del_yacimiento_prehisp%C3%A1nico_El_Llanillo_-_rvr_(2).jpg"
-     }
-    }
-   ],
-   "place": "Arguineguín is an old fishing village on the dry south coast of Gran Canaria, in Mogán, now grown into one of the larger towns on this coast, with a beach, a fishing port and fish restaurants. Its Tuesday market is the biggest on the island. Behind it rise bare, sun-baked ravines, and the bigger resorts of Puerto Rico and Maspalomas are on either side.",
-   "living": "A town with locals as well as visitors, less touristy than Maspalomas or Playa del Inglés. Sunny and dry almost all year.",
-   "wiki": "https://en.wikipedia.org/wiki/Arguinegu%C3%ADn",
-   "qid": "Q651257",
-   "checked": "2026-11-30"
-  },
   "a12508": {
    "photos": [
     {
@@ -5580,75 +5442,6 @@
    "qid": "Q1116829",
    "checked": "2026-11-30"
   },
-  "a6560": {
-   "photos": [
-    {
-     "img": "img/Q861464-0.jpg",
-     "thumb": "img/Q861464-0-t.jpg",
-     "w": 1280,
-     "h": 853,
-     "credit": {
-      "artist": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-      "licence": "CC BY-SA 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Arredores_de_Marcelim_-_Portugal_(52304579985).jpg"
-     }
-    },
-    {
-     "img": "img/Q861464-1.jpg",
-     "thumb": "img/Q861464-1-t.jpg",
-     "w": 1280,
-     "h": 565,
-     "credit": {
-      "artist": "JMFernandesB",
-      "licence": "Public domain",
-      "licence_url": null,
-      "page": "https://commons.wikimedia.org/wiki/File:Bustelo_da_Lage.jpg"
-     }
-    },
-    {
-     "img": "img/Q861464-2.jpg",
-     "thumb": "img/Q861464-2-t.jpg",
-     "w": 1280,
-     "h": 848,
-     "credit": {
-      "artist": "Pedro from Maia (Porto), Portugal",
-      "licence": "CC BY 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Cinf%C3%A3es_DSC_0029_(36453875744).jpg"
-     }
-    },
-    {
-     "img": "img/Q861464-3.jpg",
-     "thumb": "img/Q861464-3-t.jpg",
-     "w": 1280,
-     "h": 848,
-     "credit": {
-      "artist": "Pedro from Maia (Porto), Portugal",
-      "licence": "CC BY 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Caminho_do_Prado_IV_(36942362026).jpg"
-     }
-    },
-    {
-     "img": "img/Q861464-4.jpg",
-     "thumb": "img/Q861464-4-t.jpg",
-     "w": 1280,
-     "h": 960,
-     "credit": {
-      "artist": "cipriwarrior",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:4690_Cinf%C3%A3es,_Portugal_-_panoramio_-_cipriwarrior_(1).jpg"
-     }
-    }
-   ],
-   "place": "A small town of about 3,100 people, centre of a large rural municipality of about 17,500 on the south bank of the Douro, below the Serra de Montemuro. The country is rugged: terraced hillsides, stone villages, old paved mule tracks through the woods and moorland on the tops. It has Romanesque churches, such as São Cristóvão de Nogueira, and towers linked to the Knights Templar.",
-   "living": "Very rural, with the town's shops and services at the centre. Green and wet from autumn to spring; the Montemuro uplands get cold in winter.",
-   "wiki": "https://en.wikipedia.org/wiki/Cinf%C3%A3es",
-   "qid": "Q861464",
-   "checked": "2026-11-30"
-  },
   "a6820": {
    "photos": [
     {
@@ -6132,75 +5925,6 @@
    "qid": "Q1088866",
    "checked": "2026-11-30"
   },
-  "a3697": {
-   "photos": [
-    {
-     "img": "img/Q950940-0.jpg",
-     "thumb": "img/Q950940-0-t.jpg",
-     "w": 1280,
-     "h": 723,
-     "credit": {
-      "artist": "Unknown",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "page": "https://commons.wikimedia.org/wiki/File:Marratxinet2.JPG"
-     }
-    },
-    {
-     "img": "img/Q950940-1.jpg",
-     "thumb": "img/Q950940-1-t.jpg",
-     "w": 1280,
-     "h": 960,
-     "credit": {
-      "artist": "Unknown",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "page": "https://commons.wikimedia.org/wiki/File:Marratxinet_vist_des_de_Sa_Cabaneta.JPG"
-     }
-    },
-    {
-     "img": "img/Q950940-2.jpg",
-     "thumb": "img/Q950940-2-t.jpg",
-     "w": 1280,
-     "h": 877,
-     "credit": {
-      "artist": "No machine-readable author provided. Chixoy assumed (based on copyright claims).",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "page": "https://commons.wikimedia.org/wiki/File:Sant_Mar%C3%A7al_venguent_de_Marratxinet.JPG"
-     }
-    },
-    {
-     "img": "img/Q950940-3.jpg",
-     "thumb": "img/Q950940-3-t.jpg",
-     "w": 1280,
-     "h": 853,
-     "credit": {
-      "artist": "Chixoy",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Marratxinet3.JPG"
-     }
-    },
-    {
-     "img": "img/Q950940-4.jpg",
-     "thumb": "img/Q950940-4-t.jpg",
-     "w": 1280,
-     "h": 960,
-     "credit": {
-      "artist": "Chixoy",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Pas_peatonal_per_sota_Ma-13.jpg"
-     }
-    }
-   ],
-   "place": "A municipality of about 40,000 people just north-east of Palma, on the edge of the Raiguer, with no single centre: it's a string of villages and residential estates, such as Pont d'Inca, Pla de na Tesa, Pòrtol and Sa Cabaneta, among fields, almond groves and low wooded hills, with the Serra de Tramuntana to the north. Pòrtol and Sa Cabaneta are known for their pottery.",
-   "living": "Effectively Palma's suburbs, lived in all year, with trains on the Mallorca line into the city.",
-   "wiki": "https://en.wikipedia.org/wiki/Marratx%C3%AD",
-   "qid": "Q950940",
-   "checked": "2026-11-30"
-  },
   "a3537": {
    "photos": [
     {
@@ -6339,144 +6063,6 @@
    "qid": "Q223437",
    "checked": "2026-11-30"
   },
-  "a3788": {
-   "photos": [
-    {
-     "img": "img/Q851224-0.jpg",
-     "thumb": "img/Q851224-0-t.jpg",
-     "w": 1280,
-     "h": 853,
-     "credit": {
-      "artist": "Cristian Bortes",
-      "licence": "CC BY 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Costitx,_Mallorca_-_vista_a%C3%A8ria_(2013).jpg"
-     }
-    },
-    {
-     "img": "img/Q851224-1.jpg",
-     "thumb": "img/Q851224-1-t.jpg",
-     "w": 1280,
-     "h": 869,
-     "credit": {
-      "artist": "Araceli Merino",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Costitx.jpg"
-     }
-    },
-    {
-     "img": "img/Q851224-2.jpg",
-     "thumb": "img/Q851224-2-t.jpg",
-     "w": 1280,
-     "h": 951,
-     "credit": {
-      "artist": "Malopez 21",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Costitx,_carrer_Major.jpg"
-     }
-    },
-    {
-     "img": "img/Q851224-3.jpg",
-     "thumb": "img/Q851224-3-t.jpg",
-     "w": 1280,
-     "h": 961,
-     "credit": {
-      "artist": "Olaf Tausch",
-      "licence": "CC BY 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Santuari_de_Son_Corr%C3%B3_04.jpg"
-     }
-    },
-    {
-     "img": "img/Q851224-4.jpg",
-     "thumb": "img/Q851224-4-t.jpg",
-     "w": 1280,
-     "h": 639,
-     "credit": {
-      "artist": "Vicenç Salvador Torres Guerola",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Casa_de_camp_a_Costitx.jpg"
-     }
-    }
-   ],
-   "place": "A small village of about 1,600 people in the centre of Mallorca, on the Pla, the island's farming plain of almonds, cereals and stone walls. Near it is Son Corró, a Talayotic sanctuary where the famous bronze bulls' heads of Costitx were found, and just to the south is the Mallorca Astronomical Observatory.",
-   "living": "Quiet and rural, with Inca about 15 minutes away and Palma about half an hour.",
-   "wiki": "https://en.wikipedia.org/wiki/Costitx",
-   "qid": "Q851224",
-   "checked": "2026-11-30"
-  },
-  "a3469": {
-   "photos": [
-    {
-     "img": "img/Q355580-0.jpg",
-     "thumb": "img/Q355580-0-t.jpg",
-     "w": 1280,
-     "h": 960,
-     "credit": {
-      "artist": "Foto Fitti",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Les_Meravelles,_Palma,_Illes_Balears,_Spain_-_panoramio_(649).jpg"
-     }
-    },
-    {
-     "img": "img/Q355580-1.jpg",
-     "thumb": "img/Q355580-1-t.jpg",
-     "w": 1280,
-     "h": 961,
-     "credit": {
-      "artist": "Olaf Tausch",
-      "licence": "CC BY 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:S%E2%80%99Arenal_Luftbild_02.JPG"
-     }
-    },
-    {
-     "img": "img/Q355580-2.jpg",
-     "thumb": "img/Q355580-2-t.jpg",
-     "w": 1280,
-     "h": 853,
-     "credit": {
-      "artist": "Rolf Heinrich, Köln",
-      "licence": "CC BY 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Platja_de_Palma_2013-09-19.JPG"
-     }
-    },
-    {
-     "img": "img/Q355580-3.jpg",
-     "thumb": "img/Q355580-3-t.jpg",
-     "w": 1280,
-     "h": 960,
-     "credit": {
-      "artist": "Renee20lr",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "page": "https://commons.wikimedia.org/wiki/File:El_Arenal-i_s%C3%A9t%C3%A1ny,_Mallorca.jpg"
-     }
-    },
-    {
-     "img": "img/Q355580-4.jpg",
-     "thumb": "img/Q355580-4-t.jpg",
-     "w": 1280,
-     "h": 960,
-     "credit": {
-      "artist": "LANOEL",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Mallorca_-_Panorama_de_la_Bah%C3%ADa_de_Palma_visto_desde_El_Arenal_-_panoramio.jpg"
-     }
-    }
-   ],
-   "place": "A seaside resort of about 10,000 people at the eastern end of the Bay of Palma, split between Llucmajor and Palma, at the end of Playa de Palma, a beach about 4 km long. It began as a fishermen's and quarrymen's village and grew after the railway arrived in the 1910s; today it's a busy holiday town of hotels and apartments along the beach promenade.",
-   "living": "Very busy in summer and much quieter in winter, though many people live here all year. Palma airport is very close and the city about 15 km away.",
-   "wiki": "https://ca.wikipedia.org/wiki/L%27Arenal",
-   "qid": "Q355580",
-   "checked": "2026-11-30"
-  },
   "a3781": {
    "photos": [
     {
@@ -6546,6 +6132,2094 @@
    "qid": "Q616408",
    "checked": "2026-11-30"
   },
+  "a17203": {
+   "photos": [
+    {
+     "img": "img/Q261357-0.jpg",
+     "thumb": "img/Q261357-0-t.jpg",
+     "w": 1280,
+     "h": 954,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Saint-Sulpice_depuis_Saint-Cassin_(2015).JPG"
+     }
+    },
+    {
+     "img": "img/Q261357-1.jpg",
+     "thumb": "img/Q261357-1-t.jpg",
+     "w": 1280,
+     "h": 956,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chamb%C3%A9ry_depuis_col_de_l%27%C3%89pine.JPG"
+     }
+    },
+    {
+     "img": "img/Q261357-2.jpg",
+     "thumb": "img/Q261357-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Florian Pépellin (Floflo)",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Route_du_col_de_l%27%C3%89pine.JPG"
+     }
+    },
+    {
+     "img": "img/Q261357-3.jpg",
+     "thumb": "img/Q261357-3-t.jpg",
+     "w": 1280,
+     "h": 344,
+     "credit": {
+      "artist": "kaashoek",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_from_%E2%80%98col_de_l%27%C3%89pine%E2%80%99_-_panoramio.jpg"
+     }
+    },
+    {
+     "img": "img/Q261357-4.jpg",
+     "thumb": "img/Q261357-4-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Florian Pépellin (Floflo)",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pointe_de_la_Galoppaz_depuis_%C3%89pine.JPG"
+     }
+    }
+   ],
+   "place": "A village of about 820 people on the eastern slopes of the Chaîne de l'Épine, a few kilometres west of Chambéry, below the road over the Col de l'Épine. The Lac du Bourget and Aix-les-Bains lie just to the north, and the Chartreuse and Bauges massifs are in sight across the valley.",
+   "living": "A quiet village lived in all year, with the shops and services of Chambéry about 15 minutes away.",
+   "wiki": "https://en.wikipedia.org/wiki/Saint-Sulpice%2C_Savoie",
+   "qid": "Q261357",
+   "checked": "2026-12-03"
+  },
+  "a17446": {
+   "photos": [
+    {
+     "img": "img/Q544258-0.jpg",
+     "thumb": "img/Q544258-0-t.jpg",
+     "w": 1280,
+     "h": 929,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Saint-Jean-de-Chevelu_et_lacs_depuis_le_Mont_du_Chat_(avril_2018).JPG"
+     }
+    },
+    {
+     "img": "img/Q544258-1.jpg",
+     "thumb": "img/Q544258-1-t.jpg",
+     "w": 1280,
+     "h": 640,
+     "credit": {
+      "artist": "Whatismoss",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Saint-Jean-de-Chevelu_depuis_le_Belv%C3%A9d%C3%A8re_des_Maisons_Fortes.jpg"
+     }
+    },
+    {
+     "img": "img/Q544258-2.jpg",
+     "thumb": "img/Q544258-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Saint-Jean-de-Chevelu_(chef-lieu_et_lacs).JPG"
+     }
+    },
+    {
+     "img": "img/Q544258-3.jpg",
+     "thumb": "img/Q544258-3-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Col_du_Chat_-_Route.JPG"
+     }
+    },
+    {
+     "img": "img/Q544258-4.jpg",
+     "thumb": "img/Q544258-4-t.jpg",
+     "w": 1280,
+     "h": 952,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lacet_de_la_RD_914_descendant_du_col_du_Chat_(juillet_2021).JPG"
+     }
+    }
+   ],
+   "place": "A village of about 830 people at the western foot of the Mont du Chat, beside two small lakes, in the farmland between Yenne and the Lac du Bourget. The road over the Col du Chat starts nearby, and the Mont du Chat itself, a Tour de France climb, rises above, with Aix-les-Bains on the far side.",
+   "living": "Farming country with a few small villages; Yenne has the nearest everyday shops, and Chambéry and Aix-les-Bains are about half an hour away.",
+   "wiki": "https://en.wikipedia.org/wiki/Saint-Jean-de-Chevelu",
+   "qid": "Q544258",
+   "checked": "2026-12-03"
+  },
+  "a17678": {
+   "photos": [
+    {
+     "img": "img/Q844636-0.jpg",
+     "thumb": "img/Q844636-0-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Massingy_(50873064288).jpg"
+     }
+    },
+    {
+     "img": "img/Q844636-1.jpg",
+     "thumb": "img/Q844636-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Col_du_Sapenay_@_Massingy_(50874200181).jpg"
+     }
+    },
+    {
+     "img": "img/Q844636-2.jpg",
+     "thumb": "img/Q844636-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Pierre_@_Massingy_(50874217841).jpg"
+     }
+    },
+    {
+     "img": "img/Q844636-3.jpg",
+     "thumb": "img/Q844636-3-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Belv%C3%A9d%C3%A8re_@_Ligny_@_Massingy_(50873761146).jpg"
+     }
+    },
+    {
+     "img": "img/Q844636-4.jpg",
+     "thumb": "img/Q844636-4-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Pascal du 74",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Charansonnay.jpg"
+     }
+    }
+   ],
+   "place": "A village of about 850 people in the rolling farmland of the Albanais, between Rumilly and the northern end of the Lac du Bourget, below the Col du Sapenay. Annecy and Aix-les-Bains are each about 20 km away.",
+   "living": "A small farming village; Rumilly, a few kilometres away, has the shops and services.",
+   "wiki": "https://en.wikipedia.org/wiki/Massingy%2C_Haute-Savoie",
+   "qid": "Q844636",
+   "checked": "2026-12-03"
+  },
+  "a6578": {
+   "photos": [
+    {
+     "img": "img/Q64700-0.jpg",
+     "thumb": "img/Q64700-0-t.jpg",
+     "w": 1280,
+     "h": 800,
+     "credit": {
+      "artist": "subub",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Douro_Valley_P3050043_(32690408594).jpg"
+     }
+    },
+    {
+     "img": "img/Q64700-1.jpg",
+     "thumb": "img/Q64700-1-t.jpg",
+     "w": 1280,
+     "h": 851,
+     "credit": {
+      "artist": "Gerry Labrijn from London, UK",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rio_Douro_em_Portugal_DSC01033_(15687599756).jpg"
+     }
+    },
+    {
+     "img": "img/Q64700-2.jpg",
+     "thumb": "img/Q64700-2-t.jpg",
+     "w": 1280,
+     "h": 848,
+     "credit": {
+      "artist": "Pedro from Maia (Porto), Portugal",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Igreja_de_Santa_Maria_Maior_de_Tarouquela_I_(36411616644).jpg"
+     }
+    }
+   ],
+   "place": "A rural parish of about 1,160 people in the municipality of Cinfães, on the steep southern side of the Douro valley, made up of some thirty small hamlets. The Montemuro hills rise behind, and the Romanesque church of Tarouquela is nearby.",
+   "living": "Scattered hamlets lived in all year; the town of Cinfães has the everyday shops, and Porto is about an hour away.",
+   "wiki": "https://pt.wikipedia.org/wiki/Espadanedo_%28Cinf%C3%A3es%29",
+   "qid": "Q64700",
+   "checked": "2026-12-03"
+  },
+  "a6316": {
+   "photos": [
+    {
+     "img": "img/Q2257427-0.jpg",
+     "thumb": "img/Q2257427-0-t.jpg",
+     "w": 1280,
+     "h": 854,
+     "credit": {
+      "artist": "RSAlmeida",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:D%C3%B3lmen_da_Aliviada_03.jpg"
+     }
+    }
+   ],
+   "place": "A parish of about 2,100 people in the hills of the municipality of Arouca, in the Aveiro district, a few kilometres north-west of the town. The area is part of the Arouca UNESCO Geopark, known for the Paiva Walkways and the 516 Arouca suspension bridge; the Dólmen da Aliviada is a local prehistoric monument.",
+   "living": "Villages lived in all year; Arouca has the shops and services, and Porto is about 50 km away.",
+   "wiki": "https://pt.wikipedia.org/wiki/Escariz_%28Arouca%29",
+   "qid": "Q2257427",
+   "checked": "2026-12-03"
+  },
+  "a6001": {
+   "photos": [
+    {
+     "img": "img/Q983575-0.jpg",
+     "thumb": "img/Q983575-0-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Juan Emilio Prades Bel",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Torre_de_l%27Aldea,_Baix_Ebre,_Tarragona.jpg"
+     }
+    },
+    {
+     "img": "img/Q983575-1.jpg",
+     "thumb": "img/Q983575-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Juan Emilio Prades Bel",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_la_torre_de_l%27Aldea.jpg"
+     }
+    },
+    {
+     "img": "img/Q983575-2.jpg",
+     "thumb": "img/Q983575-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Juan Emilio Prades Bel",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Josep_(l%27Aldea,_Tarragona).jpg"
+     }
+    },
+    {
+     "img": "img/Q983575-3.jpg",
+     "thumb": "img/Q983575-3-t.jpg",
+     "w": 1125,
+     "h": 787,
+     "credit": {
+      "artist": "Xufanc",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:L%27aldea43.JPG"
+     }
+    }
+   ],
+   "place": "A town of about 4,700 people on the left bank of the Ebre where its delta begins, created in 1983 from part of Tortosa. The Ebro Delta's rice fields, lagoons and beaches spread out to the east, and the Ports massif rises inland beyond Tortosa.",
+   "living": "A working town lived in all year, with a station on the line between Tarragona and Valencia, and Tortosa's services about 10 km away.",
+   "wiki": "https://en.wikipedia.org/wiki/L%27Aldea",
+   "qid": "Q983575",
+   "checked": "2026-12-03"
+  },
+  "a16531": {
+   "photos": [
+    {
+     "img": "img/Q657697-0.jpg",
+     "thumb": "img/Q657697-0-t.jpg",
+     "w": 1280,
+     "h": 851,
+     "credit": {
+      "artist": "Gwenn Boussard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rovon_depuis_Riquetti%C3%A8re.jpg"
+     }
+    },
+    {
+     "img": "img/Q657697-1.jpg",
+     "thumb": "img/Q657697-1-t.jpg",
+     "w": 1280,
+     "h": 953,
+     "credit": {
+      "artist": "Arnaud-Victor Monteux",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rovon.Eglise.Monument.Cure.jpg"
+     }
+    }
+   ],
+   "place": "A small farming village of about 600 people at the foot of the Vercors cliffs, above the Isère valley near Saint-Marcellin, within the Vercors regional natural park. In the Middle Ages it was the seat of the Dauphin's castellan for the neighbouring parishes; today it is walnut groves and orchards.",
+   "living": "A quiet rural village; Saint-Marcellin, about 10 km away, has the shops, and Grenoble is about 45 minutes away.",
+   "wiki": "https://fr.wikipedia.org/wiki/Rovon",
+   "qid": "Q657697",
+   "checked": "2026-12-03"
+  },
+  "a17288": {
+   "photos": [
+    {
+     "img": "img/Q841332-0.jpg",
+     "thumb": "img/Q841332-0-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Rémih",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Les_D%C3%A9serts_Marg%C3%A9riaz.jpg"
+     }
+    },
+    {
+     "img": "img/Q841332-1.jpg",
+     "thumb": "img/Q841332-1-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bauges_(35520602073).jpg"
+     }
+    },
+    {
+     "img": "img/Q841332-2.jpg",
+     "thumb": "img/Q841332-2-t.jpg",
+     "w": 1280,
+     "h": 945,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_des_D%C3%A9serts_(hiver_2014).JPG"
+     }
+    },
+    {
+     "img": "img/Q841332-3.jpg",
+     "thumb": "img/Q841332-3-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mont_Margeriaz_(50985277356).jpg"
+     }
+    },
+    {
+     "img": "img/Q841332-4.jpg",
+     "thumb": "img/Q841332-4-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Col_de_la_Doria_@_Mont_Margeriaz_(50985386707).jpg"
+     }
+    }
+   ],
+   "place": "A mountain commune of about 850 people on the plateau above Chambéry, at the edge of the Bauges massif, below Mont Margériaz. It includes the Nordic ski area of La Féclaz, and the roads up to the plateau from Chambéry and Aix-les-Bains are well-known local climbs.",
+   "living": "Small villages lived in all year, busier with skiers in winter; Chambéry is about 20 minutes down the hill.",
+   "wiki": "https://en.wikipedia.org/wiki/Les_D%C3%A9serts",
+   "qid": "Q841332",
+   "checked": "2026-12-03"
+  },
+  "a17682": {
+   "photos": [
+    {
+     "img": "img/Q912337-0.jpg",
+     "thumb": "img/Q912337-0-t.jpg",
+     "w": 1280,
+     "h": 848,
+     "credit": {
+      "artist": "²°¹°° at French Wikipedia",
+      "licence": "Public domain",
+      "licence_url": null,
+      "page": "https://commons.wikimedia.org/wiki/File:Saint_Jorioz_vu_de_la_Cochette.jpg"
+     }
+    },
+    {
+     "img": "img/Q912337-1.jpg",
+     "thumb": "img/Q912337-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Saint-Jorioz_(50488462358).jpg"
+     }
+    },
+    {
+     "img": "img/Q912337-2.jpg",
+     "thumb": "img/Q912337-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Tournette_@_Saint-Jorioz_(50488460248).jpg"
+     }
+    },
+    {
+     "img": "img/Q912337-3.jpg",
+     "thumb": "img/Q912337-3-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dents_de_Lanfon_@_Lake_Annecy_@_Marais_de_l%27Enfer_@_Saint-Jorioz_(40731454271).jpg"
+     }
+    },
+    {
+     "img": "img/Q912337-4.jpg",
+     "thumb": "img/Q912337-4-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Belv%C3%A9d%C3%A8re_@_Semnoz_(51231107226).jpg"
+     }
+    }
+   ],
+   "place": "A lakeside town of about 6,400 people on the western shore of the Lac d'Annecy, about 9 km south of Annecy, between the lake and the slopes of the Semnoz. A cycle path runs along the shore, and the climbs of the Semnoz and the Col de Leschaux start close by.",
+   "living": "Lived in all year and busy with visitors in summer, with beaches and campsites on the lake; Annecy's shops and services are 15 minutes away.",
+   "wiki": "https://en.wikipedia.org/wiki/Saint-Jorioz",
+   "qid": "Q912337",
+   "checked": "2026-12-03"
+  },
+  "a8249": {
+   "photos": [
+    {
+     "img": "img/Q1771784-0.jpg",
+     "thumb": "img/Q1771784-0-t.jpg",
+     "w": 1280,
+     "h": 848,
+     "credit": {
+      "artist": "Pedro from Maia (Porto), Portugal",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:A_green_corridor_(50334382522).jpg"
+     }
+    },
+    {
+     "img": "img/Q1771784-1.jpg",
+     "thumb": "img/Q1771784-1-t.jpg",
+     "w": 1280,
+     "h": 848,
+     "credit": {
+      "artist": "Pedro from Maia (Porto), Portugal",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_way_to_Santiago_(50334233483).jpg"
+     }
+    },
+    {
+     "img": "img/Q1771784-2.jpg",
+     "thumb": "img/Q1771784-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "José Antonio Gil Martínez from Vigo, Spain",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Puente_de_Rubi%C3%A3es_(3379697291).jpg"
+     }
+    }
+   ],
+   "place": "A rural parish in the green hills of Paredes de Coura, in the Minho, merged with Cossourado in 2013 (517 people in 2011). The Portuguese Way to Santiago crosses the municipality at Rubiães, and Paredes de Coura is known for its summer music festival. The Spanish border on the Minho river is about 20 km north.",
+   "living": "Farms and hamlets lived in all year; Paredes de Coura has everyday shops, and Valença and Ponte de Lima are about half an hour away.",
+   "wiki": "https://en.wikipedia.org/wiki/Linhares_%28Paredes_de_Coura%29",
+   "qid": "Q1771784",
+   "checked": "2026-12-03"
+  },
+  "a17920": {
+   "photos": [
+    {
+     "img": "img/Q735350-0.jpg",
+     "thumb": "img/Q735350-0-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "B. Brassoud",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Balme-de-Sillingy_(VII.2013).JPG"
+     }
+    },
+    {
+     "img": "img/Q735350-1.jpg",
+     "thumb": "img/Q735350-1-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Eglise_Saint-Martin_@_La_Balme_de_Sillingy_@_Belv%C3%A9d%C3%A8re_@_Hike_to_Montagne_de_la_Mandallaz_%26_Lac_de_La_Balme_de_Sillingy_(47606146351).jpg"
+     }
+    },
+    {
+     "img": "img/Q735350-2.jpg",
+     "thumb": "img/Q735350-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Montagne_de_la_Mandallaz_(50917701823).jpg"
+     }
+    },
+    {
+     "img": "img/Q735350-3.jpg",
+     "thumb": "img/Q735350-3-t.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": {
+      "artist": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sculpture_@_Lac_de_la_Balme-de-Sillingy_(51056127606).jpg"
+     }
+    }
+   ],
+   "place": "Dalmaz is a hamlet of La Balme-de-Sillingy, a village of about 5,300 people 13 km north-west of Annecy, below the wooded ridge of the Montagne de la Mandallaz, with a small lake of its own. The farmland of the Albanais and the gorges of the Fier are nearby.",
+   "living": "A growing village for people working in Annecy, with everyday shops; Annecy is about 20 minutes away.",
+   "wiki": "https://en.wikipedia.org/wiki/La_Balme-de-Sillingy",
+   "qid": "Q735350",
+   "checked": "2026-12-03"
+  },
+  "a17675": {
+   "photos": [
+    {
+     "img": "img/Q212615-0.jpg",
+     "thumb": "img/Q212615-0-t.jpg",
+     "w": 1018,
+     "h": 666,
+     "credit": {
+      "artist": "Delorme",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Village_de_Ceyz%C3%A9rieu,_Ain,_France.jpg"
+     }
+    }
+   ],
+   "place": "A village of about 1,060 people in the Bugey, between Belley and Culoz, beside the Marais de Lavours nature reserve. The Grand Colombier, one of the hardest climbs in the Jura and a Tour de France regular, rises just to the north.",
+   "living": "A rural village lived in all year; Belley, about 15 minutes away, has the shops and services.",
+   "wiki": "https://en.wikipedia.org/wiki/Ceyz%C3%A9rieu",
+   "qid": "Q212615",
+   "checked": "2026-12-03"
+  },
+  "a406": {
+   "photos": [
+    {
+     "img": "img/Q732206-0.jpg",
+     "thumb": "img/Q732206-0-t.jpg",
+     "w": 850,
+     "h": 1280,
+     "credit": {
+      "artist": "Feranza",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Centro_de_Periana.jpg"
+     }
+    },
+    {
+     "img": "img/Q732206-1.jpg",
+     "thumb": "img/Q732206-1-t.jpg",
+     "w": 1024,
+     "h": 768,
+     "credit": {
+      "artist": "Por los caminos de Málaga",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Periana_al_fondo_(7232273220).jpg"
+     }
+    },
+    {
+     "img": "img/Q732206-2.jpg",
+     "thumb": "img/Q732206-2-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "Feranza",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ba%C3%B1os_de_Vilo_mar_12.jpg"
+     }
+    }
+   ],
+   "place": "A hill town of about 3,500 people in the Axarquía, 23 km north of Vélez-Málaga, below the Sierra de Alhama and above the Viñuela reservoir. It was badly damaged in the Andalusian earthquake of Christmas 1884; today it is known for its olive oil and peaches.",
+   "living": "A working country town lived in all year; Málaga and its airport are about an hour away.",
+   "wiki": "https://en.wikipedia.org/wiki/Periana",
+   "qid": "Q732206",
+   "checked": "2026-12-03"
+  },
+  "a16703": {
+   "photos": [
+    {
+     "img": "img/Q752466-0.jpg",
+     "thumb": "img/Q752466-0-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Jean-Louis Lascoux",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Voreppe.JPG"
+     }
+    },
+    {
+     "img": "img/Q752466-1.jpg",
+     "thumb": "img/Q752466-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "AirScott",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Voreppe_-_Grande_Rue.jpg"
+     }
+    },
+    {
+     "img": "img/Q752466-2.jpg",
+     "thumb": "img/Q752466-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "AirScott",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Voreppe_-_La_Roize.jpg"
+     }
+    },
+    {
+     "img": "img/Q752466-3.jpg",
+     "thumb": "img/Q752466-3-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Gilles Guillamot",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:La_route_cyclable_longeant_l%27Is%C3%A8re,_vers_Voreppe_-_panoramio.jpg"
+     }
+    },
+    {
+     "img": "img/Q752466-4.jpg",
+     "thumb": "img/Q752466-4-t.jpg",
+     "w": 1280,
+     "h": 588,
+     "credit": {
+      "artist": "Allan Odp",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chateau_de_Si%C3%A9y%C3%A8s.jpg"
+     }
+    }
+   ],
+   "place": "A town of about 9,900 people at the cluse de Voreppe, the gap where the Isère passes between the cliffs of the Chartreuse and the Vercors, 15 km north-west of Grenoble. A cycle route follows the Isère, and climbs into both massifs start nearby.",
+   "living": "Part of Grenoble's urban area, lived in all year, with a station and all the everyday services.",
+   "wiki": "https://en.wikipedia.org/wiki/Voreppe",
+   "qid": "Q752466",
+   "checked": "2026-12-03"
+  },
+  "a10061": {
+   "photos": [
+    {
+     "img": "img/Q752157-0.jpg",
+     "thumb": "img/Q752157-0-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "AC",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:St-G%C3%A9nis-des-Fontaines_01.JPG"
+     }
+    },
+    {
+     "img": "img/Q752157-1.jpg",
+     "thumb": "img/Q752157-1-t.jpg",
+     "w": 1280,
+     "h": 850,
+     "credit": {
+      "artist": "Catalan Art &amp; Architecture Gallery (Josep Bracons) from Barcelona, Catalonia",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sant_Gen%C3%ADs_de_Fontanes._Sculpted_architrave_over_the_main_door_of_the_church._1019-1020._(21231339089).jpg"
+     }
+    },
+    {
+     "img": "img/Q752157-2.jpg",
+     "thumb": "img/Q752157-2-t.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": {
+      "artist": "Claudefà",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sant_Gen%C3%ADs_de_Fontanes._Monestir_1.jpg"
+     }
+    },
+    {
+     "img": "img/Q752157-3.jpg",
+     "thumb": "img/Q752157-3-t.jpg",
+     "w": 1280,
+     "h": 792,
+     "credit": {
+      "artist": "Claudefà",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sant_Gen%C3%ADs_de_Fontanes._Pla%C3%A7a_de_la_Rep%C3%BAblica.jpg"
+     }
+    }
+   ],
+   "place": "A small town of about 3,100 people in the Roussillon, at the foot of the Albères range between Céret and the coast at Argelès-sur-Mer. Its former abbey church has a carved lintel dated 1019–1020, one of the oldest dated pieces of Romanesque sculpture in France.",
+   "living": "Lived in all year, with everyday shops; Perpignan is about 25 minutes away and the beaches of Argelès about 15.",
+   "wiki": "https://en.wikipedia.org/wiki/Saint-G%C3%A9nis-des-Fontaines",
+   "qid": "Q752157",
+   "checked": "2026-12-03"
+  },
+  "a7257": {
+   "photos": [
+    {
+     "img": "img/Q593512-0.jpg",
+     "thumb": "img/Q593512-0-t.jpg",
+     "w": 1024,
+     "h": 768,
+     "credit": {
+      "artist": "Núria Pueyo",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Sant_marti_sarroca3.JPG"
+     }
+    },
+    {
+     "img": "img/Q593512-1.jpg",
+     "thumb": "img/Q593512-1-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "Angela LLop",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Portal_d%27entrada_castell,_Sant_Mart%C3%AD_Sarroca.jpg"
+     }
+    },
+    {
+     "img": "img/Q593512-2.jpg",
+     "thumb": "img/Q593512-2-t.jpg",
+     "w": 877,
+     "h": 1280,
+     "credit": {
+      "artist": "Alberto-g-rovi",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cal_Balada-Sant_Mart%C3%AD_Sarroca_(1).jpg"
+     }
+    },
+    {
+     "img": "img/Q593512-3.jpg",
+     "thumb": "img/Q593512-3-t.jpg",
+     "w": 1280,
+     "h": 1120,
+     "credit": {
+      "artist": "Angela Llop",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rellotge_de_sol,_masia,_Sant_Mart%C3%AD_Sarroca,_Barcelona.jpg"
+     }
+    }
+   ],
+   "place": "A village of about 3,500 people in the vineyards of the Alt Penedès, the cava and wine country between Barcelona and Tarragona, with a castle and Romanesque church on the hill above it. Vilafranca del Penedès is about 10 km to the south-east.",
+   "living": "A wine-growing village lived in all year; Vilafranca has the shops and trains, and Barcelona is about 45 minutes away.",
+   "wiki": "https://en.wikipedia.org/wiki/Sant_Mart%C3%AD_Sarroca",
+   "qid": "Q593512",
+   "checked": "2026-12-03"
+  },
+  "a3689": {
+   "photos": [
+    {
+     "img": "img/Q1810161-0.jpg",
+     "thumb": "img/Q1810161-0-t.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": {
+      "artist": "19Tarrestnom65",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fotos_de_N%C3%A1quera_01.jpg"
+     }
+    },
+    {
+     "img": "img/Q1810161-1.jpg",
+     "thumb": "img/Q1810161-1-t.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": {
+      "artist": "19Tarrestnom65",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fotos_de_N%C3%A1quera_02.jpg"
+     }
+    },
+    {
+     "img": "img/Q1810161-2.jpg",
+     "thumb": "img/Q1810161-2-t.jpg",
+     "w": 600,
+     "h": 800,
+     "credit": {
+      "artist": "L'irlandés",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Calle_en_N%C3%A1quera.jpg"
+     }
+    },
+    {
+     "img": "img/Q1810161-3.jpg",
+     "thumb": "img/Q1810161-3-t.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": {
+      "artist": "19Tarrestnom65",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fotos_de_N%C3%A1quera_04.jpg"
+     }
+    }
+   ],
+   "place": "A town of about 8,600 people in the Camp de Túria, 24 km north of Valencia, on the southern edge of the Serra Calderona natural park, whose wooded hills and climbs start at its door.",
+   "living": "Lived in all year, partly by people working in Valencia, with everyday shops; Valencia and its airport are about half an hour away.",
+   "wiki": "https://en.wikipedia.org/wiki/N%C3%A0quera_/_N%C3%A1quera",
+   "qid": "Q1810161",
+   "checked": "2026-12-03"
+  },
+  "a17039": {
+   "photos": [
+    {
+     "img": "img/Q1214422-0.jpg",
+     "thumb": "img/Q1214422-0-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Villaroux_et_sommet_de_l%27Arclusaz_en_automne_(octobre_2021).JPG"
+     }
+    },
+    {
+     "img": "img/Q1214422-1.jpg",
+     "thumb": "img/Q1214422-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Villaroux_et_son_%C3%A9glise_en_automne_(octobre_2021).JPG"
+     }
+    },
+    {
+     "img": "img/Q1214422-2.jpg",
+     "thumb": "img/Q1214422-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9s_et_champs_%C3%A0_Villaroux_en_automne_(octobre_2021).JPG"
+     }
+    },
+    {
+     "img": "img/Q1214422-3.jpg",
+     "thumb": "img/Q1214422-3-t.jpg",
+     "w": 1280,
+     "h": 937,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Centre_du_village_de_Villaroux_(octobre_2021).JPG"
+     }
+    },
+    {
+     "img": "img/Q1214422-4.jpg",
+     "thumb": "img/Q1214422-4-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Vaches_en_contrebas_de_Villaroux_en_soir%C3%A9e_(octobre_2021).JPG"
+     }
+    }
+   ],
+   "place": "A tiny village of about 190 people among meadows and woods a few kilometres south-east of Montmélian, looking across the Combe de Savoie to the Arclusaz in the Bauges. The vineyards of the Combe de Savoie and climbs into the Bauges, the Chartreuse and Belledonne are all within reach.",
+   "living": "A handful of houses and farms; Montmélian has the shops, and Chambéry is about 25 minutes away.",
+   "wiki": "https://en.wikipedia.org/wiki/Villaroux",
+   "qid": "Q1214422",
+   "checked": "2026-12-03"
+  },
+  "a16950": {
+   "photos": [
+    {
+     "img": "img/Q1069696-0.jpg",
+     "thumb": "img/Q1069696-0-t.jpg",
+     "w": 1280,
+     "h": 958,
+     "credit": {
+      "artist": "Lymantria",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Entre-deux-Guiers_eglise.JPG"
+     }
+    },
+    {
+     "img": "img/Q1069696-1.jpg",
+     "thumb": "img/Q1069696-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Guiers_Vif_%C3%A0_Saint-Christophe_entre_Is%C3%A8re_et_Savoie_(%C3%A9t%C3%A9_2022).JPG"
+     }
+    },
+    {
+     "img": "img/Q1069696-2.jpg",
+     "thumb": "img/Q1069696-2-t.jpg",
+     "w": 1280,
+     "h": 947,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pont_sur_le_Guiers_de_St-Christophe_c%C3%B4t%C3%A9_Is%C3%A8re_au_matin_(%C3%A9t%C3%A9_2022).JPG"
+     }
+    },
+    {
+     "img": "img/Q1069696-3.jpg",
+     "thumb": "img/Q1069696-3-t.jpg",
+     "w": 1280,
+     "h": 951,
+     "credit": {
+      "artist": "Florian Pépellin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Centre_de_Saint-Christophe-sur-Guiers_(juillet_2022).JPG"
+     }
+    }
+   ],
+   "place": "A village of about 1,900 people on the plain of the Guiers, at the western edge of the Chartreuse massif, halfway between Grenoble and Chambéry. Until 1860 its bridge over the Guiers Vif was the border between France and the Kingdom of Sardinia, which then held Savoy. The roads up into the Chartreuse start close by.",
+   "living": "Lived in all year, with everyday shops shared with Les Échelles across the river; Chambéry and Voiron are each about half an hour away.",
+   "wiki": "https://en.wikipedia.org/wiki/Entre-deux-Guiers",
+   "qid": "Q1069696",
+   "checked": "2026-12-03"
+  },
+  "a17442": {
+   "photos": [
+    {
+     "img": "img/Q1002989-0.jpg",
+     "thumb": "img/Q1002989-0-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "Jacmin",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:35_-_Le_ch%C3%A2teau_de_Brangues_(38510),_propri%C3%A9t%C3%A9_de_Paul_Claudel.jpg"
+     }
+    },
+    {
+     "img": "img/Q1002989-1.jpg",
+     "thumb": "img/Q1002989-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Jean-Paul Corlin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Brangues.jpg"
+     }
+    },
+    {
+     "img": "img/Q1002989-2.jpg",
+     "thumb": "img/Q1002989-2-t.jpg",
+     "w": 1280,
+     "h": 908,
+     "credit": {
+      "artist": "Jean-Paul Corlin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:All%C3%A9e_du_ch%C3%A2teau_de_Brangues.jpg"
+     }
+    },
+    {
+     "img": "img/Q1002989-3.jpg",
+     "thumb": "img/Q1002989-3-t.jpg",
+     "w": 1280,
+     "h": 827,
+     "credit": {
+      "artist": "Jean-Paul Corlin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Le_jardin_entourant_la_tombe_de_Paul_Claudel.jpg"
+     }
+    }
+   ],
+   "place": "A village of about 610 people in the flat farmland by the Rhône at the northern tip of the Isère, facing the hills of the Bugey. Its château was the home of the poet and diplomat Paul Claudel from 1927, and he is buried in its park. The climbs of the Bugey and the Mont du Chat are across the river.",
+   "living": "A quiet farming village; Morestel, about 15 minutes away, has the shops, and Lyon is about an hour away.",
+   "wiki": "https://fr.wikipedia.org/wiki/Brangues",
+   "qid": "Q1002989",
+   "checked": "2026-12-03"
+  },
+  "a16291": {
+   "photos": [
+    {
+     "img": "img/Q219558-0.jpg",
+     "thumb": "img/Q219558-0-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "Matthieu Riegler English : This photo has been taken by Matthieu Riegler (User:Kyro) and released under the licenses stated below. You are free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow the terms of the licenses. Could you be kind enough to leave me a message on this page to inform me about your use of this picture. Example: © Matthieu Riegler, CC-BY Français : Cette photo a été prise par Matthieu Riegler (User:Kyro) et placée sous les licences ci-dessous. Vous êtes libre de la réutiliser, pour n'importe quelle utilisation, tant que vous me citez en tant qu'auteur, Wikimedia Commons en tant que site et suivez les instructions des licences. Pourriez-vous avoir l'amabilité de me laisser un message sur cette page pour m'informer de votre utilisation de cette image. Exemple : © Matthieu Riegler, CC-BY This file is licensed under the Creative Commons Attribution 3.0 Unported license.Attribution: Matthieu Riegler, CC-by You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. https://creativecommons.org/licenses/by/3.0CC BY 3.0 Creative Commons Attribution 3.0 truetrue Vous souhaitez faire apparaitre cette photo sans crédit ? Contactez moi ! If you want to use the photo without credit, please contact me.",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Saint-Nazaire-en-Royans_-_2011.jpg"
+     }
+    },
+    {
+     "img": "img/Q219558-1.jpg",
+     "thumb": "img/Q219558-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "jsamwrites",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panorama,_Saint-Nazaire-en-Rayons.jpg"
+     }
+    },
+    {
+     "img": "img/Q219558-2.jpg",
+     "thumb": "img/Q219558-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Nicolas Buffler from Guilherand Granges, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bourne_%C3%A0_Saint-Nazaire_en_Royans_(14562817296).jpg"
+     }
+    },
+    {
+     "img": "img/Q219558-3.jpg",
+     "thumb": "img/Q219558-3-t.jpg",
+     "w": 1280,
+     "h": 958,
+     "credit": {
+      "artist": "Patafisik",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bateau_%C3%A0_roue_Saint-Nazaire-en-Royans.JPG"
+     }
+    },
+    {
+     "img": "img/Q219558-4.jpg",
+     "thumb": "img/Q219558-4-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Eric Bajart",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cr%C3%A9puscule_sur_la_Bourne_%C3%A0_Saint-Nazaire-en-Royans_-_panoramio.jpg"
+     }
+    }
+   ],
+   "place": "A village of about 830 people where the Bourne flows into the Isère, below the western cliffs of the Vercors, crossed by a tall 19th-century aqueduct. Paddle-wheel boat trips run on the river, and the roads up into the Vercors, through the Gorges de la Bourne and up the Combe Laval, start nearby.",
+   "living": "A small village lived in all year; Saint-Jean-en-Royans and Saint-Marcellin have the shops, and Valence is about 40 minutes away.",
+   "wiki": "https://en.wikipedia.org/wiki/Saint-Nazaire-en-Royans",
+   "qid": "Q219558",
+   "checked": "2026-12-03"
+  },
+  "a16934": {
+   "photos": [
+    {
+     "img": "img/Q1066101-0.jpg",
+     "thumb": "img/Q1066101-0-t.jpg",
+     "w": 1280,
+     "h": 462,
+     "credit": {
+      "artist": "Pilat.Oueb",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chavanay-loire-france.jpg"
+     }
+    },
+    {
+     "img": "img/Q1066101-1.jpg",
+     "thumb": "img/Q1066101-1-t.jpg",
+     "w": 600,
+     "h": 800,
+     "credit": {
+      "artist": "WCOMFR",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:42056_CHAVANAY1.jpg"
+     }
+    },
+    {
+     "img": "img/Q1066101-2.jpg",
+     "thumb": "img/Q1066101-2-t.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": {
+      "artist": "FredSeiller",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Vierge_de_la_Grande_Gorge_(Chavanay).jpg"
+     }
+    }
+   ],
+   "place": "A wine village of about 2,900 people on the right bank of the Rhône, 50 km south of Lyon, where the Condrieu and Saint-Joseph vineyards climb the slopes of the Pilat regional natural park. The climbs into the Pilat, up towards the Crêt de l'Œillon, start close by.",
+   "living": "A working wine village lived in all year, with everyday shops; Vienne is about 25 minutes away and Lyon about 50.",
+   "wiki": "https://en.wikipedia.org/wiki/Chavanay",
+   "qid": "Q1066101",
+   "checked": "2026-12-03"
+  },
+  "a16126": {
+   "photos": [
+    {
+     "img": "img/Q473298-0.jpg",
+     "thumb": "img/Q473298-0-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "FredSeiller",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Vierge_du_Voeu_de_Marches.jpg"
+     }
+    },
+    {
+     "img": "img/Q473298-1.jpg",
+     "thumb": "img/Q473298-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Sequajectrof - Jacques Forêt",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mairie_de_Marches_2011-08-03-031.jpg"
+     }
+    }
+   ],
+   "place": "A farming village of about 870 people on the plain between Valence and Romans-sur-Isère, at the foot of the western Vercors. The roads up into the Vercors start a short ride to the east.",
+   "living": "A small village lived in all year; Valence and Romans, each about 20 minutes away, have everything else.",
+   "wiki": "https://en.wikipedia.org/wiki/Marches%2C_Dr%C3%B4me",
+   "qid": "Q473298",
+   "checked": "2026-12-03"
+  },
+  "a14350": {
+   "photos": [
+    {
+     "img": "img/Q475991-0.jpg",
+     "thumb": "img/Q475991-0-t.jpg",
+     "w": 1024,
+     "h": 514,
+     "credit": {
+      "artist": "Jean-Marc Rosier (de/from http://www.cjrosier.com + http://www.gordes-immobilier.com)",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Venasque_by_Rosier.jpg"
+     }
+    },
+    {
+     "img": "img/Q475991-1.jpg",
+     "thumb": "img/Q475991-1-t.jpg",
+     "w": 1280,
+     "h": 610,
+     "credit": {
+      "artist": "Guerinf",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Rue_%C3%A0_Venasque.jpg"
+     }
+    },
+    {
+     "img": "img/Q475991-2.jpg",
+     "thumb": "img/Q475991-2-t.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": {
+      "artist": "Véronique PAGNIER",
+      "licence": "Public domain",
+      "licence_url": null,
+      "page": "https://commons.wikimedia.org/wiki/File:Venasque_-_Tour_de_l%27Horloge.JPG"
+     }
+    },
+    {
+     "img": "img/Q475991-3.jpg",
+     "thumb": "img/Q475991-3-t.jpg",
+     "w": 692,
+     "h": 1280,
+     "credit": {
+      "artist": "Véronique PAGNIER",
+      "licence": "Public domain",
+      "licence_url": null,
+      "page": "https://commons.wikimedia.org/wiki/File:Venasque_-_Fontaine.JPG"
+     }
+    },
+    {
+     "img": "img/Q475991-4.jpg",
+     "thumb": "img/Q475991-4-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Marianne Casamance",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tour_du_Pinet_%C3%A0_Venasque.jpg"
+     }
+    }
+   ],
+   "place": "A hilltop village of about 1,080 people above the plain of Carpentras, one of 'Les Plus Beaux Villages de France', still partly ringed by its ramparts. It looks across to Mont Ventoux, whose climb from Bédoin starts about 25 km away, and the road over the Col de Murs crosses the Monts de Vaucluse just behind it.",
+   "living": "A small village, lived in all year, with a few restaurants; Carpentras has the shops and market, and Avignon is about 40 minutes away.",
+   "wiki": "https://en.wikipedia.org/wiki/Venasque",
+   "qid": "Q475991",
+   "checked": "2026-12-03"
+  },
+  "a20431": {
+   "photos": [
+    {
+     "img": "img/Q247260-0.jpg",
+     "thumb": "img/Q247260-0-t.jpg",
+     "w": 1280,
+     "h": 864,
+     "credit": {
+      "artist": "Jean-Pol GRANDMONT",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:0_Bonnieux_-_Vaucluse_(1).jpg"
+     }
+    },
+    {
+     "img": "img/Q247260-1.jpg",
+     "thumb": "img/Q247260-1-t.jpg",
+     "w": 1280,
+     "h": 294,
+     "credit": {
+      "artist": "David Broad",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panorama_Bonnieux_Provence_France_-_panoramio_(1).jpg"
+     }
+    },
+    {
+     "img": "img/Q247260-2.jpg",
+     "thumb": "img/Q247260-2-t.jpg",
+     "w": 1280,
+     "h": 183,
+     "credit": {
+      "artist": "File:An Ancient Path in Bonnieux - panoramio.jpg : Art Anderson derivative work : Barbe-sauvage",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bonnieux_fr84480_ruelle_banner.jpg"
+     }
+    },
+    {
+     "img": "img/Q247260-3.jpg",
+     "thumb": "img/Q247260-3-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Jacques Le Letty",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lacoste_vude_Bonnieux.jpg"
+     }
+    },
+    {
+     "img": "img/Q247260-4.jpg",
+     "thumb": "img/Q247260-4-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Art Anderson",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bonnieux_Fields_-_panoramio.jpg"
+     }
+    }
+   ],
+   "place": "A hilltop village of about 1,200 people on the north side of the Luberon, looking across vineyards and orchards to Lacoste and Mont Ventoux. The Roman Pont Julien stands in the plain below, and the roads over the Luberon and up to the Vaucluse plateau are some of Provence's best-known riding.",
+   "living": "A well-known village, busy with visitors in summer but lived in all year; Apt, 15 minutes away, has the shops, and Avignon is about 45 minutes.",
+   "wiki": "https://en.wikipedia.org/wiki/Bonnieux",
+   "qid": "Q247260",
+   "checked": "2026-12-03"
+  },
+  "a20344": {
+   "photos": [
+    {
+     "img": "img/Q475850-0.jpg",
+     "thumb": "img/Q475850-0-t.jpg",
+     "w": 1280,
+     "h": 959,
+     "credit": {
+      "artist": "Olivier Cleynen",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Le_Rouret.jpg"
+     }
+    },
+    {
+     "img": "img/Q475850-1.jpg",
+     "thumb": "img/Q475850-1-t.jpg",
+     "w": 1280,
+     "h": 851,
+     "credit": {
+      "artist": "DimiTalen",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:View_towards_Gorges_du_Loup_from_Camp_Romain.jpg"
+     }
+    },
+    {
+     "img": "img/Q475850-2.jpg",
+     "thumb": "img/Q475850-2-t.jpg",
+     "w": 1280,
+     "h": 851,
+     "credit": {
+      "artist": "DimiTalen",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Est%C3%A9rel_from_Camp_Romain.jpg"
+     }
+    },
+    {
+     "img": "img/Q475850-3.jpg",
+     "thumb": "img/Q475850-3-t.jpg",
+     "w": 1280,
+     "h": 851,
+     "credit": {
+      "artist": "DimiTalen",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:View_towards_Antibes_from_Camp_Romain.jpg"
+     }
+    },
+    {
+     "img": "img/Q475850-4.jpg",
+     "thumb": "img/Q475850-4-t.jpg",
+     "w": 926,
+     "h": 1280,
+     "credit": {
+      "artist": "Jpchevreau",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:L%27%C3%A9glise_du_Rouret.JPG"
+     }
+    }
+   ],
+   "place": "A village of about 4,200 people in the wooded hills between Grasse and Vence, 20 km inland from Antibes, with views from its Camp Romain to the Estérel and the sea. The Gorges du Loup and the climbs of the hills behind Nice, such as the Col de Vence, are close by.",
+   "living": "Mostly houses among the trees, lived in all year; Grasse is about 15 minutes away and Nice airport about 40.",
+   "wiki": "https://en.wikipedia.org/wiki/Le_Rouret",
+   "qid": "Q475850",
+   "checked": "2026-12-03"
+  },
+  "a3867": {
+   "photos": [
+    {
+     "img": "img/Q847317-0.jpg",
+     "thumb": "img/Q847317-0-t.jpg",
+     "w": 1280,
+     "h": 722,
+     "credit": {
+      "artist": "Chixoy",
+      "licence": "Public domain",
+      "licence_url": null,
+      "page": "https://commons.wikimedia.org/wiki/File:Lloseta,_en_Baleares_(Espa%C3%B1a).jpg"
+     }
+    },
+    {
+     "img": "img/Q847317-1.jpg",
+     "thumb": "img/Q847317-1-t.jpg",
+     "w": 1280,
+     "h": 831,
+     "credit": {
+      "artist": "Chixoy",
+      "licence": "Public domain",
+      "licence_url": null,
+      "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Lloseta_i_el_Puig_Tomir.JPG"
+     }
+    },
+    {
+     "img": "img/Q847317-2.jpg",
+     "thumb": "img/Q847317-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "RainRuus",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lloseta,_Balearic_Islands,_Spain_-_panoramio.jpg"
+     }
+    },
+    {
+     "img": "img/Q847317-3.jpg",
+     "thumb": "img/Q847317-3-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Sergei Gussev",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paisatge_entre_Sencelles_i_Inca_amb_la_serra_de_Tramuntana.jpg"
+     }
+    },
+    {
+     "img": "img/Q847317-4.jpg",
+     "thumb": "img/Q847317-4-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Joan Gené",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lloseta._Cam%C3%AD_del_Raiguer._Torrent_d%27Almadr%C3%A0.jpg"
+     }
+    }
+   ],
+   "place": "A town of about 4,600 people in the Raiguer, at the foot of the Serra de Tramuntana between Inca and Alaró, with the Puig de Tomir in view. The Olympic cyclist Miquel Martorell was born here, and the climbs into the Tramuntana, towards Lluc and Orient, start close by.",
+   "living": "A working town lived in all year, with a station on the Palma–Inca line; Palma and its airport are about half an hour away.",
+   "wiki": "https://en.wikipedia.org/wiki/Lloseta",
+   "qid": "Q847317",
+   "checked": "2026-12-03"
+  },
+  "a3622": {
+   "photos": [
+    {
+     "img": "img/Q6093903-0.jpg",
+     "thumb": "img/Q6093903-0-t.jpg",
+     "w": 1280,
+     "h": 721,
+     "credit": {
+      "artist": "Chixoy",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:P%C3%B3rtol,_en_el_municipio_de_Marrach%C3%AD_(Baleares,_Espa%C3%B1a).jpg"
+     }
+    },
+    {
+     "img": "img/Q6093903-1.jpg",
+     "thumb": "img/Q6093903-1-t.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": {
+      "artist": "Benedited",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sa_Torre_de_P%C3%B2rtol.JPG"
+     }
+    },
+    {
+     "img": "img/Q6093903-2.jpg",
+     "thumb": "img/Q6093903-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Unknown",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Greixoneres_de_fang.JPG"
+     }
+    },
+    {
+     "img": "img/Q6093903-3.jpg",
+     "thumb": "img/Q6093903-3-t.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": {
+      "artist": "Unknown",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Fornada_d%27olles.JPG"
+     }
+    },
+    {
+     "img": "img/Q6093903-4.jpg",
+     "thumb": "img/Q6093903-4-t.jpg",
+     "w": 613,
+     "h": 701,
+     "credit": {
+      "artist": "No machine-readable author provided. Chixoy assumed (based on copyright claims).",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Moli_museu_des_fang.JPG"
+     }
+    }
+   ],
+   "place": "A village of about 1,600 people in the municipality of Marratxí, on the plain a few kilometres north-east of Palma, between Sa Cabaneta and Santa Maria del Camí. It is known for its traditional pottery, above all the earthenware greixoneres, and the roads into the Tramuntana start a short ride away.",
+   "living": "Lived in all year, close to Palma's suburbs; Palma and its airport are about 15 minutes away.",
+   "wiki": "https://es.wikipedia.org/wiki/P%C3%B3rtol",
+   "qid": "Q6093903",
+   "checked": "2026-12-03"
+  },
+  "a20717": {
+   "photos": [
+    {
+     "img": "img/Q212399-0.jpg",
+     "thumb": "img/Q212399-0-t.jpg",
+     "w": 1280,
+     "h": 459,
+     "credit": {
+      "artist": "Pierre Bona",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Al%C3%A9ria_panorama_de_Cateraggio_depuis_le_site_antique.jpg"
+     }
+    },
+    {
+     "img": "img/Q212399-1.jpg",
+     "thumb": "img/Q212399-1-t.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": {
+      "artist": "Léo Forté Nîmes",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ville_antique_d%27Al%C3%A9ria.jpg"
+     }
+    },
+    {
+     "img": "img/Q212399-2.jpg",
+     "thumb": "img/Q212399-2-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Herbert wie",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panorama_Aleria_Tavignano_river_Corsica.jpg"
+     }
+    },
+    {
+     "img": "img/Q212399-3.jpg",
+     "thumb": "img/Q212399-3-t.jpg",
+     "w": 1280,
+     "h": 183,
+     "credit": {
+      "artist": "Ymblanter",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aleria_banner.jpg"
+     }
+    },
+    {
+     "img": "img/Q212399-4.jpg",
+     "thumb": "img/Q212399-4-t.jpg",
+     "w": 1280,
+     "h": 854,
+     "credit": {
+      "artist": "Pierre Bona",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Al%C3%A9ria_%C3%A9glise_Saint-Marcel.jpg"
+     }
+    }
+   ],
+   "place": "A town of about 2,300 people on a low hill in Corsica's eastern plain, halfway between Bastia and Porto-Vecchio, by the mouth of the Tavignano and the Étang de Diane. It was the Greek and Roman city of Alalia, whose excavated remains can be visited; today it lives from orchards, vineyards and tourism. The Tavignano valley leads inland to Corte and the mountains.",
+   "living": "Lived in all year, with shops, beaches and campsites; Bastia's airport is about an hour away, with no direct flights from Scotland.",
+   "wiki": "https://en.wikipedia.org/wiki/Al%C3%A9ria",
+   "qid": "Q212399",
+   "checked": "2026-12-03"
+  },
+  "a20815": {
+   "photos": [
+    {
+     "img": "img/Q1240733-0.jpg",
+     "thumb": "img/Q1240733-0-t.jpg",
+     "w": 1280,
+     "h": 854,
+     "credit": {
+      "artist": "Pierre Bona",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sorbo-Ocagnano_panorama.jpg"
+     }
+    },
+    {
+     "img": "img/Q1240733-1.jpg",
+     "thumb": "img/Q1240733-1-t.jpg",
+     "w": 1280,
+     "h": 854,
+     "credit": {
+      "artist": "Pierre Bona",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sorbo-Ocagnano_dans_le_village.jpg"
+     }
+    },
+    {
+     "img": "img/Q1240733-2.jpg",
+     "thumb": "img/Q1240733-2-t.jpg",
+     "w": 1280,
+     "h": 854,
+     "credit": {
+      "artist": "Pierre Bona",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sorbo-Ocagnano_%C3%A9glise_de_l%27Annonciation.jpg"
+     }
+    }
+   ],
+   "place": "Querciolo is the coastal part of Sorbo-Ocagnano, a commune of about 900 people in the Casinca, south of Bastia; the old village sits on the hillside above, and the long sandy beaches of the eastern plain are below. The hill villages of the Casinca and the chestnut forests of the Castagniccia are just inland.",
+   "living": "Hill village and newer houses near the coast, lived in all year; Bastia and its airport are about 30 minutes away, with no direct flights from Scotland.",
+   "wiki": "https://fr.wikipedia.org/wiki/Sorbo-Ocagnano",
+   "qid": "Q1240733",
+   "checked": "2026-12-03"
+  },
+  "a20852": {
+   "photos": [
+    {
+     "img": "img/Q476364-0.jpg",
+     "thumb": "img/Q476364-0-t.jpg",
+     "w": 1280,
+     "h": 958,
+     "credit": {
+      "artist": "Pierre Bona",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Biguglia_vue_de_l%27%C3%A9tang_depuis_l%27%C3%A9glise_Saint-Andr%C3%A9.jpg"
+     }
+    },
+    {
+     "img": "img/Q476364-1.jpg",
+     "thumb": "img/Q476364-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Pierre Bona",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Biguglia-Etang-3.jpg"
+     }
+    },
+    {
+     "img": "img/Q476364-2.jpg",
+     "thumb": "img/Q476364-2-t.jpg",
+     "w": 1280,
+     "h": 958,
+     "credit": {
+      "artist": "Pierre Bona",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Biguglia_piazza_di_l%27Olmu.jpg"
+     }
+    },
+    {
+     "img": "img/Q476364-3.jpg",
+     "thumb": "img/Q476364-3-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Gzen92",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Serra_di_Pigno_(c%C3%B4t%C3%A9_est)_-_%C3%89tang_de_Biguglia_(Bastia)_(1).jpg"
+     }
+    },
+    {
+     "img": "img/Q476364-4.jpg",
+     "thumb": "img/Q476364-4-t.jpg",
+     "w": 1280,
+     "h": 848,
+     "credit": {
+      "artist": "Иерей Максим Массалитин from Rabat, Maroc",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Biguglia_%26_Marana_(5742159689).jpg"
+     }
+    }
+   ],
+   "place": "A town of about 7,600 people just south of Bastia, the fifth largest in Corsica, with its old village on the hillside and newer districts on the plain by the Étang de Biguglia, a lagoon and nature reserve. The beaches of the Marana are across the lagoon, and the climbs of Cap Corse and the Serra di Pigno start from Bastia.",
+   "living": "Bastia's suburb, lived in all year, with all the everyday services; Bastia's airport is about 10 minutes away, but has no direct flights from Scotland.",
+   "wiki": "https://fr.wikipedia.org/wiki/Biguglia",
+   "qid": "Q476364",
+   "checked": "2026-12-03"
+  },
+  "a20844": {
+   "photos": [
+    {
+     "img": "img/Q467030-0.jpg",
+     "thumb": "img/Q467030-0-t.jpg",
+     "w": 1280,
+     "h": 855,
+     "credit": {
+      "artist": "Jean-Pol GRANDMONT",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:L%27%C3%8Ele-Rousse_Port2_JPG.jpg"
+     }
+    },
+    {
+     "img": "img/Q467030-1.jpg",
+     "thumb": "img/Q467030-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Chabe01",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Place_Pascal_Paoli_-_L%27%C3%8Ele-Rousse_(FR2B)_-_2021-09-05_-_1.jpg"
+     }
+    },
+    {
+     "img": "img/Q467030-2.jpg",
+     "thumb": "img/Q467030-2-t.jpg",
+     "w": 1280,
+     "h": 958,
+     "credit": {
+      "artist": "Chabe01",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_Couvert_-_L%27%C3%8Ele-Rousse_(FR2B)_-_2021-09-05_-_1.jpg"
+     }
+    },
+    {
+     "img": "img/Q467030-3.jpg",
+     "thumb": "img/Q467030-3-t.jpg",
+     "w": 1280,
+     "h": 851,
+     "credit": {
+      "artist": "Sten",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Badestrand_NO_for_L%27%C3%8Ele-Rousse.JPG"
+     }
+    },
+    {
+     "img": "img/Q467030-4.jpg",
+     "thumb": "img/Q467030-4-t.jpg",
+     "w": 1024,
+     "h": 768,
+     "credit": {
+      "artist": "jeffwarder",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:L%E2%80%99Ile-Rousse_-_anchor_near_the_port_-_panoramio.jpg"
+     }
+    }
+   ],
+   "place": "A small port town of about 3,200 people in the Balagne, on Corsica's north-west coast, founded in 1758 by Pasquale Paoli as a rival to Genoese-held Calvi. It is named after the red granite islets of the Pietra, joined to the shore by a causeway. The hill villages of the Balagne and the roads towards the island's mountains start just inland.",
+   "living": "Lived in all year and busy in summer, with a market hall, ferries to the mainland and a station on the Corsican railway; Calvi's airport is about 30 minutes away, with no direct flights from Scotland.",
+   "wiki": "https://en.wikipedia.org/wiki/L%27%C3%8Ele-Rousse",
+   "qid": "Q467030",
+   "checked": "2026-12-03"
+  },
+  "a3397": {
+   "photos": [
+    {
+     "img": "img/Q927498-0.jpg",
+     "thumb": "img/Q927498-0-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Marcmasmiquel",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Casa_tradicional_finca_Purgatori.JPG"
+     }
+    },
+    {
+     "img": "img/Q927498-1.jpg",
+     "thumb": "img/Q927498-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Antoni Salvà",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Barraca_de_roter.jpg"
+     }
+    },
+    {
+     "img": "img/Q927498-2.jpg",
+     "thumb": "img/Q927498-2-t.jpg",
+     "w": 1280,
+     "h": 720,
+     "credit": {
+      "artist": "Antoni Salvà",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_en_Lluchmayor,_en_Baleares_(Espa%C3%B1a).jpg"
+     }
+    },
+    {
+     "img": "img/Q927498-3.jpg",
+     "thumb": "img/Q927498-3-t.jpg",
+     "w": 853,
+     "h": 1280,
+     "credit": {
+      "artist": "King Otto",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:A_part_of_Llucmajor_-_panoramio_(2).jpg"
+     }
+    }
+   ],
+   "place": "Farmland in the south of Mallorca near Llucmajor, the island's largest municipality by area (about 23,700 people, in sixteen settlements). Dry-stone walls, almond and carob trees and old fincas fill the plain; the climb to the sanctuary of Cura on the Puig de Randa is close by, and the coast at Cala Pi is to the south.",
+   "living": "Scattered fincas in the countryside; Llucmajor has the shops, and Palma and its airport are about 20–25 minutes away.",
+   "wiki": "https://en.wikipedia.org/wiki/Llucmajor",
+   "qid": "Q927498",
+   "checked": "2026-12-03"
+  },
+  "a3537n": {
+   "photos": [
+    {
+     "img": "img/Q5486014-0.jpg",
+     "thumb": "img/Q5486014-0-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Rudolfo Kithera",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Port_d%27Andratx_-_1.jpg"
+     }
+    },
+    {
+     "img": "img/Q5486014-1.jpg",
+     "thumb": "img/Q5486014-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Rudolfo Kithera",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Port_d%27_Andratx_-_2.jpg"
+     }
+    },
+    {
+     "img": "img/Q5486014-2.jpg",
+     "thumb": "img/Q5486014-2-t.jpg",
+     "w": 1280,
+     "h": 645,
+     "credit": {
+      "artist": "Rudolfo Kithera",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Port_d%27Andratx_-_6.jpg"
+     }
+    },
+    {
+     "img": "img/Q5486014-3.jpg",
+     "thumb": "img/Q5486014-3-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "georama",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Andratx,_Balearic_Islands,_Spain_-_panoramio_-_georama_(1).jpg"
+     }
+    }
+   ],
+   "place": "A natural harbour at the south-western tip of Mallorca, once a fishing refuge and now one of the island's most exclusive resorts, with yachts, villas and coves such as Cala Llamp nearby. The western Tramuntana starts here: the coast road to Estellencs and Banyalbufar and the climb over the Coll de sa Gramola.",
+   "living": "Busy with visitors and second-home owners in summer, quieter in winter; Andratx has everyday shops, and Palma's airport is about 35 minutes away.",
+   "wiki": "https://es.wikipedia.org/wiki/Puerto_de_Andrach",
+   "qid": "Q5486014",
+   "checked": "2026-12-03"
+  },
+  "a20464": {
+   "photos": [
+    {
+     "img": "img/Q866754-0.jpg",
+     "thumb": "img/Q866754-0-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "MOSSOT",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Peille_-_Le_village_vu_de_la_chapelle_Saint-Roch.JPG"
+     }
+    },
+    {
+     "img": "img/Q866754-1.jpg",
+     "thumb": "img/Q866754-1-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Copyleft",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2013_Peille_(vue_depuis_la_route_de_La_Turbie-Monaco).JPG"
+     }
+    },
+    {
+     "img": "img/Q866754-2.jpg",
+     "thumb": "img/Q866754-2-t.jpg",
+     "w": 1280,
+     "h": 853,
+     "credit": {
+      "artist": "Jpchevreau",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Vue_hivernale_du_village_de_Peille_pr%C3%A8s_du_col_de_Saint-Pancrace.jpg"
+     }
+    },
+    {
+     "img": "img/Q866754-3.jpg",
+     "thumb": "img/Q866754-3-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Copyleft",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Pont_romain_de_Virounours_(Peille).JPG"
+     }
+    },
+    {
+     "img": "img/Q866754-4.jpg",
+     "thumb": "img/Q866754-4-t.jpg",
+     "w": 1280,
+     "h": 848,
+     "credit": {
+      "artist": "Aude Lazaro ArcheOn",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chapelle_Saint-Antoine_de_Peille.jpg"
+     }
+    }
+   ],
+   "place": "A perched village of about 2,100 people in the hills behind Monaco, above the valley of the Peillon, with the ruins of a 13th-century castle above it. It lies on the well-known training climbs behind Nice and Monaco: the road over the Col de la Madone from Menton comes down here, and La Turbie and the Col de Braus are close.",
+   "living": "A quiet hill village lived in all year; Monaco and Nice are about 30 minutes away, and Nice airport about 40.",
+   "wiki": "https://en.wikipedia.org/wiki/Peille",
+   "qid": "Q866754",
+   "checked": "2026-12-03"
+  },
+  "a20688": {
+   "photos": [
+    {
+     "img": "img/Q2211882-0.jpg",
+     "thumb": "img/Q2211882-0-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Pierre Bona",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sagone_le_port.jpg"
+     }
+    },
+    {
+     "img": "img/Q2211882-1.jpg",
+     "thumb": "img/Q2211882-1-t.jpg",
+     "w": 1280,
+     "h": 839,
+     "credit": {
+      "artist": "Jean-Pol GRANDMONT",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sagone_Golfe_1JPG.jpg"
+     }
+    },
+    {
+     "img": "img/Q2211882-2.jpg",
+     "thumb": "img/Q2211882-2-t.jpg",
+     "w": 1280,
+     "h": 399,
+     "credit": {
+      "artist": "Pierre Bona",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sagone_panorama_du_port.jpg"
+     }
+    },
+    {
+     "img": "img/Q2211882-3.jpg",
+     "thumb": "img/Q2211882-3-t.jpg",
+     "w": 1280,
+     "h": 960,
+     "credit": {
+      "artist": "Pierre Bona",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Vico_plage_Sagone.jpg"
+     }
+    },
+    {
+     "img": "img/Q2211882-4.jpg",
+     "thumb": "img/Q2211882-4-t.jpg",
+     "w": 1280,
+     "h": 852,
+     "credit": {
+      "artist": "Jean-Pol GRANDMONT",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sagone_Golfe_2JPG.jpg"
+     }
+    }
+   ],
+   "place": "A small seaside resort at the head of the Gulf of Sagone on Corsica's west coast, part of the commune of Vico, about 35 km north of Ajaccio. It was a bishopric from Roman times and later defended by a 16th-century Genoese tower; today it has a long beach, and the roads up to Vico and the mountain villages climb straight from the coast.",
+   "living": "Busy in summer and quiet in winter; Ajaccio and its airport are about 45 minutes away, with no direct flights from Scotland.",
+   "wiki": "https://en.wikipedia.org/wiki/Sagone%2C_Corsica",
+   "qid": "Q2211882",
+   "checked": "2026-12-03"
+  },
   "a3992": {
    "photos": [
     {
@@ -6613,75 +8287,6 @@
    "living": "A real working town, lived in all year, with the beaches of Alcúdia and Pollença about 15 minutes away. Trains run to Palma.",
    "wiki": "https://en.wikipedia.org/wiki/Sa_Pobla",
    "qid": "Q984493",
-   "checked": "2026-11-30"
-  },
-  "a3612": {
-   "photos": [
-    {
-     "img": "img/Q9072272-0.jpg",
-     "thumb": "img/Q9072272-0-t.jpg",
-     "w": 1280,
-     "h": 853,
-     "credit": {
-      "artist": "Rudolfo Kithera",
-      "licence": "CC0",
-      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "page": "https://commons.wikimedia.org/wiki/File:S%27Arrac%C3%B3_(1).jpg"
-     }
-    },
-    {
-     "img": "img/Q9072272-1.jpg",
-     "thumb": "img/Q9072272-1-t.jpg",
-     "w": 1280,
-     "h": 960,
-     "credit": {
-      "artist": "Enric",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:04_Pla%C3%A7a_del_General_Weyler,_s%27Arrac%C3%B3_(Andratx).jpg"
-     }
-    },
-    {
-     "img": "img/Q9072272-2.jpg",
-     "thumb": "img/Q9072272-2-t.jpg",
-     "w": 1280,
-     "h": 853,
-     "credit": {
-      "artist": "Rudolfo Kithera",
-      "licence": "CC0",
-      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "page": "https://commons.wikimedia.org/wiki/File:S%27Arrac%C3%B3_(2).jpg"
-     }
-    },
-    {
-     "img": "img/Q9072272-3.jpg",
-     "thumb": "img/Q9072272-3-t.jpg",
-     "w": 1280,
-     "h": 960,
-     "credit": {
-      "artist": "Enric",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:03_Casa_a_la_pl._Toledo_3,_cantonada_pl._General_Weyler_(s%27Arrac%C3%B3).jpg"
-     }
-    },
-    {
-     "img": "img/Q9072272-4.jpg",
-     "thumb": "img/Q9072272-4-t.jpg",
-     "w": 1280,
-     "h": 720,
-     "credit": {
-      "artist": "DanBi",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Andratx_003.jpg"
-     }
-    }
-   ],
-   "place": "A village of about 800 people in its own valley in the far south-west of Mallorca, part of Andratx, between the valleys of Andratx and sa Palomera. It grew around a chapel in the early 18th century, and most of its houses line the road from Andratx to Sant Elm, among almond, olive and citrus groves with pine-covered hills around. The fishing harbour and marina of Port d'Andratx are close by.",
-   "living": "Quiet, with a large foreign community, and Sant Elm's beach and the Dragonera island a few minutes away.",
-   "wiki": "https://es.wikipedia.org/wiki/S%27Arrac%C3%B3",
-   "qid": "Q9072272",
    "checked": "2026-11-30"
   }
  }
